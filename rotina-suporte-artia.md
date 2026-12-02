@@ -1,8 +1,12 @@
-# Rotina Suporte → Artia (fase de testes — cliente ARTIA)
+# Rotina Suporte → Artia (PRODUÇÃO desde 02/12/2026)
 
 Especificação operacional e estado da rotina que lê a caixa `suporte@j2rconsultoria.com.br`,
 cria/atualiza atividades no Artia, controla saldo de horas (CF/CT/ABAP/GS) e espelha apontamentos.
-**A rotina diária ainda NÃO foi agendada** — execuções são manuais nesta fase.
+
+**Agendamento:** de hora em hora, em dias úteis (seg–sex, fuso America/Sao_Paulo), via tarefa agendada
+do Claude Code. Cada execução lê este arquivo, processa os e-mails recebidos **após o "último e-mail
+processado"** registrado no fim do histórico, aplica as Etapas 1–3, atualiza o histórico e faz commit/push
+no branch `claude/upbeat-hawking-jcxlpp`.
 
 ## Referências no Artia (organização J2R Consultoria 165411)
 
@@ -10,40 +14,51 @@ cria/atualiza atividades no Artia, controla saldo de horas (CF/CT/ABAP/GS) e esp
 |---|---|
 | Grupo de trabalho "02. Suporte em Andamento" | 6681502 |
 | Pasta de triagem "01. Chamados Recebidos (Triagem)" | 6760487 |
-| Pasta cliente ARTIA (domínio `artia.com`) | 6797865 |
-| Projeto "Contrato 1 - TAXONE_Artia (Teste)" | 6797875 |
-| Pasta "01-Novembro / 2026" | 6797876 |
-| Pasta "02-Dezembro / 2026" | 6797877 |
-| Pasta "03-Janeiro / 2027" | 6797878 |
 | Responsável padrão: Flávia Rossi (user) | 310191 |
 | Campo personalizado "Solicitante" (hash) | d1ae7b3d993d3a867e01089edb5c98b0bf398993 |
 
-Tipos de atividade: CF = 718290 · CT = 718289 · ABAP = 718291 · GS = 718292
+Tipos de atividade (folder_type): CF = 718290 · CT = 718289 · ABAP = 718291 · GS = 718292
 
-Equipes (Etapa 3): Consultor Funcional 16064 (Igor Quirino) · Gerente Suporte 16065 (Roger Munhoz) ·
-ABAP 16066 (vazia) · Consultor Técnico 16067 (vazia)
+Equipes (Etapa 3): Consultor Funcional 16064 · Gerente Suporte 16065 (Roger Munhoz) · ABAP 16066 (Igor Quirino) ·
+Consultor Técnico 16067. Consultar a composição atual a cada execução.
 
-Atividades de saldo em "01-Novembro / 2026":
+## Mapeamento domínio → cliente → contrato
 
-| Cargo | Atividade | Estimado | Real (09/11) |
+| Domínio(s) | Cliente (pasta) | Contrato(s) / projeto | Destino |
 |---|---|---|---|
-| CF | 34022714 | 6h | 0h |
-| CT | 34022715 | 12h | 0h |
-| ABAP | 34022717 | 5h | 0h |
-| GS | 34022718 | 2h | 0h |
+| aviva.com.br | AVIVA | 6807837 (BPO CARGAS) e 6807836 (Suporte Tax One) | 2 contratos → triagem |
+| grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato, mas **sem pasta Dez/26** (meses começam em Jan/27) → triagem |
+| fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato, mas **sem pasta Dez/26** (começa em Jan/27) → triagem |
+| verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
+| la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
+| lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
+| cafbrasil.com.br | CAF | 6807847 | 1 contrato (verificar pasta do mês) |
 
-> Observação: as atividades de saldo são identificadas pelo **título** (CF/CT/ABAP/GS); elas não têm
-> "Tipo de Atividade" preenchido. As atividades criadas pela rotina recebem o Tipo de Atividade (CF no início).
+Observações:
+- Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
+- Quando o mês de recebimento não tiver pasta no contrato, a atividade vai para a triagem com a observação na descrição.
+- Atividades de saldo do contrato Loja Elétrica (Dez/26): CF 34091492 (50h) · GS 34091493 (8h).
 
 ## Regras implementadas
 
-**Etapa 1**
-- Cliente = domínio do remetente → pasta com o nome da empresa no grupo 6681502.
-- 1 contrato (projeto) na pasta → cria na subpasta do mês de recebimento; início = dia 1, término = último dia do mês.
-- Mais de 1 contrato → cria na triagem 6760487 e notifica "aguarda triagem".
-- Resposta (RE:/RES:) de assunto já existente → acrescenta o e-mail à descrição, não cria atividade.
-- Título = assunto; Descrição = corpo + rodapé `[Rotina Suporte]` (marcador que identifica atividades da rotina);
-  Responsável = Flávia Rossi; Solicitante = nome de exibição do remetente.
+**Etapa 1 – e-mails**
+- 1 atividade por conversa (assunto normalizado sem RE:/RES:/ENC:/FW:).
+- Se já existe atividade da conversa no grupo 6681502 (busca por título) → acrescentar os novos e-mails ao fim da
+  descrição (não criar outra).
+- Se não existe: criar **somente se a conversa tiver e-mail do cliente** (não só internos J2R). Solicitante = nome do
+  remetente do cliente (se o nome vier vazio, usar a parte local do e-mail).
+- E-mails com credenciais/senhas não são copiados para o Artia.
+- Título = assunto; Descrição = e-mails em ordem cronológica + rodapé `[Rotina Suporte] Criada automaticamente…`
+  (marcador que identifica atividades da rotina); Responsável = Flávia Rossi; Solicitante = campo personalizado.
+- Pasta do mês (1 contrato): início = dia 1, término = último dia do mês, Tipo = CF, estimativa conforme Etapa 2.
+- Triagem (2+ contratos ou sem pasta do mês): sem estimativa (saldo só se aplica quando a atividade for movida ao contrato).
+- **Particularidade da API:** ao *criar*, o Artia remove as quebras de linha e o travessão "–" do título. Criar com
+  descrição curta e em seguida *atualizar* com a descrição completa usando `<br>` (o update preserva). Usar "-" no título.
+- Notificação Teams (webhook do Power Automate, Adaptive Card):
+  - Criada no contrato: "uma atividade foi criada para o cliente [Cliente], pela pessoa [Solicitante] no Projeto [Projeto]"
+    (+ "CONTRATO NÃO POSSUI SALDO DE HORAS PARA EXECUÇÃO DA ATIVIDADE." quando saldo ≤ 0).
+  - Triagem: "um ticket foi aberto pela pessoa [Solicitante] e pela empresa [Empresa] e aguarda triagem na pasta [Pasta]".
+  - Atualizações de descrição não notificam.
 
 **Etapa 2 – saldo por cargo** (cargo = Tipo de Atividade da atividade da rotina)
 `saldo = estimado(cargo) − real(cargo) − Σ reservas das outras atividades da rotina do mesmo cargo`
@@ -51,47 +66,38 @@ Atividades de saldo em "01-Novembro / 2026":
 - saldo ≥ 2h → estimativa 2h · 0 < saldo < 2h → estimativa = saldo · saldo ≤ 0 → sem estimativa
   + comentário "CONTRATO NÃO POSSUI SALDO DE HORAS PARA EXECUÇÃO DA ATIVIDADE." (e na notificação).
 - Estimativa alterada manualmente (≠ 2h) → passa a reservar o novo valor.
-- As atividades de saldo nunca têm o esforço estimado alterado.
+- As atividades de saldo nunca têm o esforço estimado alterado. Recalcular a cada execução.
 
 **Etapa 3 – espelhamento de apontamentos**
-- Apontamento em atividade da rotina → identifica a equipe do autor → duplica (data, início, duração,
-  observação) na atividade de saldo do cargo, limitado ao que falta para o real chegar ao estimado.
+- Apontamento em atividade da rotina → equipe do autor → duplica (data, início, duração, observação) na atividade de
+  saldo do cargo da equipe, limitado ao que falta para o real chegar ao estimado.
+- O espelho fica em nome do usuário da integração (a API não aponta em nome de terceiros).
+- Se a equipe do autor mudar, o espelho é movido para a atividade de saldo da equipe atual.
+- Manter o mapa de espelhos abaixo para não duplicar.
+
+#### Mapa de apontamentos espelhados
+| Origem (atividade/apontamento) | Destino (saldo/apontamento) | Horas |
+|---|---|---|
+| 34023217 / 29207528 (teste ARTIA) | ABAP 34022717 / 29207590 | 3h — pasta de teste ARTIA removida em dez/26 |
 
 ## Histórico de execuções
 
-### 09/11/2026 (manual)
-- Último e-mail processado: recebido em 2026-11-09T13:39:22Z (processar a partir deste horário na próxima execução).
-- Criada atividade 34023217 "Erro de parâmetro Taxone (Teste rotina claude)" em "01-Novembro / 2026",
-  tipo CF, 2h estimadas (saldo CF 6h → 4h livres após a reserva), solicitante Igor de Paula Quirino.
-- Notificação Teams: **não enviada** — o host do webhook do Power Automate está bloqueado pela política de rede do ambiente.
-- Etapa 3: nenhum apontamento nas atividades da rotina até o momento.
-- E-mails de outros clientes (Logicalis, FIAP/Alura) e o informativo interno foram ignorados nesta fase de teste.
+### Fase de testes (09/11/2026, cliente ARTIA)
+- 4 execuções manuais: criação da atividade de teste 34023217, notificação Teams (HTTP 202), recálculo CF→ABAP,
+  espelhamento do apontamento 29207528 (3h) na atividade de saldo ABAP. A pasta de teste ARTIA (6797865) não existe mais.
 
-### 09/11/2026 – 2ª execução (manual)
-- Notificação Teams da atividade 34023217 reenviada após liberação de rede: webhook respondeu HTTP 202.
-- Nenhum e-mail novo após 2026-11-09T13:39:22Z.
-- Atividade 34023217 alterada manualmente: Tipo CF → ABAP e estimativa 2h → 3h.
-  Recálculo: saldo ABAP = 5h estimado − 0h real − 0h de outras reservas = 5h ≥ 3h → mantém 3h, reservadas do ABAP
-  (sobram 2h livres no ABAP). A reserva de 2h no CF foi liberada (CF volta a 6h livres).
-  Nenhuma alteração gravada no Artia; atividades de saldo inalteradas.
+### 02/12/2026 – carga inicial de produção (e-mails de 01–02/12) — manual, **sem notificações Teams**
+- 57 e-mails lidos (01/12 00:00 → 02/12 20:13:49Z).
+- Criadas 17 atividades:
+  - Loja Elétrica, pasta "01 - Dezembro / 26": 34133949 "Relatório de Saldos de Estoques" (CF, 2h; saldo CF 50h → 48h livres).
+  - Triagem 6760487 (16): 34133951 Lafaiete (VERO) · 34133952 XML duplicados (ALURA) · 34133953 Dump SAPLSAFE (Logicalis) ·
+    34133954 Erro JOB J2R (CEREAL) · 34133959 SAFX52 (CEREAL) · 34133960 Resetar senha (CEREAL) ·
+    34133961 Tracker carta de correção (AVIVA) · 34133962 Template energia Sauipe (AVIVA) · 34133963 DIFAL Sauipe (AVIVA) ·
+    34133964 REINF PM3 (ALURA) · 34133965 Carga CTRQ GO (AVIVA) · 34133966 Template energia CTRQ (AVIVA) ·
+    34133967 Entradas Capere (AVIVA) · 34133968 Carregamento NFs PM3 (ALURA/Hirano) · 34133969 Carga CTRQ SP (AVIVA) ·
+    34133970 Carga Sauipe (AVIVA).
+- Atualizadas (descrição): 33970122 "Erro job ZSAFE017" (Logicalis) e 33872099 "Apuração retenções - Registro F600" (ALURA).
+- Ignoradas (só e-mails internos, sem atividade existente): VSTP código de serviço, Logicalis Criação Usuário Onesource
+  (contém credenciais), CAF BRASIL falha processamento, NFe ENERGIA ELETRICA SAUIPE.
 - Etapa 3: nenhum apontamento nas atividades da rotina.
-
-### 09/11/2026 – 3ª execução (manual)
-- E-mails novos (13:51–13:54Z): Logicalis (cronograma jobs OBTI) e Cereal (SPED K290/K291/K292 e "VALOR ERRADO NO SPED")
-  — fora do escopo de teste (só ARTIA), ignorados. Último e-mail visto: 2026-11-09T13:54:58Z.
-- Etapa 3: apontamento 29207528 na atividade 34023217 (Igor Quirino, equipe Consultor Funcional, 09/11 09:00–12:00, 3h,
-  "Apontamento de teste") → espelhado na atividade de saldo CF 34022714 como apontamento 29207536 (3h; CF 6h → real 3h, cabe inteiro).
-  Obs.: o espelho fica registrado em nome do usuário da integração (José Carlos Antunes); a API não permite apontar em nome de outra pessoa.
-- Etapa 2: atividade 34023217 (ABAP, 3h estimadas, 3h reais) — reserva remanescente = 0h. Saldo ABAP livre = 5h; CF livre = 3h.
-
-#### Mapa de apontamentos espelhados (evita duplicar em execuções futuras)
-| Origem (atividade/apontamento) | Destino (saldo/apontamento) | Horas |
-|---|---|---|
-| 34023217 / 29207528 | ABAP 34022717 / 29207590 | 3h |
-
-### 09/11/2026 – 4ª execução (manual)
-- Igor Quirino movido da equipe Consultor Funcional para ABAP.
-- Espelho do apontamento 29207528 refeito: criado 29207590 na atividade de saldo ABAP (3h) e excluído o espelho anterior
-  29207536 da atividade CF (que tinha sido criado pela própria rotina).
-- Saldos: CF 6h livres · CT 12h · ABAP 5h estimado / 3h real → 2h livres · GS 2h.
-- Regra: se a equipe do autor de um apontamento mudar, o espelho é movido para a atividade de saldo da equipe atual.
+- **Último e-mail processado: 2026-12-02T20:13:49Z** (processar a partir deste horário na próxima execução).
