@@ -33,6 +33,7 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br | CAF | 6807847 | 1 contrato (verificar pasta do mês) |
+| despegar.com, decolar.com | Despegar/Decolar (**a confirmar**) | não mapeado | → triagem até definir cliente/contrato |
 
 Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
@@ -129,3 +130,13 @@ Observações:
   - "Logicalis Criacao Usuario Onesource REINF" (só e-mail interno J2R, contém credenciais) → ignorado.
 - Etapa 2: sem outras alterações. Etapa 3: nenhum apontamento.
 - **Último e-mail processado: 2026-12-03T12:46:40Z**
+
+### 03/12/2026 11:06 (BRT) – execução agendada
+- 2 e-mails novos:
+  - "São Paulo (IBGE 3550308) - Erro 637 para tomador estrangeiro nas lojas" (Andrés González, despegar.com — domínio
+    ainda não mapeado) → criada **34136625** na triagem. Teams enviado (HTTP 202).
+  - "RES: Usuário Bloqueado" (resposta do Suporte J2R) → descrição da 34135513 atualizada (sem Teams).
+- Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
+- Obs.: o filtro por data da busca de e-mails na caixa compartilhada às vezes volta vazio; passar a listar os mais
+  recentes (ordem decrescente) e comparar com o último processado.
+- **Último e-mail processado: 2026-12-03T13:54:15Z**
