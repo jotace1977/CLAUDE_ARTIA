@@ -34,6 +34,7 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br | CAF | 6807847 | 1 contrato (verificar pasta do mês) |
 | despegar.com, decolar.com | Despegar/Decolar (**a confirmar**) | não mapeado | → triagem até definir cliente/contrato |
+| sky.com.br, terceiro-sky.com.br | SKY (**a confirmar**) | não mapeado | → triagem até definir cliente/contrato |
 
 Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
@@ -154,3 +155,11 @@ Observações:
 - Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
 - **Último e-mail processado: 2026-12-03T16:02:25Z**
 - 03/12/2026 14:05 (BRT): sem e-mails novos; sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-03T16:02:25Z.
+- 03/12/2026 15:05 (BRT): 4 e-mails novos.
+  - Criadas na triagem (com notificação Teams HTTP 202): 34138203 "Avaliação de impacto das novas tags da NT 2026.008 no DFE"
+    (SKY - Lucas Augusto Rehder De Oliveira; cliente não mapeado, incluído na tabela como "a confirmar") e 34138204
+    "REGISTRO K290, K291 E K292" (CEREAL - Patricia Wohnrath de Moraes; conversa iniciada em nov/26, só e-mail J2R no
+    período, mas com e-mails da cliente no encadeamento → histórico anterior resumido na descrição).
+  - Atualizada: 34133954 "Erro JOB J2R" (Gabriela: ticket #210919 aberto na Thomson Reuters).
+  - Sem alterações de estimativa; nenhum apontamento.
+  - **Último e-mail processado: 2026-12-03T18:02:57Z**
