@@ -140,3 +140,11 @@ Observações:
 - Método: listar os e-mails mais recentes da caixa (ordem decrescente) e comparar com o último processado
   (confere também o total da caixa).
 - **Último e-mail processado: 2026-12-03T13:54:15Z**
+
+### 03/12/2026 12:05 (BRT) – execução agendada
+- 2 e-mails novos (respostas em conversas existentes, sem Teams):
+  - "RE: Usuário Bloqueado" (Gabriela Lino: usuário ativado no Taxone Produção) → descrição da 34135513 atualizada.
+  - "RE: Erro JOB J2R" (Deocleciano Neto: causa no gerenciamento de logs SAP; pede abertura de chamado na TR) →
+    descrição da 34133954 atualizada.
+- Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
+- **Último e-mail processado: 2026-12-03T14:50:11Z**
