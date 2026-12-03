@@ -137,6 +137,6 @@ Observações:
     ainda não mapeado) → criada **34136625** na triagem. Teams enviado (HTTP 202).
   - "RES: Usuário Bloqueado" (resposta do Suporte J2R) → descrição da 34135513 atualizada (sem Teams).
 - Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
-- Obs.: o filtro por data da busca de e-mails na caixa compartilhada às vezes volta vazio; passar a listar os mais
-  recentes (ordem decrescente) e comparar com o último processado.
+- Método: listar os e-mails mais recentes da caixa (ordem decrescente) e comparar com o último processado
+  (confere também o total da caixa).
 - **Último e-mail processado: 2026-12-03T13:54:15Z**
