@@ -119,3 +119,13 @@ Observações:
 - 03/12/2026 07:06 (BRT): sem e-mails novos; sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-02T21:04:37Z.
 - 03/12/2026 08:06 (BRT): sem e-mails novos (conferido: mais recente da caixa ainda é 2026-12-02T21:04:37Z); sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-02T21:04:37Z.
 - 03/12/2026 09:06 (BRT): sem e-mails novos (conferido: mais recente da caixa ainda é 2026-12-02T21:04:37Z); sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-02T21:04:37Z.
+
+### 03/12/2026 10:05 (BRT) – execução agendada
+- 3 e-mails novos (09:38–09:46):
+  - "Usuário Bloqueado" (Fernando Medeiros, Loja Elétrica) → criada **34135513** na pasta "01 - Dezembro / 26" (CF, 2h;
+    saldo CF 50h − 0h real − 2h reserva da 34133949 = 48h → estimativa 2h; agora 46h livres). Teams enviado (HTTP 202).
+  - "RES: RITM0254678 - SPED ECD 2025 - TAX ONE" (Felipe Ueda, Logicalis; sem atividade existente) → criada **34135514**
+    na triagem (2 contratos), com resumo do histórico da conversa desde 05/11. Teams enviado (HTTP 202).
+  - "Logicalis Criacao Usuario Onesource REINF" (só e-mail interno J2R, contém credenciais) → ignorado.
+- Etapa 2: sem outras alterações. Etapa 3: nenhum apontamento.
+- **Último e-mail processado: 2026-12-03T12:46:40Z**
