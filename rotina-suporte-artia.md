@@ -34,7 +34,7 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br | CAF | 6807847 | 1 contrato (verificar pasta do mês) |
 | despegar.com, decolar.com | Despegar/Decolar (**a confirmar**) | não mapeado | → triagem até definir cliente/contrato |
-| sky.com.br, terceiro-sky.com.br | SKY (**a confirmar**) | não mapeado | → triagem até definir cliente/contrato |
+| sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | atividade 34138203 movida manualmente para o projeto em 04/12; sem pasta do mês conhecida → **a confirmar** (triagem até confirmar) |
 
 Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
@@ -194,3 +194,9 @@ Observações:
 - 1 e-mail: "RES: Urgente: Problemas de rejeição de IE" (Isabela/CAF, 09:04) – erro de IE no DFE voltou a ocorrer (CAF BRESSER). CAF sem pasta do mês → criada **34142202** na triagem, com resumo do histórico de 16-17/11. Teams: "aguardando triagem" (202).
 - Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
 - **Último e-mail processado: 2026-12-04T12:04:47Z**
+
+### 04/12/2026 10:05 (BRT) – execução agendada
+- 3 e-mails, todos em conversas existentes (sem Teams): Flávia (09:19) em 34142202 "Urgente: Problemas de rejeição de IE" (CAF); Rodrigo Teixeira (09:51, cobra docs da antiga consultoria) em 34133949 "Relatório de Saldos de Estoques" (Loja Elétrica); Carlos Lista (09:54, aceita reunião) em 34138203 NT 2026.008 (SKY).
+- Observado: 34138203 foi movida manualmente para o projeto "PS_064_2026 - SKY - SUPORTE DF-E SAAS" (6807850); tabela de mapeamento atualizada.
+- Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
+- **Último e-mail processado: 2026-12-04T12:54:33Z**
