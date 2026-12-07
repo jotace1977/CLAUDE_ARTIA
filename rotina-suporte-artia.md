@@ -33,8 +33,8 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br | CAF | 6807847 | 1 contrato (verificar pasta do mês) |
-| despegar.com, decolar.com | Despegar/Decolar (**a confirmar**) | não mapeado | → triagem até definir cliente/contrato |
-| sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | atividade 34138203 movida manualmente para o projeto em 04/12; sem pasta do mês conhecida → **a confirmar** (triagem até confirmar) |
+| despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
+| sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 
 Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
@@ -245,3 +245,8 @@ Observações:
 - 07/12/2026 05:05 (BRT): sem e-mails novos (total da caixa inalterado: 4764); sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-06T13:05:26Z.
 - 07/12/2026 06:05 (BRT): sem e-mails novos (total da caixa inalterado: 4764); sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-06T13:05:26Z.
 - 07/12/2026 07:05 (BRT): sem e-mails novos (total da caixa inalterado: 4764); sem alterações de estimativa; nenhum apontamento. Último e-mail processado permanece 2026-12-06T13:05:26Z.
+
+### 07/12/2026 08:20 (BRT) – decisões do usuário
+- SKY: novos chamados continuam indo para a **triagem**.
+- Despegar/Decolar: cliente DECOLAR, contrato "PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27" (6807833); pasta Dez/26 = 6811165. Novos chamados passam a ir para a pasta do mês.
+- A atividade 34136625 (Erro 637, Despegar, criada em 03/12) continua na triagem; não foi movida.
