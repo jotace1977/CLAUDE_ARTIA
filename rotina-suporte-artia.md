@@ -250,3 +250,8 @@ Observações:
 - SKY: novos chamados continuam indo para a **triagem**.
 - Despegar/Decolar: cliente DECOLAR, contrato "PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27" (6807833); pasta Dez/26 = 6811165. Novos chamados passam a ir para a pasta do mês.
 - A atividade 34136625 (Erro 637, Despegar, criada em 03/12) continua na triagem; não foi movida.
+
+### 07/12/2026 08:05 (BRT) – execução agendada
+- 1 e-mail novo, em conversa existente (sem Teams): Isabela Novaes Vieira (CAF, 08:04) informa que o erro de IE voltou a ocorrer nas emissões para a filial Bresser (agradece a NF 5250) → descrição da 34142202 "Urgente: Problemas de rejeição de IE" atualizada (segue na triagem).
+- Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
+- **Último e-mail processado: 2026-12-07T11:04:33Z**
