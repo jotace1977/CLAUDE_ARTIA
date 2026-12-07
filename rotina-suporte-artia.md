@@ -278,3 +278,10 @@ Observações:
   - "ENC: Referência literária - Palestra Eduardo sobre Liderança." (Érica Santos para todos@) → comunicado interno, ignorado.
 - Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
 - **Último e-mail processado: 2026-12-07T13:53:54Z**
+
+### 07/12/2026 12:06 (BRT) – execução agendada
+- 5 e-mails novos, nenhuma atividade criada (sem Teams).
+- 34143275 "Carregamento template FromTo" (ALURA/Hirano, triagem, status "Atendido (Aguardando validação)"): acrescentados Martina 11:17 (novo erro, prints), Lucimara 11:47 e 11:57 (pediu os arquivos), Martina 12:01 (enviou 2 arquivos). Chamado reaberto na prática; status não alterado pela rotina.
+- 34136625 Despegar Erro 637: acrescentada cobrança do Andrés (11:39). A atividade já está na pasta "08- Dezembro / 26" do contrato DECOLAR (movida manualmente); pasta mantida.
+- Etapa 3: sem novos apontamentos.
+- **Último e-mail processado: 2026-12-07T15:01:19Z**
