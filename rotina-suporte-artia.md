@@ -328,3 +328,10 @@ Observações:
 - **Etapa 3:** apontamento 29412899 (Flávia, equipe Gerente Suporte, 1h, 07/12 09:30) em 34149813 → espelhado em GS 34145436 (apontamento 29413655).
 - Etapa 2 (CAF): CF 5h − 0 real − reservas (34142202 = 4h; 34149813 = 2h − 1h) = **0h** → novas atividades CF da CAF ficarão sem estimativa + aviso "sem saldo". GS 5h − 1h = 4h.
 - **Último e-mail processado: 2026-12-07T20:42:39Z**
+
+### 07/12/2026 19:05 (BRT) – execução agendada
+- 1 e-mail: Lucimara (19:01) em 34150313 "TEMPLATE F100/F120 EFD CONTRIBUIÇÕES SAUIPE" (AVIVA): carga F100/F120 10/2026 concluída, evidências enviadas para validação. Sem criações/Teams.
+- Triagem manual: 34150313 e 34151089 classificadas como CF com 3h cada (pendência de tipo/estimativa resolvida).
+- Etapa 2 (CF, AVIVA BPO): 44h − 1h real − 25h reservadas (6×3h + 34133963 1h restante + 2×3h F100/F120) = **18h livres**.
+- Etapa 3: sem novos apontamentos.
+- **Último e-mail processado: 2026-12-07T22:01:09Z**
