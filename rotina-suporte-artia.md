@@ -285,3 +285,7 @@ Observações:
 - 34136625 Despegar Erro 637: acrescentada cobrança do Andrés (11:39). A atividade já está na pasta "08- Dezembro / 26" do contrato DECOLAR (movida manualmente); pasta mantida.
 - Etapa 3: sem novos apontamentos.
 - **Último e-mail processado: 2026-12-07T15:01:19Z**
+
+### 07/12/2026 13:06 (BRT) – execução agendada
+- 1 e-mail novo: Martina 12:08 acrescentada em 34143275 (FromTo Hirano): erro ocorre também fora de template, "é erro de login e não de arquivo". Sem criações, sem Teams; Etapa 3 sem novos apontamentos.
+- **Último e-mail processado: 2026-12-07T15:08:45Z**
