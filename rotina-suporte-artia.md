@@ -32,7 +32,7 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
-| cafbrasil.com.br | CAF | 6807847 | 1 contrato (verificar pasta do mês) |
+| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato (verificar pasta do mês); ctrens incluído em 07/12 por ser do grupo CAF (cafmobility) — **a confirmar** |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 
@@ -260,3 +260,12 @@ Observações:
 - 2 e-mails novos, em conversa existente (sem Teams): Flávia Rossi (08:20, para Fabiana — seguirão com causa raiz e cancelamento da NF; 08:21, para Isabela — seguem na análise) → descrição da 34142202 "Urgente: Problemas de rejeição de IE" atualizada (segue na triagem).
 - Etapa 2: sem alterações. Etapa 3: nenhum apontamento.
 - **Último e-mail processado: 2026-12-07T11:21:48Z**
+
+### 07/12/2026 10:05 (BRT) – execução agendada
+- 5 e-mails novos:
+  - "946 - Rejeição: Informado código de benefício fiscal incorreto ou inexistente na UF [nItem: 1]" (Fabiana Giupato, CTRENS, 09:44 — CBENEF SP04999/CST 41 da NF 5247) → criada **34149813** na triagem (ctrens tratado como CAF). Teams enviado (HTTP 202).
+  - "NF DEVOLUÇÃO ICMS DESONERADO CTRQ" (Luana Urzeda, AVIVA, 09:43 + reenvio 09:44) → criada **34149814** na triagem (2 contratos). Teams enviado (HTTP 202).
+  - Isabela (CAF, 09:51 — 4 notas paradas na filial HTL e 1 na CGC, todas com rejeição de IE) → descrição da 34142202 atualizada.
+  - Suporte J2R (09:49, "em análise") → descrição da 34133952 "Arquivos XML duplicados…" (ALURA) atualizada; observado que foi movida manualmente para a pasta "01- Dezembro / 26" (6811505).
+- Etapa 2: sem alterações (atividades novas na triagem, sem estimativa). Etapa 3: nenhum apontamento.
+- **Último e-mail processado: 2026-12-07T12:51:00Z**
