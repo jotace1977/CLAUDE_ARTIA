@@ -40,6 +40,7 @@ Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
 - Quando o mês de recebimento não tiver pasta no contrato, a atividade vai para a triagem com a observação na descrição.
 - Atividades de saldo do contrato Loja Elétrica (Dez/26): CF 34091492 (50h) · GS 34091493 (8h).
+- Atividades de saldo do contrato AVIVA BPO CARGAS (6807837, pasta "12- Dezembro / 26" = 6811197): CF-TAX ONE 34087181 (44h) · GS 34087182 (8h). Não há saldo CT nem Desenvolvimento nessa pasta.
 
 ## Regras implementadas
 
@@ -81,6 +82,7 @@ Observações:
 | Origem (atividade/apontamento) | Destino (saldo/apontamento) | Horas |
 |---|---|---|
 | 34023217 / 29207528 (teste ARTIA) | ABAP 34022717 / 29207590 | 3h — pasta de teste ARTIA removida em dez/26 |
+| 34133963 / 29411828 (Lucimara, CF, 03/12 16:00) | CF-TAX ONE 34087181 / 29412645 (AVIVA BPO CARGAS Dez/26) | 1h |
 
 ## Histórico de execuções
 
@@ -309,3 +311,11 @@ Observações:
 ### 07/12/2026 16:05 (BRT) – execução agendada
 - 1 e-mail: Roger Munhoz (15:22) em 34149814 "NF DEVOLUÇÃO ICMS DESONERADO CTRQ" (AVIVA) – cenário novo, encaminhado à fábrica de software. Sem criações/Teams; Etapa 3 sem novos apontamentos.
 - **Último e-mail processado: 2026-12-07T18:22:12Z**
+
+### 07/12/2026 17:05 (BRT) – execução agendada
+- 1 e-mail: "Password reset request" (Thomson Reuters, 17:04) – notificação de senha → ignorado (não copiar credenciais).
+- Triagem manual da Flávia: atividades AVIVA movidas para a pasta "12- Dezembro / 26" do contrato BPO CARGAS (6811197), inclusive 34149814 (tipo Desenvolvimento, 5h, resp. Roger), 34150313 e 34151089 (sem tipo e sem estimativa).
+- **Etapa 3 (primeiro espelho de produção):** apontamento 29411828 (Lucimara/equipe Consultor Funcional, 1h, 03/12 16:00) em 34133963 "DIFAL SAUIPE NF ENTRADA" → espelhado em CF-TAX ONE 34087181 (apontamento 29412645).
+- Etapa 2 (CF, contrato AVIVA BPO): 44h − 1h real − 19h reservadas (34133962/65/66/67/69/70 = 3h cada; 34133963 = 2h − 1h) = **24h livres**. Estimativas manuais preservadas.
+  Pendências (não alteradas pela rotina): 34133961 é CT (2h) e 34149814 é Desenvolvimento (5h), mas a pasta não tem atividade de saldo desses cargos; 34150313/34151089 estão sem tipo/estimativa.
+- **Último e-mail processado: 2026-12-07T20:04:09Z**
