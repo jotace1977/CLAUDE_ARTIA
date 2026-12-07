@@ -297,3 +297,11 @@ Observações:
   - Roger Munhoz (14:03) em 34143275 "Carregamento template FromTo" (Hirano): senha de conexão com o Tax One estava vencida; pede novo teste.
 - Etapa 3: sem novos apontamentos.
 - **Último e-mail processado: 2026-12-07T17:03:55Z**
+
+### 07/12/2026 15:06 (BRT) – execução agendada
+- 6 e-mails novos, nenhuma criação (sem Teams):
+  - 34142202 "Urgente: Problemas de rejeição de IE" (CAF): Suporte 14:29 (notas Bresser aprovadas manualmente incluindo a tag IE no bloco Entrega; Sefaz passou a validar — cliente deve corrigir na origem), Flávia 14:35 (mesma ação para Guido Caloi, aprovadas), Isabela 14:40 e 14:42 (vão verificar adequação com a TI).
+  - 34143275 "Carregamento template FromTo" (Hirano): Martina 14:15 "Deu certo" (resolvido após renovar a senha de conexão).
+  - "Logicalis - Cronograma - Agendamento de Jobs OBTI /MSAFX/" (Deocleciano, 14:57): só e-mail interno J2R nesta execução e sem atividade existente (conversa iniciada em nov/26) → ignorado.
+- Etapa 3: sem novos apontamentos.
+- **Último e-mail processado: 2026-12-07T17:57:32Z**
