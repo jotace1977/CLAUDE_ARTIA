@@ -32,7 +32,7 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
-| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens incluído em 07/12 por ser do grupo CAF (cafmobility) — **a confirmar** |
+| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens = CAF (grupo cafmobility) — **confirmado pelo usuário em 07/12** |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 
