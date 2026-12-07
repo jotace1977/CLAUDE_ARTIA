@@ -19,7 +19,7 @@ no branch `claude/upbeat-hawking-jcxlpp`.
 
 Tipos de atividade (folder_type): CF = 718290 · CT = 718289 · ABAP = 718291 · GS = 718292
 
-Equipes (Etapa 3): Consultor Funcional 16064 · Gerente Suporte 16065 (Roger Munhoz) · ABAP 16066 (Igor Quirino) ·
+Equipes (Etapa 3): Consultor Funcional 16064 · Gerente Suporte 16065 (Flávia Rossi, conforme composição de 07/12) · ABAP 16066 (Igor Quirino) ·
 Consultor Técnico 16067. Consultar a composição atual a cada execução.
 
 ## Mapeamento domínio → cliente → contrato
@@ -32,7 +32,7 @@ Consultor Técnico 16067. Consultar a composição atual a cada execução.
 | verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
-| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato (verificar pasta do mês); ctrens incluído em 07/12 por ser do grupo CAF (cafmobility) — **a confirmar** |
+| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens incluído em 07/12 por ser do grupo CAF (cafmobility) — **a confirmar** |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 
@@ -41,6 +41,7 @@ Observações:
 - Quando o mês de recebimento não tiver pasta no contrato, a atividade vai para a triagem com a observação na descrição.
 - Atividades de saldo do contrato Loja Elétrica (Dez/26): CF 34091492 (50h) · GS 34091493 (8h).
 - Atividades de saldo do contrato AVIVA BPO CARGAS (6807837, pasta "12- Dezembro / 26" = 6811197): CF-TAX ONE 34087181 (44h) · GS 34087182 (8h). Não há saldo CT nem Desenvolvimento nessa pasta.
+- Atividades de saldo do contrato CAF (6807847, pasta "01- Dezembro / 26" = 6822823): CT 34145432 · CF 34145433 · ABAP 34145435 · GS 34145436 (5h cada).
 
 ## Regras implementadas
 
@@ -83,6 +84,7 @@ Observações:
 |---|---|---|
 | 34023217 / 29207528 (teste ARTIA) | ABAP 34022717 / 29207590 | 3h — pasta de teste ARTIA removida em dez/26 |
 | 34133963 / 29411828 (Lucimara, CF, 03/12 16:00) | CF-TAX ONE 34087181 / 29412645 (AVIVA BPO CARGAS Dez/26) | 1h |
+| 34149813 / 29412899 (Flávia, equipe Gerente Suporte, 07/12 09:30) | GS 34145436 / 29413655 (CAF Dez/26) | 1h |
 
 ## Histórico de execuções
 
@@ -319,3 +321,10 @@ Observações:
 - Etapa 2 (CF, contrato AVIVA BPO): 44h − 1h real − 19h reservadas (34133962/65/66/67/69/70 = 3h cada; 34133963 = 2h − 1h) = **24h livres**. Estimativas manuais preservadas.
   Pendências (não alteradas pela rotina): 34133961 é CT (2h) e 34149814 é Desenvolvimento (5h), mas a pasta não tem atividade de saldo desses cargos; 34150313/34151089 estão sem tipo/estimativa.
 - **Último e-mail processado: 2026-12-07T20:04:09Z**
+
+### 07/12/2026 18:05 (BRT) – execução agendada
+- 1 e-mail: Lucimara (17:42) em 34133952 "Arquivos XML duplicados…" (ALURA, pasta 6811505): não existem mais duplicidades.
+- Triagem manual: 34142202 (IE, CAF) e 34149813 (CBenef, CTRENS) movidas para a pasta "01- Dezembro / 26" do contrato CAF (6822823) — confirma na prática CTRENS = CAF.
+- **Etapa 3:** apontamento 29412899 (Flávia, equipe Gerente Suporte, 1h, 07/12 09:30) em 34149813 → espelhado em GS 34145436 (apontamento 29413655).
+- Etapa 2 (CAF): CF 5h − 0 real − reservas (34142202 = 4h; 34149813 = 2h − 1h) = **0h** → novas atividades CF da CAF ficarão sem estimativa + aviso "sem saldo". GS 5h − 1h = 4h.
+- **Último e-mail processado: 2026-12-07T20:42:39Z**
