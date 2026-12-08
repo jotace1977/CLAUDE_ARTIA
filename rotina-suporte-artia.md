@@ -27,7 +27,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | Domínio(s) | Cliente (pasta) | Contrato(s) / projeto | Destino |
 |---|---|---|---|
 | aviva.com.br | AVIVA | 6807837 (BPO CARGAS) e 6807836 (Suporte Tax One) | 2 contratos → triagem |
-| grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato, mas **sem pasta Dez/26** (meses começam em Jan/27) → triagem |
+| grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811519; as atividades CEREAL foram movidas para lá manualmente — constatado em 08/12) |
 | fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato, mas **sem pasta Dez/26** (começa em Jan/27) → triagem |
 | verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
@@ -35,6 +35,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens = CAF (grupo cafmobility) — **confirmado pelo usuário em 07/12** |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
 | ey.com, br.ey.com, gds.ey.com, ar.ey.com | EY | 6807839 (Mercury Tax One), 6810385 (Mercury DF-E), 6807841 (Microsoft), 6807842 (PMI), 6807843 (Medtronic) | vários contratos → triagem (incluído em 08/12) |
+| envu.com | ENVU | 6807844 (PS_204_2026 BPO TAX ONE) e 6817310 (PS_202_2026 Aditivo 2026/27) | 2 contratos → triagem (incluído em 08/12; e-mails da EY que tratam da ENVU também vão para a conversa ENVU) |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 
 Observações:
@@ -42,6 +43,7 @@ Observações:
 - Quando o mês de recebimento não tiver pasta no contrato, a atividade vai para a triagem com a observação na descrição.
 - Atividades de saldo do contrato Loja Elétrica (Dez/26): CF 34091492 (50h) · GS 34091493 (8h).
 - Atividades de saldo do contrato AVIVA BPO CARGAS (6807837, pasta "12- Dezembro / 26" = 6811197): CF-TAX ONE 34087181 (44h) · GS 34087182 (8h). Não há saldo CT nem Desenvolvimento nessa pasta.
+- Atividades de saldo do contrato CEREAL (6807838, pasta "01- Dezembro / 26" = 6811519): CF-TAX ONE 34088683 (80h) · ABAP 34088684 (16h) · GS 34088685 (16h).
 - Atividades de saldo do contrato CAF (6807847, pasta "01- Dezembro / 26" = 6822823): CT 34145432 · CF 34145433 · ABAP 34145435 · GS 34145436 (5h cada).
 
 ## Regras implementadas
@@ -86,6 +88,8 @@ Observações:
 | 34023217 / 29207528 (teste ARTIA) | ABAP 34022717 / 29207590 | 3h — pasta de teste ARTIA removida em dez/26 |
 | 34133963 / 29411828 (Lucimara, CF, 03/12 16:00) | CF-TAX ONE 34087181 / 29412645 (AVIVA BPO CARGAS Dez/26) | 1h |
 | 34149813 / 29412899 (Flávia, equipe Gerente Suporte, 07/12 09:30) | GS 34145436 / 29413655 (CAF Dez/26) | 1h |
+| 34133960 / 29416333 (Gabriela, CF, 02/12 14:00) | CF-TAX ONE 34088683 / 29416562 (CEREAL Dez/26) | 1h |
+| 34133960 / 29416369 (Gabriela, CF, 02/12 16:30) | CF-TAX ONE 34088683 / 29416564 (CEREAL Dez/26) | 1h |
 
 ## Histórico de execuções
 
@@ -367,3 +371,13 @@ Observações:
 - Etapa 2: CAF CF 5h − 0 espelhado − reservas (34142202 4h; 34149813 1h) = 0h. Etapa 3: sem novos apontamentos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T10:57:51Z**
 - 08/12/2026 09:05 (BRT): sem e-mails novos nem apontamentos novos; Welder segue sem equipe. **Último e-mail processado: 2026-12-08T10:57:51Z**
+
+### 08/12/2026 10:05 (BRT)
+- Etapa 1: 4 e-mails novos (encaminhamentos da Flávia de 2 conversas ENVU/EY). ENVU tem 2 contratos → triagem:
+  34154082 "ENVU - Serviços - Análise TaxOne 2ºQ | Ajustes 11/2026" (solicitante Eloisa Pereira/EY) e
+  34154083 "Envu- Relatorios Fechamento 11.2026" (solicitante Daniela Alves/ENVU). Mapeamento envu.com incluído.
+- Teams: 2 cards "Ticket aguardando triagem" (HTTP 202).
+- Constatado: CEREAL agora tem pasta Dez/26 (6811519) com saldos CF-TAX ONE 80h, ABAP 16h, GS 16h; as atividades CEREAL foram movidas para lá.
+- Etapa 3: 2 apontamentos da Gabriela (equipe CF, 1h cada, 02/12) em 34133960 "RESETAR SENHA - TAX ONE" → espelhados em CF-TAX ONE 34088683 (29416562, 29416564).
+- Etapa 2: CEREAL CF-TAX ONE 80h − 2h espelhadas = 78h livres. Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T12:38:32Z**
