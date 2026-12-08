@@ -19,8 +19,8 @@ no branch `claude/upbeat-hawking-jcxlpp`.
 
 Tipos de atividade (folder_type): CF = 718290 · CT = 718289 · ABAP = 718291 · GS = 718292
 
-Equipes (Etapa 3): Consultor Funcional 16064 · Gerente Suporte 16065 (Flávia Rossi, conforme composição de 07/12) · ABAP 16066 (Igor Quirino) ·
-Consultor Técnico 16067. Consultar a composição atual a cada execução.
+Equipes (Etapa 3): Consultor Funcional 16064 (Gabriela Lino, Lucimara) · Gerente Suporte 16065 (Flávia Rossi) · ABAP 16066 (Deocleciano Neto) ·
+Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figueiredo (312579) sem equipe. Consultar a composição atual a cada execução.
 
 ## Mapeamento domínio → cliente → contrato
 
@@ -341,3 +341,11 @@ Observações:
 - 07/12/2026 21:05 (BRT): sem e-mails novos nem apontamentos novos. **Último e-mail processado: 2026-12-07T22:01:09Z**
 - 07/12/2026 22:05 (BRT): sem e-mails novos nem apontamentos novos. **Último e-mail processado: 2026-12-07T22:01:09Z**
 - 07/12/2026 23:05 (BRT): sem e-mails novos nem apontamentos novos. **Último e-mail processado: 2026-12-07T22:01:09Z**
+
+### 08/12/2026 00:05 (BRT) – execução agendada
+- Sem e-mails novos.
+- Etapa 3: 2 apontamentos novos de **Welder Figueiredo (312579)**, que não pertence a nenhuma equipe → **não espelhados** (cargo indefinido), pendente de definição:
+  - 29414614 (07/12 13:00, 3h) em 34133951 "URGENTE - Falha na integração com a Prefeitura de Conselheiro Lafaiete/MG" (VERO, agora na pasta "12- Março / 27" do contrato PS_122_2025 VERO DF-E, 6811475; CF, 6h);
+  - 29414616 (07/12 16:00, 2h) em 34142202 "Urgente: Problemas de rejeição de IE" (CAF, 6822823; CF, 4h).
+- Etapa 2: VERO DF-E (pasta 6811475): CF-DFe 34088535 48h − 0 espelhado − 6h reserva (34133951) = 42h livres; GS-DFe 34088536 12h. CAF CF segue 0h livre (sem espelho, reserva da 34142202 continua 4h).
+- **Último e-mail processado: 2026-12-07T22:01:09Z**
