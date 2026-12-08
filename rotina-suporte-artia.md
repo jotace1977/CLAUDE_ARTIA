@@ -408,3 +408,10 @@ Observações:
 - Constatado: ALURA agora tem pasta Dez/26 (6811505) com saldos CF 24h, CT 8h, GS 6h.
 - Etapa 2: ALURA CF 24h − estimativas 10h = 14h livres; CAF CF 0h. Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T15:40:06Z**
+
+### 08/12/2026 14:05 (BRT)
+- Etapa 1: 3 e-mails novos, todos de conversas existentes (sem criação, sem Teams):
+  - CAF "Solicitação de apoio durante análise do sistema pelo TI" (34153597): Isabela 13:11 pede aprovação das NF 257 (CGC) e 7087 (CO); Flávia 13:42 — notas aprovadas.
+  - SKY "Atualização do DFE" (34154839): Lucas 14:02 pergunta se podem entrar já às 14h.
+- Etapa 2/3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T17:03:11Z**
