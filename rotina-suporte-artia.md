@@ -437,3 +437,12 @@ Observações:
 - Teams: 2 cards (ALURA criada no contrato; VERO triagem) — HTTP 202.
 - Etapa 2: ALURA CF 24h − estimativas 12h = 12h livres. Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T19:48:19Z**
+
+### 08/12/2026 18:05 (BRT)
+- Etapa 1: 3 e-mails novos.
+  - AVIVA "ACESSO EMISSÃO DE NF TRACKER USUARIO" (Luana, prioridade alta): criada 34157204 na triagem (2 contratos) — acesso ao Tracker para a nova integrante Maria de Sousa Alves.
+  - VERO/Sigamat "Erro comunicação DFE homologação x Protheus" (34156730): Suporte 17:22 criou nova chave de acesso (**chave não copiada**). Constatado: atividade já triada pela Flávia e movida para VERO DF-E "09- Dezembro / 26" (6811472), estimativa 2h, resp. Roger, status Atendido.
+  - ALURA "VSTP - DUVIDA INSS" (34156731): Lucimara 17:31 enviou o relatório gerado na reunião.
+- Teams: 1 card "Chamado aguardando triagem" (AVIVA) — HTTP 202.
+- Etapa 2/3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T20:32:00Z**
