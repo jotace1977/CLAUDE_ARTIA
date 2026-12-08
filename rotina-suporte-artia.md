@@ -34,6 +34,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens = CAF (grupo cafmobility) — **confirmado pelo usuário em 07/12** |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
+| ey.com, br.ey.com, gds.ey.com, ar.ey.com | EY | 6807839 (Mercury Tax One), 6810385 (Mercury DF-E), 6807841 (Microsoft), 6807842 (PMI), 6807843 (Medtronic) | vários contratos → triagem (incluído em 08/12) |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 
 Observações:
@@ -356,3 +357,12 @@ Observações:
 - 08/12/2026 05:05 (BRT): sem e-mails novos nem apontamentos novos; Welder segue sem equipe. **Último e-mail processado: 2026-12-07T22:01:09Z**
 - 08/12/2026 06:05 (BRT): sem e-mails novos nem apontamentos novos; Welder segue sem equipe. **Último e-mail processado: 2026-12-07T22:01:09Z**
 - 08/12/2026 07:05 (BRT): sem e-mails novos nem apontamentos novos; Welder segue sem equipe. **Último e-mail processado: 2026-12-07T22:01:09Z**
+
+### 08/12/2026 08:05 (BRT) – execução agendada
+- 3 e-mails novos, 3 atividades criadas (Teams enviado, HTTP 202 nos 3):
+  - "Solicitação de apoio durante análise do sistema pelo TI" (Isabela/CAF, 07:57 — aprovar NF 34222 enquanto o TI ajusta o sistema) → criada **34153597** na pasta "01- Dezembro / 26" da CAF (6822823), tipo CF, relacionada à 34142202. **Saldo CF = 0h** → sem estimativa + comentário "sem saldo" + aviso no Teams.
+  - "ENC: INC16260991_CHG0731843_BR_MST/AMS Z_FI_GL_TAXONE_BR_MTH2- Job cancelled in system due to file path issue" (encaminhado por Flávia, 07:25; conversa da EY Mercury AMS com Alberto Conte, 04/12) → criada **34153598** na triagem (EY, vários contratos).
+  - "ENC: TaxOne - Test SE4" (encaminhado por Flávia, 07:25; ata EY de 25/11 + Alberto/Naresh/Deocleciano 04/12; link/senha de reunião omitidos) → criada **34153599** na triagem (EY).
+- Mapeamento: domínios EY incluídos (vários contratos → triagem).
+- Etapa 2: CAF CF 5h − 0 espelhado − reservas (34142202 4h; 34149813 1h) = 0h. Etapa 3: sem novos apontamentos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T10:57:51Z**
