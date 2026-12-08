@@ -391,3 +391,10 @@ Observações:
 - Etapa 3: apontamento 29416974 (Gabriela, CF, 0,5h) em 34138204 "REGISTRO K290, K291 E K292" → espelhado em CF-TAX ONE CEREAL 34088683 (29417149).
 - Etapa 2: CEREAL CF-TAX ONE 80h − 2,5h espelhadas = 77,5h livres. Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T13:49:58Z**
+
+### 08/12/2026 12:05 (BRT)
+- Etapa 1: 2 e-mails novos, ambos de conversas já existentes (sem criação, sem Teams):
+  - CAF "Solicitação de apoio durante análise do sistema pelo TI" (34153597): Flávia 11:37 — notas 34222, 256 e 7085 aprovadas; proposta do Roger de rotina de tratamento pré-DFe, estimativa 3 a 5h, aguardando aprovação da CAF (CAF CF segue sem saldo).
+  - Loja Elétrica "Relatório de Saldos de Estoques" (34133949): Gabriela 11:45 propõe reunião em 09/12 às 14:00.
+- Etapa 2/3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T14:45:15Z**
