@@ -349,3 +349,4 @@ Observações:
   - 29414616 (07/12 16:00, 2h) em 34142202 "Urgente: Problemas de rejeição de IE" (CAF, 6822823; CF, 4h).
 - Etapa 2: VERO DF-E (pasta 6811475): CF-DFe 34088535 48h − 0 espelhado − 6h reserva (34133951) = 42h livres; GS-DFe 34088536 12h. CAF CF segue 0h livre (sem espelho, reserva da 34142202 continua 4h).
 - **Último e-mail processado: 2026-12-07T22:01:09Z**
+- 08/12/2026 01:05 (BRT): sem e-mails novos nem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes de espelho). **Último e-mail processado: 2026-12-07T22:01:09Z**
