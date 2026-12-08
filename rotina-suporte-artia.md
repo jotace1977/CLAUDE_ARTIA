@@ -29,7 +29,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | aviva.com.br | AVIVA | 6807837 (BPO CARGAS) e 6807836 (Suporte Tax One) | 2 contratos → triagem |
 | grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811519; as atividades CEREAL foram movidas para lá manualmente — constatado em 08/12) |
 | fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato; pasta mês "01- Dezembro / 26" = **6811505** (saldos CF 34088638 24h, CT 34088639 8h, GS 34088640 6h; atividades antigas movidas manualmente) |
-| verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
+| verointernet.com.br, **sigamat.com.br** (parceira Protheus da VERO) | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens = CAF (grupo cafmobility) — **confirmado pelo usuário em 07/12** |
@@ -428,3 +428,12 @@ Observações:
 - Etapa 1: 2 e-mails novos na conversa CAF "Solicitação de apoio durante análise do sistema pelo TI" (34153597), sem criação nem Teams: Isabela 15:32 pede aprovação da nota 258; Fernando Posso 15:40 não vê problema em deixar o serviço rodando no servidor e consulta o Kleber.
 - Etapa 2/3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T18:40:18Z**
+
+### 08/12/2026 17:05 (BRT)
+- Etapa 1: 6 e-mails novos.
+  - CAF "Solicitação de apoio durante análise do sistema pelo TI" (34153597): Suporte 16:19 — NF 258 aprovada; Isabela 16:28 agradece.
+  - VERO/Sigamat "Erro comunicação DFE homologação x Protheus": criada 34156730 na triagem (VERO tem 2 contratos). Cristiano (Sigamat) relata erro de conexão na API da base de homologação do DFe; **usuário/senha do e-mail não copiados**. Mapeamento: sigamat.com.br → VERO.
+  - ALURA "VSTP - DUVIDA INSS": criada 34156731 na pasta ALURA Dez/26 (6811505), CF, estimativa 2h, solicitante Rafael Sousa Gomes (Lucimara agendou reunião às 17h).
+- Teams: 2 cards (ALURA criada no contrato; VERO triagem) — HTTP 202.
+- Etapa 2: ALURA CF 24h − estimativas 12h = 12h livres. Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T19:48:19Z**
