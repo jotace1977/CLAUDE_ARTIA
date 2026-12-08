@@ -90,6 +90,7 @@ Observações:
 | 34149813 / 29412899 (Flávia, equipe Gerente Suporte, 07/12 09:30) | GS 34145436 / 29413655 (CAF Dez/26) | 1h |
 | 34133960 / 29416333 (Gabriela, CF, 02/12 14:00) | CF-TAX ONE 34088683 / 29416562 (CEREAL Dez/26) | 1h |
 | 34133960 / 29416369 (Gabriela, CF, 02/12 16:30) | CF-TAX ONE 34088683 / 29416564 (CEREAL Dez/26) | 1h |
+| 34138204 / 29416974 (Gabriela, CF, 01/12 09:30) | CF-TAX ONE 34088683 / 29417149 (CEREAL Dez/26) | 0,5h |
 
 ## Histórico de execuções
 
@@ -381,3 +382,12 @@ Observações:
 - Etapa 3: 2 apontamentos da Gabriela (equipe CF, 1h cada, 02/12) em 34133960 "RESETAR SENHA - TAX ONE" → espelhados em CF-TAX ONE 34088683 (29416562, 29416564).
 - Etapa 2: CEREAL CF-TAX ONE 80h − 2h espelhadas = 78h livres. Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T12:38:32Z**
+
+### 08/12/2026 11:05 (BRT)
+- Etapa 1: 3 e-mails novos.
+  - AVIVA "NF DEVOLUÇÃO ICMS DESONERADO CTRQ" (34149814, pasta AVIVA Dez/26): acrescentados Roger 08/12 10:14 (nova implementação com coluna cBenef) e Luana 10:18 (vai validar).
+  - SKY "Atualização do DFE": criada 34154839 na triagem (Lucas Oliveira pede nova data para atualizar o conector DFe; dados de acesso da reunião Teams não copiados).
+- Teams: 1 card "Ticket aguardando triagem" (HTTP 202).
+- Etapa 3: apontamento 29416974 (Gabriela, CF, 0,5h) em 34138204 "REGISTRO K290, K291 E K292" → espelhado em CF-TAX ONE CEREAL 34088683 (29417149).
+- Etapa 2: CEREAL CF-TAX ONE 80h − 2,5h espelhadas = 77,5h livres. Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T13:49:58Z**
