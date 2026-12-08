@@ -28,7 +28,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 |---|---|---|---|
 | aviva.com.br | AVIVA | 6807837 (BPO CARGAS) e 6807836 (Suporte Tax One) | 2 contratos → triagem |
 | grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811519; as atividades CEREAL foram movidas para lá manualmente — constatado em 08/12) |
-| fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato, mas **sem pasta Dez/26** (começa em Jan/27) → triagem |
+| fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato; pasta mês "01- Dezembro / 26" = **6811505** (saldos CF 34088638 24h, CT 34088639 8h, GS 34088640 6h; atividades antigas movidas manualmente) |
 | verointernet.com.br | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
@@ -398,3 +398,13 @@ Observações:
   - Loja Elétrica "Relatório de Saldos de Estoques" (34133949): Gabriela 11:45 propõe reunião em 09/12 às 14:00.
 - Etapa 2/3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-08T14:45:15Z**
+
+### 08/12/2026 13:05 (BRT)
+- Etapa 1: 8 e-mails novos (encaminhamentos de conversas antigas + SKY).
+  - Criadas no contrato: 34155296 "CAF BRASIL - Falha no processamento dos arquivos no TaxOne - Outubro/2023" (CAF Dez/26, CF, **sem saldo**) e 34155297 "VSTP - código de serviço" (ALURA Dez/26 6811505, CF, 1h).
+  - Criadas na triagem: 34155298 "Logicalis - Cronograma - Agendamento de Jobs OBTI /MSAFX/" e 34155299 "Carga SAFX01 Tax One - Outubro/26" (EY).
+  - SKY 34154839 "Atualização do DFE": acrescentados 3 e-mails (Carlos Lista e Lucas combinam 08/12 às 15:00).
+- Teams: 5 cards (2 criadas no contrato, 1 sem saldo CAF, 2 triagem) — HTTP 202.
+- Constatado: ALURA agora tem pasta Dez/26 (6811505) com saldos CF 24h, CT 8h, GS 6h.
+- Etapa 2: ALURA CF 24h − estimativas 10h = 14h livres; CAF CF 0h. Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-08T15:40:06Z**
