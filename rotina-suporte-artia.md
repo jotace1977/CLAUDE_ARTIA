@@ -96,6 +96,9 @@ Observações:
 | 34149813 / 29425657 (Lucimara, CF, 07/12 10:00) | CF 34145433 / 29426130 (CAF Dez/26; início 10:30 por conflito com 29413655) | 0,5h |
 | 34155298 / 29426555 (Deocleciano, ABAP, 04/12 11:30) | ABAP 34088473 / 29426746 (Logicalis "11- Dezembro / 26" 6811442) | 0,5h |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
+| 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
+| 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
+| 34153598 / 29428846 (Deocleciano, ABAP, 09/12 13:30) | ABAP 34094062 / 29428972 (EY 6812767) | 1h |
 
 ## Histórico de execuções
 
@@ -545,3 +548,9 @@ Observações:
 - Etapa 3: apontamento 29428523 (Deocleciano, ABAP, 2h, 09/12 16:00) em 34155988 → espelhado em CEREAL ABAP 34088684 (apontamento 29428803).
 - Etapa 2: 34155988 agora é ABAP com estimativa manual de 4h (pendência "CEREAL sem estimativa" resolvida manualmente). CEREAL ABAP 16h − 2h real − 2h reserva restante = 12h livres; CEREAL CF-TAX ONE 77,5h livres. Welder segue sem equipe.
 - **Último e-mail processado: 2026-12-09T21:08:02Z**
+
+### 09/12/2026 20:05 (BRT)
+- Etapa 1: 1 e-mail — Gabriela (J2R, 19:08) em 34161307 "AJUSTE NO LANÇAMENTO NA NF 000029731 - PTLS 0007" (Logicalis, triagem): nota integrada ao Taxone com os ajustes; pede conferência → descrição atualizada. Sem criações/Teams.
+- Etapa 3: 3 apontamentos do Deocleciano (ABAP, 1h cada: 04/12 14:00, 07/12 13:30, 09/12 13:30) em 34153598 "INC16260991_CHG0731843…" (EY, movida para a pasta 6812767 "01- Dezembro / 26") → espelhados em ABAP 34094062 (29428970, 29428971, 29428972).
+- Etapa 2: EY 6812767 ABAP 16h − 3h real − reserva 34153599 2h = 11h livres; CF-TAX ONE 40h − reservas (34153598 4h; 34155299 3h) = 33h livres. Logicalis ABAP segue −2h. Welder segue sem equipe.
+- **Último e-mail processado: 2026-12-09T22:09:04Z**
