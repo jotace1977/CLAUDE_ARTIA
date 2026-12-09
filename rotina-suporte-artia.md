@@ -95,6 +95,7 @@ Observações:
 | 34133964 / 29425526 (Lucimara, CF, 09/12 09:45) | CF 34088638 / 29425614 (ALURA Dez/26) | 1h |
 | 34149813 / 29425657 (Lucimara, CF, 07/12 10:00) | CF 34145433 / 29426130 (CAF Dez/26; início 10:30 por conflito com 29413655) | 0,5h |
 | 34155298 / 29426555 (Deocleciano, ABAP, 04/12 11:30) | ABAP 34088473 / 29426746 (Logicalis "11- Dezembro / 26" 6811442) | 0,5h |
+| 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 
 ## Histórico de execuções
 
@@ -538,3 +539,9 @@ Observações:
 - **Último e-mail processado: 2026-12-09T18:25:48Z**
 - 09/12/2026 17:05 (BRT): sem e-mails novos nem apontamentos novos (último ID 29426746, espelho). Logicalis ABAP segue −2h; Welder segue sem equipe. **Último e-mail processado: 2026-12-09T18:25:48Z**
 - 09/12/2026 18:05 (BRT): 1 e-mail — Luana (AVIVA, 17:05) em 34157204 "ACESSO EMISSÃO DE NF TRACKER USUARIO" (triagem): emissão funcionou, falta acesso para gerar relatórios → descrição atualizada. Sem criações/Teams; sem apontamentos novos. **Último e-mail processado: 2026-12-09T20:06:20Z**
+
+### 09/12/2026 19:05 (BRT)
+- Etapa 1: 1 e-mail — Gabriela (J2R, 18:07) em 34155988 "PROBLEMAS R-2010 (04/2026)" (CEREAL): DS4 fora do ar; sem tempo hábil até amanhã; orienta ajuste manual nesta competência ou confirmação dos valores da planilha para a J2R ajustar no Taxone → descrição atualizada. Sem criações/Teams.
+- Etapa 3: apontamento 29428523 (Deocleciano, ABAP, 2h, 09/12 16:00) em 34155988 → espelhado em CEREAL ABAP 34088684 (apontamento 29428803).
+- Etapa 2: 34155988 agora é ABAP com estimativa manual de 4h (pendência "CEREAL sem estimativa" resolvida manualmente). CEREAL ABAP 16h − 2h real − 2h reserva restante = 12h livres; CEREAL CF-TAX ONE 77,5h livres. Welder segue sem equipe.
+- **Último e-mail processado: 2026-12-09T21:08:02Z**
