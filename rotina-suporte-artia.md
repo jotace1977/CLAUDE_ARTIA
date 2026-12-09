@@ -92,6 +92,7 @@ Observações:
 | 34133960 / 29416333 (Gabriela, CF, 02/12 14:00) | CF-TAX ONE 34088683 / 29416562 (CEREAL Dez/26) | 1h |
 | 34133960 / 29416369 (Gabriela, CF, 02/12 16:30) | CF-TAX ONE 34088683 / 29416564 (CEREAL Dez/26) | 1h |
 | 34138204 / 29416974 (Gabriela, CF, 01/12 09:30) | CF-TAX ONE 34088683 / 29417149 (CEREAL Dez/26) | 0,5h |
+| 34133964 / 29425526 (Lucimara, CF, 09/12 09:45) | CF 34088638 / 29425614 (ALURA Dez/26) | 1h |
 
 ## Histórico de execuções
 
@@ -512,3 +513,9 @@ Observações:
   - FIAP "[FIAP] EFD Contribuições" (Lucimara 12:34, cobra retorno do Rogério sobre o arquivo 09/2026) → sem atividade existente e só e-mail J2R → ignorado (se a FIAP responder, cria em ALURA Dez/26).
 - Sem criações → sem Teams. Etapa 2/3: sem mudança de estimativas; sem apontamentos novos; Welder segue sem equipe.
 - **Último e-mail processado: 2026-12-09T15:48:46Z**
+
+### 09/12/2026 14:05 (BRT)
+- Etapa 1: 1 e-mail novo — Daniela Alves (ENVU, 13:34) em "Envu _ Confrontos Fiscais – 11/2026 | Validação de Dados e Retenções na Fonte" (NFs 3521/3339 Malinovski: CSRF manual). Conversa agora tem e-mail do cliente → criada **34160911** na triagem (ENVU, 2 contratos) com o histórico (Eloisa/EY 08/12 23:45, Gabriela 09/12 12:48, Daniela 13:34). Solicitante: Eloisa Pereira (EY) / Daniela Alves (ENVU). Teams "aguarda triagem" enviado (HTTP 202).
+- Etapa 3: apontamento 29425526 (Lucimara, CF, 1h, 09/12 09:45) em 34133964 "REINF - PM3 Erro transmissão" → espelhado em ALURA CF 34088638 (apontamento 29425614).
+- Etapa 2: ALURA CF 24h − 1h real − 13h reservadas (34133964 4h−1h + demais) = 10h livres (sem mudança de estimativas). Welder segue sem equipe.
+- **Último e-mail processado: 2026-12-09T16:34:49Z**
