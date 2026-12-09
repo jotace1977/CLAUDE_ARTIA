@@ -536,3 +536,4 @@ Observações:
 - Etapa 3: apontamento 29426555 (Deocleciano, ABAP, 0,5h, 04/12 11:30) em 34155298 "Logicalis - Cronograma…" (movida para a pasta Logicalis "11- Dezembro / 26" 6811442) → espelhado em ABAP 34088473 (apontamento 29426746).
 - Etapa 2: Logicalis Dez/26 ABAP 4h − 0,5h real − reservas (34133953 3h; 34155298 3h − 0,5h = 2,5h) = **−2h** (estimativas manuais de 3h acima do saldo; atenção). CF 20h − 0 real − 34135514 3h = 17h livres. CAF CF 0h; ALURA CF 10h. Welder segue sem equipe.
 - **Último e-mail processado: 2026-12-09T18:25:48Z**
+- 09/12/2026 17:05 (BRT): sem e-mails novos nem apontamentos novos (último ID 29426746, espelho). Logicalis ABAP segue −2h; Welder segue sem equipe. **Último e-mail processado: 2026-12-09T18:25:48Z**
