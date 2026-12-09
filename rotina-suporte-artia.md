@@ -475,3 +475,12 @@ Observações:
   - VERO/Sigamat "Erro comunicação DFE homologação x Protheus" (34156730, VERO DF-E 6811472): Flávia 08:06 agradece o retorno do Fábio.
 - Etapa 2/3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-09T11:48:14Z**
+
+### 09/12/2026 10:05 (BRT)
+- Etapa 1: 3 e-mails novos.
+  - ALURA/Hirano "Erro FromTo": sem atividade existente → criada **34159347** na pasta ALURA Dez/26 (6811505), CF, estimativa 2h, solicitante martina.kohl (erro ao carregar as tabelas 30, 31 e 32 da AOVS; prints no e-mail).
+  - CAF "Solicitação de apoio durante análise do sistema pelo TI" (34153597): Suporte 09:27 — NF 7090, 7089 e 259 aprovadas; nota para MECPRO 3D com indIEDest 9 (não contribuinte) e IE ativa, pediu validação à Isabela.
+  - CEREAL "PROBLEMAS R-2010 (04/2026)" (34155988): Flávia 09:30 — solicitação em análise.
+- Teams: 1 card "Atividade criada no contrato" (ALURA) — HTTP 202.
+- Etapa 2: ALURA CF 24h − estimativas 14h = 10h livres. Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-09T12:35:43Z**
