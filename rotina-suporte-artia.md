@@ -503,3 +503,12 @@ Observações:
   - Sonaca "Obrigações acessórias - Encerramento do ano" (sonaca-es.com): só e-mail da J2R (Lucimara 11:40 enviando relação de atividades/prazos antes das férias coletivas da Sonaca) → **não criada** (sem e-mail do cliente; domínio sem mapeamento — se o cliente responder, vai para a triagem).
 - Etapa 2/3: sem mudança de estimativas; sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-09T14:49:56Z**
+
+### 09/12/2026 13:05 (BRT)
+- Etapa 1: 4 e-mails novos (todos de consultores J2R).
+  - ENVU "Envu- Relatorios Fechamento 11.2026" (34154083): Gabriela 12:11 — NF 1134 reprocessada (relatórios antes/depois anexos); NF 6403 cancelada também no Taxone.
+  - DECOLAR "São Paulo (IBGE 3550308) - Erro 637..." (34136625, pasta "08- Dezembro / 26"): Marcelo 12:12 pede ao Andrés que reproduza o cenário em homologação.
+  - ENVU/EY "Envu _ Confrontos Fiscais – 11/2026 | Validação de Dados e Retenções na Fonte" (Gabriela 12:48, NFs 580 e 246118 integradas no Taxone) → sem atividade existente e só e-mail J2R nesta execução → ignorado (se a EY/ENVU responder, vai para a triagem).
+  - FIAP "[FIAP] EFD Contribuições" (Lucimara 12:34, cobra retorno do Rogério sobre o arquivo 09/2026) → sem atividade existente e só e-mail J2R → ignorado (se a FIAP responder, cria em ALURA Dez/26).
+- Sem criações → sem Teams. Etapa 2/3: sem mudança de estimativas; sem apontamentos novos; Welder segue sem equipe.
+- **Último e-mail processado: 2026-12-09T15:48:46Z**
