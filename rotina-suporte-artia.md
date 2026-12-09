@@ -37,6 +37,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | ey.com, br.ey.com, gds.ey.com, ar.ey.com | EY | 6807839 (Mercury Tax One), 6810385 (Mercury DF-E), 6807841 (Microsoft), 6807842 (PMI), 6807843 (Medtronic) | vários contratos → triagem (incluído em 08/12) |
 | envu.com | ENVU | 6807844 (PS_204_2026 BPO TAX ONE) e 6817310 (PS_202_2026 Aditivo 2026/27) | 2 contratos → triagem (incluído em 08/12; e-mails da EY que tratam da ENVU também vão para a conversa ENVU) |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
+| progressoprint.com.br | Progresso Copiadoras | — (nenhum contrato identificado) | → triagem (incluído em 09/12; 1º chamado: 34159985) |
 
 Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
@@ -484,3 +485,14 @@ Observações:
 - Teams: 1 card "Atividade criada no contrato" (ALURA) — HTTP 202.
 - Etapa 2: ALURA CF 24h − estimativas 14h = 10h livres. Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-09T12:35:43Z**
+
+### 09/12/2026 11:05 (BRT)
+- Etapa 1: 8 e-mails novos em 5 conversas.
+  - Progresso Copiadoras "[Progresso] TAX ANALYSER - Treinamento" (cliente sem contrato mapeado): sem atividade existente → criada **34159985** na triagem (6760487), sem estimativa, solicitante Mateus Miranda Vieira (pede chave de API do Tax Analyser para consumir dados; Flávia vai verificar com os analistas).
+  - ALURA/Hirano "Erro FromTo" (34159347): Suporte 10:33 pede o CSV; Martina 10:50 — as tabelas são carregadas pelo tracker, não por CSV; Suporte 11:05 incluiu Lucimara e Roger.
+  - ALURA/FIAP "REINF - PM3 Erro transmissão" (34133964, ALURA Dez/26, estimativa 4h definida manualmente): Lucimara 10:44 — Thomson orientou retransmitir o evento do fornecedor; reenvio rejeitado por já ter sido enviado; pergunta à Késia se já enviou pelo e-CAC.
+  - CEREAL "PROBLEMAS R-2010 (04/2026)" (34155988): Patricia 10:12 pede ajuste até amanhã (10/12), senão fará ajuste manual.
+  - Loja Elétrica "Relatório de Saldos de Estoques" (34133949): Rodrigo 10:04 confirma reunião hoje 09/12 às 14h e pede o convite.
+- Teams: 1 card "Aguardando triagem" (Progresso) — HTTP 202.
+- Etapa 2: sem mudança de estimativas (ALURA CF 10h livres). Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-09T14:05:29Z**
