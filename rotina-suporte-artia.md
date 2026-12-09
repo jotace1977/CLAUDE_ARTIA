@@ -496,3 +496,10 @@ Observações:
 - Teams: 1 card "Aguardando triagem" (Progresso) — HTTP 202.
 - Etapa 2: sem mudança de estimativas (ALURA CF 10h livres). Etapa 3: sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
 - **Último e-mail processado: 2026-12-09T14:05:29Z**
+
+### 09/12/2026 12:05 (BRT)
+- Etapa 1: 4 e-mails novos.
+  - ALURA/Hirano "Erro FromTo" (34159347): Lucimara 11:11 e 11:17 convida a Martina para conversa no Teams (**link não copiado**); Roger 11:49 — NFS-e 987275 / RPS 797572 sem CPF/CNPJ nem nome do cliente no Tracker Center; propõe cliente genérico (999999 "CLIENTE") no FromTo e aguarda o ok.
+  - Sonaca "Obrigações acessórias - Encerramento do ano" (sonaca-es.com): só e-mail da J2R (Lucimara 11:40 enviando relação de atividades/prazos antes das férias coletivas da Sonaca) → **não criada** (sem e-mail do cliente; domínio sem mapeamento — se o cliente responder, vai para a triagem).
+- Etapa 2/3: sem mudança de estimativas; sem apontamentos novos; Welder segue sem equipe (2 apontamentos pendentes).
+- **Último e-mail processado: 2026-12-09T14:49:56Z**
