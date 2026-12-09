@@ -93,6 +93,7 @@ Observações:
 | 34133960 / 29416369 (Gabriela, CF, 02/12 16:30) | CF-TAX ONE 34088683 / 29416564 (CEREAL Dez/26) | 1h |
 | 34138204 / 29416974 (Gabriela, CF, 01/12 09:30) | CF-TAX ONE 34088683 / 29417149 (CEREAL Dez/26) | 0,5h |
 | 34133964 / 29425526 (Lucimara, CF, 09/12 09:45) | CF 34088638 / 29425614 (ALURA Dez/26) | 1h |
+| 34149813 / 29425657 (Lucimara, CF, 07/12 10:00) | CF 34145433 / 29426130 (CAF Dez/26; início 10:30 por conflito com 29413655) | 0,5h |
 
 ## Histórico de execuções
 
@@ -519,3 +520,9 @@ Observações:
 - Etapa 3: apontamento 29425526 (Lucimara, CF, 1h, 09/12 09:45) em 34133964 "REINF - PM3 Erro transmissão" → espelhado em ALURA CF 34088638 (apontamento 29425614).
 - Etapa 2: ALURA CF 24h − 1h real − 13h reservadas (34133964 4h−1h + demais) = 10h livres (sem mudança de estimativas). Welder segue sem equipe.
 - **Último e-mail processado: 2026-12-09T16:34:49Z**
+
+### 09/12/2026 15:05 (BRT)
+- Etapa 1: 1 e-mail novo — Giulia Zaninete (Logicalis, 14:36) "AJUSTE NO LANÇAMENTO NA NF 000029731 - PTLS 0007" (valores divergentes na entrada; planilha 29731.xlsx anexa) → criada **34161307** na triagem (Logicalis, 2 contratos). Teams "aguarda triagem" enviado (HTTP 202).
+- Etapa 3: apontamento 29425657 (Lucimara, CF, 0,5h, 07/12 10:00, lançado hoje) em 34149813 "946 - Rejeição…" (CAF) → espelhado em CAF CF 34145433 (apontamento 29426130). O Artia recusou 10:00 (usuário da integração já tem 09:30–10:30 no espelho 29413655); espelho lançado às 10:30, com a observação.
+- Etapa 2: CAF CF 5h − 0,5h real − reservas (34142202 4h; 34149813 2h − 1,5h = 0,5h) = 0h livre (sem mudança). ALURA CF 10h livres. Welder segue sem equipe.
+- **Último e-mail processado: 2026-12-09T17:37:04Z**
