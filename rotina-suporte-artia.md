@@ -94,6 +94,7 @@ Observações:
 | 34138204 / 29416974 (Gabriela, CF, 01/12 09:30) | CF-TAX ONE 34088683 / 29417149 (CEREAL Dez/26) | 0,5h |
 | 34133964 / 29425526 (Lucimara, CF, 09/12 09:45) | CF 34088638 / 29425614 (ALURA Dez/26) | 1h |
 | 34149813 / 29425657 (Lucimara, CF, 07/12 10:00) | CF 34145433 / 29426130 (CAF Dez/26; início 10:30 por conflito com 29413655) | 0,5h |
+| 34155298 / 29426555 (Deocleciano, ABAP, 04/12 11:30) | ABAP 34088473 / 29426746 (Logicalis "11- Dezembro / 26" 6811442) | 0,5h |
 
 ## Histórico de execuções
 
@@ -526,3 +527,12 @@ Observações:
 - Etapa 3: apontamento 29425657 (Lucimara, CF, 0,5h, 07/12 10:00, lançado hoje) em 34149813 "946 - Rejeição…" (CAF) → espelhado em CAF CF 34145433 (apontamento 29426130). O Artia recusou 10:00 (usuário da integração já tem 09:30–10:30 no espelho 29413655); espelho lançado às 10:30, com a observação.
 - Etapa 2: CAF CF 5h − 0,5h real − reservas (34142202 4h; 34149813 2h − 1,5h = 0,5h) = 0h livre (sem mudança). ALURA CF 10h livres. Welder segue sem equipe.
 - **Último e-mail processado: 2026-12-09T17:37:04Z**
+
+### 09/12/2026 16:05 (BRT)
+- Etapa 1: 2 e-mails novos, ambos em conversas existentes:
+  - DECOLAR "Erro 637" (34136625): Andrés 15:25 — cenário criado em homologação (RPS 11440), travou com "ERRO XML" (paisTomador=04525 não é código BACEN; Portugal = 6076); pergunta o formato esperado (6076/06076), se o RPS será transmitido à Prefeitura após correção e reitera as 3 perguntas de 03/12.
+  - AVIVA "ACESSO EMISSÃO DE NF TRACKER USUARIO" (34157204, triagem): Lucimara 15:25 — perfil da Maria Souza alterado para IMP/EXP/DOWNLOAD/EMISSOR/REVISOR; pede validação.
+- Sem criações → sem Teams.
+- Etapa 3: apontamento 29426555 (Deocleciano, ABAP, 0,5h, 04/12 11:30) em 34155298 "Logicalis - Cronograma…" (movida para a pasta Logicalis "11- Dezembro / 26" 6811442) → espelhado em ABAP 34088473 (apontamento 29426746).
+- Etapa 2: Logicalis Dez/26 ABAP 4h − 0,5h real − reservas (34133953 3h; 34155298 3h − 0,5h = 2,5h) = **−2h** (estimativas manuais de 3h acima do saldo; atenção). CF 20h − 0 real − 34135514 3h = 17h livres. CAF CF 0h; ALURA CF 10h. Welder segue sem equipe.
+- **Último e-mail processado: 2026-12-09T18:25:48Z**
