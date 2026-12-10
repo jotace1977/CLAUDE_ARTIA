@@ -584,3 +584,4 @@ Observações:
     - "Dump /MSAFX/SAPLSAFE_PROCESSOS em 30/11/2026" (34133953, Logicalis 6811442): Suporte J2R 09:39 pede ao Deocleciano priorizar → descrição atualizada.
   - Etapa 3: 3 apontamentos novos da Gabriela (CF) espelhados: 29430846 (1h) e 29430992 (4h) em 34154083 ENVU → CF 34115120 (29431182, 29431183); 29431033 (2,5h) em 34155988 CEREAL → CF-TAX ONE 34088683 dividido em 29431186 (10:45-12:00) + 29431187 (14:30-15:45) por conflito com o espelho ABAP 16:00-18:00 e recusa "Horário não permitido" às 18:00/10:45 por 2,5h.
   - Etapa 2: KONICA CF 16h − 2h reserva = 14h livres. CEREAL CF-TAX ONE 77,5h − 2,5h = 75h livres. ENVU CF 720h − 5h real − 25h restantes de 34154083 (estimativa manual 30h) − 2h de 34154082 = 688h livres. Welder segue sem equipe. **Último e-mail processado: 2026-12-10T13:02:21Z**
+- 10/12/2026 11:05 (BRT): sem e-mails novos nem apontamentos novos (maior ID 29431187 = espelho próprio). **Último e-mail processado: 2026-12-10T13:02:21Z**
