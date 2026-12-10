@@ -554,3 +554,4 @@ Observações:
 - Etapa 3: 3 apontamentos do Deocleciano (ABAP, 1h cada: 04/12 14:00, 07/12 13:30, 09/12 13:30) em 34153598 "INC16260991_CHG0731843…" (EY, movida para a pasta 6812767 "01- Dezembro / 26") → espelhados em ABAP 34094062 (29428970, 29428971, 29428972).
 - Etapa 2: EY 6812767 ABAP 16h − 3h real − reserva 34153599 2h = 11h livres; CF-TAX ONE 40h − reservas (34153598 4h; 34155299 3h) = 33h livres. Logicalis ABAP segue −2h. Welder segue sem equipe.
 - **Último e-mail processado: 2026-12-09T22:09:04Z**
+- 09/12/2026 21:05 (BRT): sem e-mails novos nem apontamentos novos (último ID 29428972, espelho). **Último e-mail processado: 2026-12-09T22:09:04Z**
