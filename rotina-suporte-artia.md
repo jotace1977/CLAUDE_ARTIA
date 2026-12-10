@@ -592,3 +592,8 @@ Observações:
   - Descrições atualizadas: 34173477 AVIVA "EFD CONTRIBUIÇÕES CTRQ 102026" (Luana 13:32 erros M400/M800 natureza de receita; Lucimara 13:57); 34173666 KONICA "ATUALIZAÇÃO SISTEMA TAXONE/ONESOURCE" (Suporte 13:59 resposta RT/ECD/Onesource; Juarez 14:04 propõe reunião); 34155988 CEREAL "PROBLEMAS R-2010" (Patricia 13:45: ajustes manuais concluídos).
   - Sem apontamentos novos (maior ID 29431187). **Último e-mail processado: 2026-12-10T17:04:14Z**
 - 10/12/2026 15:05 (BRT): 2 e-mails → descrições atualizadas: 34173666 KONICA (Maria Rolim 14:21: dúvida era ECF; novo sistema de gestão tributária a partir de 01/2027; campos IBS/CBS não chegam ao TaxOne; reunião com Juarez às 15h30) e 34175837 VERO Brasília (Flávia 14:35 pede esclarecimentos ao Welder). Sem criações/Teams; sem apontamentos novos (maior ID 29431187). **Último e-mail processado: 2026-12-10T17:35:20Z**
+- 10/12/2026 16:05 (BRT): 4 e-mails / 4 conversas.
+  - Criadas na triagem (CF, Flávia, sem estimativa) + Teams "Ticket aguardando triagem" (3x HTTP 202): **34176885** Sonaca "Carga e importação no Tax one das tabelas SAFX04,SAFX2013, SAFX07, SAFX08 e SAFX09" (Jessica Picirilli, 16:01 — 1º e-mail do cliente Sonaca; domínio sonaca-es.com sem contrato mapeado); **34176886** Logicalis "Retido - PTLS" (Jaqueline Fonseca 15:23, reprocessar retidos 11/2026); **34176887** Logicalis "INSS - PTLS" (Jaqueline 15:22, NFs 589 e 590 faltando no INSS).
+  - Descrição atualizada: 34173477 AVIVA "EFD CONTRIBUIÇÕES CTRQ 102026" (Luana 15:22: registros A100 de entrada e saída não carregados).
+  - Obs.: o Artia remove o caractere "→" das descrições (usar "-" nas próximas).
+  - Sem apontamentos novos (maior ID 29431187). **Último e-mail processado: 2026-12-10T19:01:40Z**
