@@ -566,3 +566,7 @@ Observações:
 - 10/12/2026 06:05 (BRT): sem e-mails novos nem apontamentos novos. **Último e-mail processado: 2026-12-09T22:09:04Z**
 - 10/12/2026 07:05 (BRT): sem e-mails novos nem apontamentos novos. **Último e-mail processado: 2026-12-09T22:09:04Z**
 - 10/12/2026 08:05 (BRT): sem e-mails novos nem apontamentos novos. **Último e-mail processado: 2026-12-09T22:09:04Z**
+- 10/12/2026 09:05 (BRT):
+  - Etapa 1: 1 e-mail novo — "EFD CONTRIBUIÇÕES CTRQ 102026" (Luana Urzeda, AVIVA, 08:54, prioridade alta — erros de PIS/COFINS nas entradas do SPED Contribuições CTRQ 10/2026; pede validar se é CAPERE ou parametrização Tax One) → criada **34173477** na triagem (2 contratos).
+  - Teams: 1 card "Chamado aguardando triagem" (AVIVA) — HTTP 202.
+  - Etapas 2/3: sem apontamentos novos (maior ID segue 29428972). **Último e-mail processado: 2026-12-10T11:54:22Z**
