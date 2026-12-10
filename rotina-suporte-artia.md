@@ -38,6 +38,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | envu.com | ENVU | 6807844 (PS_204_2026 BPO TAX ONE) e 6817310 (PS_202_2026 Aditivo 2026/27) | 2 contratos → triagem (incluído em 08/12; e-mails da EY que tratam da ENVU também vão para a conversa ENVU) |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 | progressoprint.com.br | Progresso Copiadoras | — (nenhum contrato identificado) | → triagem (incluído em 09/12; 1º chamado: 34159985) |
+| konicaminolta.com | KONICA | 6807845 ("PS_106_2022 - KONICA - Suporte DW e Onesource") | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811559) — incluído em 10/12 |
 
 Observações:
 - Projetos não aparecem como filhos de pasta na API: o nº de contratos é inferido pelos nomes dos projetos do cliente.
@@ -46,6 +47,9 @@ Observações:
 - Atividades de saldo do contrato AVIVA BPO CARGAS (6807837, pasta "12- Dezembro / 26" = 6811197): CF-TAX ONE 34087181 (44h) · GS 34087182 (8h). Não há saldo CT nem Desenvolvimento nessa pasta.
 - Atividades de saldo do contrato CEREAL (6807838, pasta "01- Dezembro / 26" = 6811519): CF-TAX ONE 34088683 (80h) · ABAP 34088684 (16h) · GS 34088685 (16h).
 - Atividades de saldo do contrato CAF (6807847, pasta "01- Dezembro / 26" = 6822823): CT 34145432 · CF 34145433 · ABAP 34145435 · GS 34145436 (5h cada).
+- Atividades de saldo do contrato KONICA (6807845, pasta "01- Dezembro / 26" = 6811559): CF-TAX ONE 34088748 (16h) · ABAP 34088749 (4h) · GS 34088750 (4h).
+- Atividades de saldo ENVU (pasta "02 - Dezembro / 26" = 6817312, para onde a Flávia moveu 34154082/34154083): CF 34115120 (720h) · GS 34115121 (144h).
+- Horários: o Artia recusa apontamento do usuário da integração às 18:00 e no intervalo 12:00-13:00 ("Horário não permitido"); ao deslocar espelhos, usar horário comercial livre (pode dividir em partes).
 
 ## Regras implementadas
 
@@ -99,6 +103,9 @@ Observações:
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
 | 34153598 / 29428846 (Deocleciano, ABAP, 09/12 13:30) | ABAP 34094062 / 29428972 (EY 6812767) | 1h |
+| 34154083 / 29430846 (Gabriela, CF, 01/12 11:00) | CF 34115120 / 29431182 (ENVU "02 - Dezembro / 26" 6817312) | 1h |
+| 34154083 / 29430992 (Gabriela, CF, 01/12 13:00) | CF 34115120 / 29431183 (ENVU 6817312) | 4h |
+| 34155988 / 29431033 (Gabriela, CF, 09/12 15:30-18:00) | CF-TAX ONE 34088683 / 29431186 (10:45, 1,25h) + 29431187 (14:30, 1,25h) (CEREAL; dividido por conflito de horário e "Horário não permitido" às 18:00 e 12:00-13:00) | 2,5h |
 
 ## Histórico de execuções
 
@@ -570,3 +577,10 @@ Observações:
   - Etapa 1: 1 e-mail novo — "EFD CONTRIBUIÇÕES CTRQ 102026" (Luana Urzeda, AVIVA, 08:54, prioridade alta — erros de PIS/COFINS nas entradas do SPED Contribuições CTRQ 10/2026; pede validar se é CAPERE ou parametrização Tax One) → criada **34173477** na triagem (2 contratos).
   - Teams: 1 card "Chamado aguardando triagem" (AVIVA) — HTTP 202.
   - Etapas 2/3: sem apontamentos novos (maior ID segue 29428972). **Último e-mail processado: 2026-12-10T11:54:22Z**
+- 10/12/2026 10:05 (BRT):
+  - Etapa 1: 3 e-mails novos.
+    - "ATUALIZAÇÃO SISTEMA TAXONE/ONESOURCE" (Maria Rolim, Konica Minolta, 10:02 — dúvida se a atualização do Taxone é necessária e qual a ação da J2R na ECD/Onesource) → novo domínio konicaminolta.com mapeado (1 contrato 6807845) → criada **34173666** na pasta "01- Dezembro / 26" (6811559), Tipo CF, estimativa 2h (saldo CF 16h). Teams "atividade criada no contrato" — HTTP 202.
+    - "EFD CONTRIBUIÇÕES CTRQ 102026" (34173477, triagem): Lucimara 09:38 — vai analisar → descrição atualizada.
+    - "Dump /MSAFX/SAPLSAFE_PROCESSOS em 30/11/2026" (34133953, Logicalis 6811442): Suporte J2R 09:39 pede ao Deocleciano priorizar → descrição atualizada.
+  - Etapa 3: 3 apontamentos novos da Gabriela (CF) espelhados: 29430846 (1h) e 29430992 (4h) em 34154083 ENVU → CF 34115120 (29431182, 29431183); 29431033 (2,5h) em 34155988 CEREAL → CF-TAX ONE 34088683 dividido em 29431186 (10:45-12:00) + 29431187 (14:30-15:45) por conflito com o espelho ABAP 16:00-18:00 e recusa "Horário não permitido" às 18:00/10:45 por 2,5h.
+  - Etapa 2: KONICA CF 16h − 2h reserva = 14h livres. CEREAL CF-TAX ONE 77,5h − 2,5h = 75h livres. ENVU CF 720h − 5h real − 25h restantes de 34154083 (estimativa manual 30h) − 2h de 34154082 = 688h livres. Welder segue sem equipe. **Último e-mail processado: 2026-12-10T13:02:21Z**
