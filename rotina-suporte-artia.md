@@ -103,6 +103,7 @@ Observações:
 | 34155298 / 29436939 (Deocleciano, ABAP, 07/12 14:30) | ABAP 34088473 / 29436950 (Logicalis 6811442) | 1h |
 | 34133953 / 29436936 (Deocleciano, ABAP, 10/12 09:00) | **PENDENTE** - ABAP 34088473 recusou ("Limite de apontamento por esforço estimado excedido") | 3h |
 | 34178059 / 29440315 (Flávia, GS, 11/12 10:30) | GS 34145506 / 29440505 (PALLADIUM 6822836) | 0,5h |
+| 34178059 / 29440637 (Lucimara, CF, 11/12 10:30) | CF 34145504 / 29440851 (PALLADIUM 6822836; espelho às 11:00 para não sobrepor 29440505) | 0,5h |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
@@ -638,3 +639,8 @@ Observações:
   - Lucimara 11:07 "Acesso Onesource" (FIAP, só e-mail J2R, sem atividade existente) → ignorado.
   - Etapa 3: apontamento 29440315 (Flávia, GS, 0,5h, 11/12 10:30) em 34178059 → espelhado em GS 34145506 (29440505). 29436936 segue pendente.
   - Etapa 2: PALLADIUM CF 5h − 0 − reservas (34178059 1h; 34179475 2h) = 2h livres; GS 5h − 0,5h = 4,5h. **Último e-mail processado: 2026-12-11T14:47:32Z**
+- 11/12/2026 13:05 (BRT): 2 e-mails.
+  - Gabriela 12:50 "RE: Envu- Relatorios Fechamento 11.2026 BLOCO K" (Bloco K nov/2026 importado para os estabelecimentos 0002 e 0004, pede conferência) → descrição de 34154083 atualizada.
+  - Lucimara 12:39 "Evento de encerramento REINF R-4099 e R-2099" (FIAP, só e-mail J2R, sem atividade existente) → ignorado.
+  - Etapa 3: apontamento 29440637 (Lucimara, CF, 0,5h, 11/12 10:30) em 34178059 → espelhado em CF 34145504 (29440851, às 11:00). 29436936 segue pendente.
+  - Etapa 2: PALLADIUM CF 5h − 0,5h espelhada − reservas (34178059 1h−0,5h=0,5h; 34179475 2h) = 2h livres. **Último e-mail processado: 2026-12-11T15:50:42Z**
