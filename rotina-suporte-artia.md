@@ -644,3 +644,4 @@ Observações:
   - Lucimara 12:39 "Evento de encerramento REINF R-4099 e R-2099" (FIAP, só e-mail J2R, sem atividade existente) → ignorado.
   - Etapa 3: apontamento 29440637 (Lucimara, CF, 0,5h, 11/12 10:30) em 34178059 → espelhado em CF 34145504 (29440851, às 11:00). 29436936 segue pendente.
   - Etapa 2: PALLADIUM CF 5h − 0,5h espelhada − reservas (34178059 1h−0,5h=0,5h; 34179475 2h) = 2h livres. **Último e-mail processado: 2026-12-11T15:50:42Z**
+- 11/12/2026 14:05 (BRT): 1 e-mail - Gabriela 14:00 em 34176887 "INSS - PTLS" (Logicalis, triagem): NFs 589/590 já constam no Taxone (relatório de conferência INSS anexo), pergunta em qual relatório/obrigação não aparecem → descrição atualizada. Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T17:00:24Z**
