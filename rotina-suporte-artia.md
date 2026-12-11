@@ -116,6 +116,8 @@ Observações:
 | 34154083 / 29445380 (Gabriela, CF, 07/12 14:30) | CF 34115120 / 29445760 (13:00 0,5h) + 29445761 (15:30 0,5h) | **1h de 1,5h - 0,5h PENDENTE** (sem horário livre do usuário da integração em 07/12) |
 | 34135514 / 29445189 (Gabriela, CF, 09/12 14:00) | CF 34088472 / 29445763 (09:00 0,75h) + 29445765 (15:45 0,25h) | 1h |
 | 34154083 / 29445424 (Gabriela, CF, 09/12 09:00) | CF 34115120 / 29445766 (13:00) | **0,5h de 3h - 2,5h PENDENTES** (sem horário livre do usuário da integração em 09/12) |
+| 34160911 / 29445829 (Gabriela, CF, 10/12 10:30) | CF 34115120 / 29446399 (ENVU) | 1,5h |
+| 34160911 / 29445844 (Gabriela, CF, 10/12 13:00) | CF 34115120 / 29446400 | 0,5h |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
@@ -681,3 +683,4 @@ Observações:
   - Gabriela 17:30 "ENC: NOTAS PTLS - SAP X TAXONE 11.2026" (encaminhamento interno de e-mails antigos da Giulia/Logicalis, só J2R, sem atividade) → ignorado.
   - Etapa 3: 11 apontamentos novos da Gabriela (CF) espelhados (ver mapa): ENVU → CF 34115120; Logicalis ECD → CF 34088472. Descoberto que 08:00 e 08:30 também dão "Horário não permitido" (jornada do usuário da integração começa às 09:00). **Pendentes 3h ENVU** (29445380 0,5h em 07/12; 29445424 2,5h em 09/12) por falta de horário livre do usuário da integração nessas datas.
   - Etapa 2: ENVU CF 720h − 5h − 20,5h novas espelhadas (+3h pendentes) → folga ampla. Logicalis CF 20h − 4,5h espelhadas = 15,5h (34135514 com estimativa manual 5h, 4h reais registradas). **Último e-mail processado: 2026-12-11T20:46:16Z**
+- 11/12/2026 19:05 (BRT): sem e-mails novos. Etapa 3: 2 apontamentos novos da Gabriela em 34160911 "Confrontos Fiscais" (ENVU) espelhados em CF 34115120 (29446399 1,5h; 29446400 0,5h). Pendentes: 3h ENVU (29445380/29445424) e 3h ABAP Logicalis (29436936). **Último e-mail processado: 2026-12-11T20:46:16Z**
