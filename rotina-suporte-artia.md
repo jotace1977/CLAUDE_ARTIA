@@ -105,6 +105,17 @@ Observações:
 | 34178059 / 29440315 (Flávia, GS, 11/12 10:30) | GS 34145506 / 29440505 (PALLADIUM 6822836) | 0,5h |
 | 34178059 / 29440637 (Lucimara, CF, 11/12 10:30) | CF 34145504 / 29440851 (PALLADIUM 6822836; espelho às 11:00 para não sobrepor 29440505) | 0,5h |
 | 34180324 / 29442528 (Flávia, GS, 11/12 13:30; atividade criada manualmente pela Flávia) | GS 34145506 / 29443136 (PALLADIUM 6822836) | 0,5h |
+| 34154083 / 29445510 (Gabriela, CF, 10/12 15:30) | CF 34115120 / 29445733 (ENVU) | 2,5h |
+| 34154083 / 29445422 (Gabriela, CF, 08/12 14:30) | CF 34115120 / 29445734 | 3,5h |
+| 34154082 / 29445390 (Gabriela, CF, 07/12 16:00) | CF 34115120 / 29445735 | 2h |
+| 34154083 / 29445373 (Gabriela, CF, 11/12 13:00) | CF 34115120 / 29445737 | 0,5h |
+| 34135514 / 29445339 (Gabriela, CF, 11/12 15:00) | CF 34088472 / 29445738 (Logicalis 6811442) | 2,5h |
+| 34135514 / 29445123 (Gabriela, CF, 03/12 10:00) | CF 34088472 / 29445739 | 0,5h |
+| 34154083 / 29445263 (Gabriela, CF, 03/12 16:00) | CF 34115120 / 29445740 (às 14:00) | 2h |
+| 34154083 / 29445278 (Gabriela, CF, 07/12 09:00) | CF 34115120 / 29445749 (09:00 0,5h) + 29445758 (11:00 1h) | 1,5h |
+| 34154083 / 29445380 (Gabriela, CF, 07/12 14:30) | CF 34115120 / 29445760 (13:00 0,5h) + 29445761 (15:30 0,5h) | **1h de 1,5h - 0,5h PENDENTE** (sem horário livre do usuário da integração em 07/12) |
+| 34135514 / 29445189 (Gabriela, CF, 09/12 14:00) | CF 34088472 / 29445763 (09:00 0,75h) + 29445765 (15:45 0,25h) | 1h |
+| 34154083 / 29445424 (Gabriela, CF, 09/12 09:00) | CF 34115120 / 29445766 (13:00) | **0,5h de 3h - 2,5h PENDENTES** (sem horário livre do usuário da integração em 09/12) |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
@@ -663,3 +674,10 @@ Observações:
   - Lucimara 16:33 "RES: Evento de encerramento REINF R-4099 e R-2099" (FIAP, só J2R, sem atividade) → ignorado.
   - Observado: Flávia moveu 34179006 "Erro TAX ONE - Faturamento" para Logicalis 6811442 (resp. Gabriela); 34178059 "FileZilla" encerrada (sem reserva) → PALLADIUM CF 5h − 0,5h − (34179475 2h; 34181665 2h) = 0,5h livre; CAF: atividades 34149813/34142202 aparecem agora na pasta 6830102 (espelhos existentes mantidos); Flávia criou "caf" 34181902 na triagem (manual, sem descrição).
   - Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T19:58:39Z**
+- 11/12/2026 18:05 (BRT): 4 e-mails.
+  - Criada **34182286** "Mensageria- REINF" na triagem (Sucafina - sucafina.com, cliente não mapeado; CF, Flávia, sem estimativa; Solicitante Paula Resende): R-2099/R-4099 em processamento no Tax One desde 16:57 sem chegar à mensageria. Teams "aguardando triagem" (HTTP 202).
+  - AVIVA 34181666 "Instabilidade para emissão de nota": Roger 17:46 (erro já era falta de serviço da SEFAZ-BA, que segue fora) → descrição atualizada.
+  - Logicalis 34135514 "RITM0254678 - SPED ECD 2025": Gabriela 17:27 (livros auxiliares de Fornecedores e Imobilizado validados; pendência no de Clientes - fonte/largura; chamado TR #208871 aberto) → descrição atualizada.
+  - Gabriela 17:30 "ENC: NOTAS PTLS - SAP X TAXONE 11.2026" (encaminhamento interno de e-mails antigos da Giulia/Logicalis, só J2R, sem atividade) → ignorado.
+  - Etapa 3: 11 apontamentos novos da Gabriela (CF) espelhados (ver mapa): ENVU → CF 34115120; Logicalis ECD → CF 34088472. Descoberto que 08:00 e 08:30 também dão "Horário não permitido" (jornada do usuário da integração começa às 09:00). **Pendentes 3h ENVU** (29445380 0,5h em 07/12; 29445424 2,5h em 09/12) por falta de horário livre do usuário da integração nessas datas.
+  - Etapa 2: ENVU CF 720h − 5h − 20,5h novas espelhadas (+3h pendentes) → folga ampla. Logicalis CF 20h − 4,5h espelhadas = 15,5h (34135514 com estimativa manual 5h, 4h reais registradas). **Último e-mail processado: 2026-12-11T20:46:16Z**
