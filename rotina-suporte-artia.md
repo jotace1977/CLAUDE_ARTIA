@@ -624,3 +624,9 @@ Observações:
   - Luana (AVIVA, 08:53) agradece à Lucimara em 34173477 "EFD CONTRIBUIÇÕES CTRQ 102026" → descrição atualizada.
   - Sem apontamentos novos (29436936 segue pendente). **Último e-mail processado: 2026-12-11T12:04:16Z**
 - 11/12/2026 10:05 (BRT): 2 e-mails em conversas existentes (sem Teams): Suporte J2R (09:08, direciona ao analista) em 34178058 "Pendência no envio da EFD-Reinf" (Loja Elétrica); Marcelo Garcia (09:20: Florianópolis aderiu ao emissor nacional; certificado vencido na base de testes; DFe já converte RPS→DPS; IBS/CBS no mesmo padrão das demais prefeituras) em 34177157 VERO "Validação de emissão de NFS-e - Filial 0205 Florianópolis" → descrições atualizadas. Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T12:20:34Z**
+- 11/12/2026 11:05 (BRT): 6 e-mails.
+  - Leticia Cordeiro (Logicalis, 10:49) "Erro TAX ONE - Faturamento" (NFs 230641, 231067 e 231068 da PTLS Barueri fora do relatório) → criada **34179006** na triagem (2 contratos; CF, sem estimativa). Teams "aguardando triagem" (HTTP 202).
+  - 34178059 "FileZilla" (Palladium): Flávia 10:57 - acesso realizado com sucesso → descrição atualizada.
+  - 34178058 "Pendência no envio da EFD-Reinf" (Loja Elétrica): Flávia 10:38 pede acesso ao Onesource BR (sem credenciais no e-mail); Tiago 10:44 pede ao Fernando → descrição atualizada. Flávia triou: responsável Lucimara, estimativa manual **4h** → saldo CF Loja Elétrica 50h − 0 real − reservas (2h + 1h + 4h) = **43h** livres.
+  - ENVU (Thales/EY): 34160911 "Confrontos Fiscais" (10:36, NFs 580/246118/3339 corretas; 3521 cancelada desconsiderada) e 34154083 "Relatorios Fechamento 11.2026" (10:11, NF 1134 ok; NF 6403 cancelada) → descrições atualizadas.
+  - Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T13:58:04Z**
