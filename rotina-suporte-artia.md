@@ -104,6 +104,7 @@ Observações:
 | 34133953 / 29436936 (Deocleciano, ABAP, 10/12 09:00) | **PENDENTE** - ABAP 34088473 recusou ("Limite de apontamento por esforço estimado excedido") | 3h |
 | 34178059 / 29440315 (Flávia, GS, 11/12 10:30) | GS 34145506 / 29440505 (PALLADIUM 6822836) | 0,5h |
 | 34178059 / 29440637 (Lucimara, CF, 11/12 10:30) | CF 34145504 / 29440851 (PALLADIUM 6822836; espelho às 11:00 para não sobrepor 29440505) | 0,5h |
+| 34180324 / 29442528 (Flávia, GS, 11/12 13:30; atividade criada manualmente pela Flávia) | GS 34145506 / 29443136 (PALLADIUM 6822836) | 0,5h |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
@@ -649,3 +650,10 @@ Observações:
   - CEREAL 34133959 "SAFX52 - 03/2026": Gabriela 14:13 (sem acesso ao DS4 desde quarta; precisa testar requests da Thomson Reuters e desenvolvimento REINF dez; PS4 ok) e Rhita/EPI-USE 14:17 (DEV fora para atualização SAP; acessar na próxima semana) → descrição atualizada (cabeçalho corrigido para a pasta Dez/26 do contrato CEREAL).
   - Loja Elétrica 34178058 "EFD-Reinf": Fernando Medeiros 14:30 - usuários já criados para Gabriela, Lucimara e Welder; pergunta se faltam permissões → descrição atualizada.
   - Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T17:31:06Z**
+- 11/12/2026 16:05 (BRT): 4 e-mails.
+  - Caroline Araújo (Palladium) 15:55 "REINF - INSS" (arquivo INSS só trouxe 3 fornecedores; RCR manual não sai no relatório) → criada **34181665** na pasta 6822836 (CF, estimativa 2h = saldo CF disponível, Flávia, Solicitante Caroline). Teams "atividade criada no contrato" (HTTP 202).
+  - Maria de Sousa Alves (AVIVA) 15:12 "Instabilidade para emissão de nota" (prioridade alta, NF devolução, fornecedor aguardando) → AVIVA 2 contratos → criada **34181666** na triagem (CF, sem estimativa, Flávia, Solicitante Maria). Teams "aguardando triagem" (HTTP 202).
+  - Rhita/EPI-USE 15:58 em 34133959 "SAFX52" (servidor DEV alterado; incluir novo host do DS4 no arquivo hosts - IP não copiado) → descrição atualizada.
+  - Flávia 15:10 em 34178058 Loja Elétrica (usuários Onesource Tax One UAT/PROD existem; desconsiderar pedido de Onesource BR) → descrição atualizada.
+  - Etapa 3: apontamento 29442528 (Flávia, GS, 0,5h, 11/12 13:30) em 34180324 "Palladium - Usuário Tax One Bloqueado" (criada e encerrada pela Flávia) → espelhado em GS 34145506 (29443136).
+  - Etapa 2: PALLADIUM CF 5h − 0,5h − reservas (34178059 0,5h; 34179475 2h; 34181665 2h) = 0h livres (34180324 encerrada, sem reserva); GS 5h − 1h = 4h. **Último e-mail processado: 2026-12-11T18:58:59Z**
