@@ -99,6 +99,8 @@ Observações:
 | 34133964 / 29425526 (Lucimara, CF, 09/12 09:45) | CF 34088638 / 29425614 (ALURA Dez/26) | 1h |
 | 34149813 / 29425657 (Lucimara, CF, 07/12 10:00) | CF 34145433 / 29426130 (CAF Dez/26; início 10:30 por conflito com 29413655) | 0,5h |
 | 34155298 / 29426555 (Deocleciano, ABAP, 04/12 11:30) | ABAP 34088473 / 29426746 (Logicalis "11- Dezembro / 26" 6811442) | 0,5h |
+| 34155298 / 29436939 (Deocleciano, ABAP, 07/12 14:30) | ABAP 34088473 / 29436950 (Logicalis 6811442) | 1h |
+| 34133953 / 29436936 (Deocleciano, ABAP, 10/12 09:00) | **PENDENTE** - ABAP 34088473 recusou ("Limite de apontamento por esforço estimado excedido") | 3h |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
@@ -604,3 +606,4 @@ Observações:
 - 10/12/2026 18:05 (BRT): 1 e-mail — Suporte J2R (17:50) em 34177157 VERO "Validação de emissão de NFS-e - Filial 0205 Florianópolis" (direcionada ao analista; Marcelo Garcia incluído) → descrição atualizada. Sem criações/Teams; sem apontamentos novos (maior ID 29431187). **Último e-mail processado: 2026-12-10T20:50:54Z**
 - 10/12/2026 19:05 (BRT): 1 e-mail — Lucimara (18:16) em 34173477 AVIVA "EFD CONTRIBUIÇÕES CTRQ 102026" (saídas já contempladas; obrigação entregue; mapeamento item a item dos erros restantes) → descrição atualizada. Sem criações/Teams; sem apontamentos novos (maior ID 29431187). **Último e-mail processado: 2026-12-10T21:16:58Z**
 - 10/12/2026 20:05 (BRT): sem e-mails novos nem apontamentos novos (maior ID 29431187). **Último e-mail processado: 2026-12-10T21:16:58Z**
+- 10/12/2026 21:05 (BRT): 1 e-mail - Deocleciano (20:28) em 34133953 Logicalis "Dump /MSAFX/SAPLSAFE_PROCESSOS" (análise ST22: estrutura não inicializada; servidores br05vslsap12/15; erro só em 30/11 e 02/12; recomenda acompanhar) → descrição atualizada. Etapa 3: 2 apontamentos novos do Deocleciano - 29436939 (1h, 07/12, 34155298) espelhado em ABAP 34088473 (29436950); 29436936 (3h, 10/12, 34133953) **NÃO espelhado**: Artia recusou por limite do esforço estimado da atividade de saldo ABAP Logicalis (saldo esgotado; aguarda decisão). Etapa 2: ABAP Logicalis segue −2h (4h − 4,5h real − reserva 34155298 1,5h). Sem criações/Teams. **Último e-mail processado: 2026-12-10T23:28:22Z**
