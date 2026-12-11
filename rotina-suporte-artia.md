@@ -26,6 +26,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 
 | Domínio(s) | Cliente (pasta) | Contrato(s) / projeto | Destino |
 |---|---|---|---|
+| **palladiumhotelgroup.com** | PALLADIUM | 6807848 (PS_019_2023 - SUPORTE TAX ONE) | 1 contrato; pasta mês "01- Dezembro / 26" = **6822836** (saldos CT 34145502, CF 34145504, ABAP 34145505, GS 34145506 - 5h cada; constatado em 11/12 quando a Flávia moveu 34178059 para lá) |
 | aviva.com.br | AVIVA | 6807837 (BPO CARGAS) e 6807836 (Suporte Tax One) | 2 contratos → triagem |
 | grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811519; as atividades CEREAL foram movidas para lá manualmente — constatado em 08/12) |
 | fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato; pasta mês "01- Dezembro / 26" = **6811505** (saldos CF 34088638 24h, CT 34088639 8h, GS 34088640 6h; atividades antigas movidas manualmente) |
@@ -101,6 +102,7 @@ Observações:
 | 34155298 / 29426555 (Deocleciano, ABAP, 04/12 11:30) | ABAP 34088473 / 29426746 (Logicalis "11- Dezembro / 26" 6811442) | 0,5h |
 | 34155298 / 29436939 (Deocleciano, ABAP, 07/12 14:30) | ABAP 34088473 / 29436950 (Logicalis 6811442) | 1h |
 | 34133953 / 29436936 (Deocleciano, ABAP, 10/12 09:00) | **PENDENTE** - ABAP 34088473 recusou ("Limite de apontamento por esforço estimado excedido") | 3h |
+| 34178059 / 29440315 (Flávia, GS, 11/12 10:30) | GS 34145506 / 29440505 (PALLADIUM 6822836) | 0,5h |
 | 34155988 / 29428523 (Deocleciano, ABAP, 09/12 16:00) | ABAP 34088684 / 29428803 (CEREAL Dez/26) | 2h |
 | 34153598 / 29428922 (Deocleciano, ABAP, 04/12 14:00) | ABAP 34094062 / 29428970 (EY "01- Dezembro / 26" 6812767) | 1h |
 | 34153598 / 29428848 (Deocleciano, ABAP, 07/12 13:30) | ABAP 34094062 / 29428971 (EY 6812767) | 1h |
@@ -630,3 +632,9 @@ Observações:
   - 34178058 "Pendência no envio da EFD-Reinf" (Loja Elétrica): Flávia 10:38 pede acesso ao Onesource BR (sem credenciais no e-mail); Tiago 10:44 pede ao Fernando → descrição atualizada. Flávia triou: responsável Lucimara, estimativa manual **4h** → saldo CF Loja Elétrica 50h − 0 real − reservas (2h + 1h + 4h) = **43h** livres.
   - ENVU (Thales/EY): 34160911 "Confrontos Fiscais" (10:36, NFs 580/246118/3339 corretas; 3521 cancelada desconsiderada) e 34154083 "Relatorios Fechamento 11.2026" (10:11, NF 1134 ok; NF 6403 cancelada) → descrições atualizadas.
   - Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T13:58:04Z**
+- 11/12/2026 12:05 (BRT): 2 e-mails.
+  - Palladium tem contrato: a Flávia moveu 34178059 "FileZilla" para PS_019_2023 - PALLADIUM - SUPORTE TAX ONE, pasta 6822836 (saldos CT/CF/ABAP/GS 5h cada) → mapeamento incluído na tabela.
+  - Flávia 11:47 "RES: EFD Contribuição" (Marivaldo 08:01 pergunta como resolver erro; Flávia reativou o usuário e resetou a senha - senha não copiada) → criada **34179475** na pasta 6822836 (CF, estimativa 2h, Flávia, Solicitante Marivaldo Gonçalves). Teams "atividade criada no contrato" (HTTP 202).
+  - Lucimara 11:07 "Acesso Onesource" (FIAP, só e-mail J2R, sem atividade existente) → ignorado.
+  - Etapa 3: apontamento 29440315 (Flávia, GS, 0,5h, 11/12 10:30) em 34178059 → espelhado em GS 34145506 (29440505). 29436936 segue pendente.
+  - Etapa 2: PALLADIUM CF 5h − 0 − reservas (34178059 1h; 34179475 2h) = 2h livres; GS 5h − 0,5h = 4,5h. **Último e-mail processado: 2026-12-11T14:47:32Z**
