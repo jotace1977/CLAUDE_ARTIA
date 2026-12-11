@@ -657,3 +657,9 @@ Observações:
   - Flávia 15:10 em 34178058 Loja Elétrica (usuários Onesource Tax One UAT/PROD existem; desconsiderar pedido de Onesource BR) → descrição atualizada.
   - Etapa 3: apontamento 29442528 (Flávia, GS, 0,5h, 11/12 13:30) em 34180324 "Palladium - Usuário Tax One Bloqueado" (criada e encerrada pela Flávia) → espelhado em GS 34145506 (29443136).
   - Etapa 2: PALLADIUM CF 5h − 0,5h − reservas (34178059 0,5h; 34179475 2h; 34181665 2h) = 0h livres (34180324 encerrada, sem reserva); GS 5h − 1h = 4h. **Último e-mail processado: 2026-12-11T18:58:59Z**
+- 11/12/2026 17:05 (BRT): 4 e-mails.
+  - AVIVA 34181666 "Instabilidade para emissão de nota" (triagem): Roger 16:53 (SEFAZ-BA amarela no portal de disponibilidade da NF-e, emissão indisponível) e Luana 16:58 (validaram antes e todos estavam verdes; tentativa foi mais cedo) → descrição atualizada.
+  - Palladium 34181665 "REINF - INSS": Lucimara 16:26 (reunião com Caroline segunda 14/12 9h30) → descrição atualizada.
+  - Lucimara 16:33 "RES: Evento de encerramento REINF R-4099 e R-2099" (FIAP, só J2R, sem atividade) → ignorado.
+  - Observado: Flávia moveu 34179006 "Erro TAX ONE - Faturamento" para Logicalis 6811442 (resp. Gabriela); 34178059 "FileZilla" encerrada (sem reserva) → PALLADIUM CF 5h − 0,5h − (34179475 2h; 34181665 2h) = 0,5h livre; CAF: atividades 34149813/34142202 aparecem agora na pasta 6830102 (espelhos existentes mantidos); Flávia criou "caf" 34181902 na triagem (manual, sem descrição).
+  - Sem apontamentos novos (verificação completa; 29436936 segue pendente). **Último e-mail processado: 2026-12-11T19:58:39Z**
