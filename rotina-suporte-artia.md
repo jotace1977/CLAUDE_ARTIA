@@ -701,3 +701,4 @@ Observações:
   - Criada **34193975** "Rejeição: IE do local de Entrega não informada" na triagem (CAF - Isabela Novaes Vieira, 09:03; notas de faturamento parando por rejeição de IE). CAF passou a ter 2 contratos (pasta 6830102 "PS - 000176_2025 - CAF - SUPORTE ONE SOURCE DFE", criada pela Flávia em 11/12) → triagem; mapeamento atualizado. Teams "aguardando triagem" (HTTP 202).
   - DECOLAR 34136625 "Erro 637": Marcelo 08:30 (paisTomador com zero à esquerda, 06076; RPS será transmitido à homologação; precisa da nota rejeitada para responder às 3 perguntas de 03/12) → descrição atualizada.
   - Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T12:03:50Z**
+- 14/12/2026 10:05 (BRT): 1 e-mail - Flávia 09:32 em 34193975 "Rejeição: IE do local de Entrega não informada" (CAF, triagem): notas aprovadas → descrição atualizada. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T12:32:16Z**
