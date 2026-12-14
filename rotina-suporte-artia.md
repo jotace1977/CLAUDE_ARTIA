@@ -33,7 +33,7 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 | verointernet.com.br, **sigamat.com.br** (parceira Protheus da VERO) | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
 | la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
-| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6822823, criada em 04/12); ctrens = CAF (grupo cafmobility) — **confirmado pelo usuário em 07/12** |
+| cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 + 6830102 | **2 contratos desde 11/12** (6807847 Tax One, pasta "01- Dezembro / 26" = 6822823; e "PS - 000176_2025 - CAF - SUPORTE ONE SOURCE DFE" = 6830102, criado em 11/12, sem atividades de saldo) → **triagem**; ctrens = CAF (grupo cafmobility) — confirmado pelo usuário em 07/12 |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
 | ey.com, br.ey.com, gds.ey.com, ar.ey.com | EY | 6807839 (Mercury Tax One), 6810385 (Mercury DF-E), 6807841 (Microsoft), 6807842 (PMI), 6807843 (Medtronic) | vários contratos → triagem (incluído em 08/12) |
 | envu.com | ENVU | 6807844 (PS_204_2026 BPO TAX ONE) e 6817310 (PS_202_2026 Aditivo 2026/27) | 2 contratos → triagem (incluído em 08/12; e-mails da EY que tratam da ENVU também vão para a conversa ENVU) |
@@ -697,3 +697,7 @@ Observações:
 - 14/12/2026 06:05 (BRT): sem e-mails novos e sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-11T20:46:16Z**
 - 14/12/2026 07:05 (BRT): sem e-mails novos e sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-11T20:46:16Z**
 - 14/12/2026 08:05 (BRT): sem e-mails novos e sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-11T20:46:16Z**
+- 14/12/2026 09:05 (BRT): 2 e-mails.
+  - Criada **34193975** "Rejeição: IE do local de Entrega não informada" na triagem (CAF - Isabela Novaes Vieira, 09:03; notas de faturamento parando por rejeição de IE). CAF passou a ter 2 contratos (pasta 6830102 "PS - 000176_2025 - CAF - SUPORTE ONE SOURCE DFE", criada pela Flávia em 11/12) → triagem; mapeamento atualizado. Teams "aguardando triagem" (HTTP 202).
+  - DECOLAR 34136625 "Erro 637": Marcelo 08:30 (paisTomador com zero à esquerda, 06076; RPS será transmitido à homologação; precisa da nota rejeitada para responder às 3 perguntas de 03/12) → descrição atualizada.
+  - Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T12:03:50Z**
