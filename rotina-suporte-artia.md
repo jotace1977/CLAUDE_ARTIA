@@ -710,3 +710,8 @@ Observações:
   - Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T14:54:34Z**
 - 14/12/2026 13:05 (BRT): 1 e-mail - Deocleciano 12:16 em 34155298 "Logicalis - Cronograma - Agendamento de Jobs OBTI /MSAFX/" (Logicalis Dez/26): resumo da execução dos jobs (SM37 e WebService) → descrição atualizada. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T15:16:56Z**
 - 14/12/2026 14:05 (BRT): 1 e-mail - "EFD Contribuições 10-2026" (Lucimara → Sonaca, só J2R, sem atividade existente) → ignorado. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T16:22:00Z**
+- 14/12/2026 15:05 (BRT): 5 e-mails.
+  - Criada **34202825** "NF 2348 ERRO EMISSÃO" na triagem (AVIVA - Luana Urzeda, 14:26, prioridade alta; NF de devolução rejeitada com CNPJ inválido, CNPJ ativo na Receita). Teams "aguardando triagem" (HTTP 202).
+  - CAF 34193975 (triagem): Suporte 14:28 "notas aprovadas" + Isabela 14:49 agradece → descrição atualizada.
+  - Loja Elétrica 34133949 "Relatório de Saldos de Estoques": Rodrigo cobrou status (10:55); Gabriela 14:29 promete retorno até 16/12 (simulação + reunião com o fiscal); Rodrigo 14:41 aguarda → descrição atualizada.
+  - Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T17:49:43Z**
