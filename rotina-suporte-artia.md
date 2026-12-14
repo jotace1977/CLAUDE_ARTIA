@@ -703,3 +703,8 @@ Observações:
   - Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T12:03:50Z**
 - 14/12/2026 10:05 (BRT): 1 e-mail - Flávia 09:32 em 34193975 "Rejeição: IE do local de Entrega não informada" (CAF, triagem): notas aprovadas → descrição atualizada. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T12:32:16Z**
 - 14/12/2026 11:05 (BRT): 4 e-mails, só atualizações de descrição (sem Teams): 34182286 "Mensageria- REINF" (Sucafina, triagem - Gabriela: encerramento processado às 18h15 de 11/12); 34176886 "Retido - PTLS" (Logicalis, triagem - retidos reprocessados, NF 6655 com série diferente); 34154083 "Envu- Relatorios Fechamento 11.2026" (Eloisa/EY: divergências K200/K250/K255 estab. 0002); 34179006 "Erro TAX ONE - Faturamento" (Logicalis Dez/26 - NF 230641 sem "Situação" no SAP; 231067/231068 com CNPJ "DISPENSADO"). Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T13:59:03Z**
+- 14/12/2026 12:05 (BRT): 5 e-mails.
+  - Criada **34201708** "VALOR CRÉDITO PRESUMIDO POR NOTA - PTLS AM 0003" na triagem (Logicalis - Giulia Zaninete, 11:50; crédito presumido da filial 0003 AM ausente no C195/C197, SPED a entregar hoje). Teams "aguardando triagem" (HTTP 202).
+  - CAF 34193975 (triagem): Isabela 11:54 pede aprovação das notas 7095, 7094, 7092 e 261 → descrição atualizada.
+  - DECOLAR 34136625 "Erro 637" (3 e-mails de Andrés, 11:32-11:34): paisTomador resolvido; novos retornos 1655/1651 em homologação; enviada a nota rejeitada (RPS 14296); pergunta sobre erro de conexão em Barueri → descrição atualizada.
+  - Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-14T14:54:34Z**
