@@ -123,9 +123,11 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso) · 34202825 (AVIVA) · 34213782 (CAF nota 5320) — e as que forem criadas na triagem daqui em
-diante. Na primeira execução após 16/12/2026 16:05, revisar também as demais atividades com o rodapé
-`[Rotina Suporte]` que já saíram da triagem sem estimativa.
+34159985 (Progresso) · 34176885 (Sonaca) · 34176886 e 34176887 (Logicalis) · 34181666 (AVIVA) · 34182286 (Sucafina) ·
+34193975 (CAF) · 34201708 (Logicalis) · 34202825 (AVIVA) · 34207929 (ENVU) · 34207930 (Puratos) · 34213782 (CAF nota 5320)
+— e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
+- Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
+  atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
 
 **Etapa 3 – espelhamento de apontamentos**
 - Apontamento em atividade da rotina → equipe do autor → duplica (data, início, duração, observação) na atividade de
@@ -817,3 +819,4 @@ diante. Na primeira execução após 16/12/2026 16:05, revisar também as demais
 - 16/12/2026 15:05 (BRT): 1 e-mail — Flávia Rossi (J2R, 14:40) em 34213782 "176 - Rejeição: IE do local de Entrega - nota 5320" (ainda na triagem): ajuste da IE feito, mas a nota foi rejeitada de novo pelo cBenef → descrição atualizada (sem Teams). Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T17:40:58Z**
 - 16/12/2026 16:05 (BRT): 3 e-mails — 2 da Gabriela Lino (J2R, 15:51 e 15:58) em 34133949 "Relatório de Saldos de Estoques" (Loja Elétrica, pasta "01 - Dezembro / 26"): propõe reunião com o fiscal (Adriana/Evandro) em 17/12 ou 18/12 às 11h e envia o resultado do almoxarifado "EC - Estoque Contábil" para avaliação → descrição atualizada (sem Teams); Lucimara (J2R, 15:07) enviou à Sonaca o arquivo EFD ICMS IPI 11/2026 — só e-mail da J2R e sem atividade existente → ignorado. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T18:59:11Z**
 - 16/12/2026 16:57 (BRT): **ajustes do usuário na rotina** — (1) webhook do Teams trocado pelo novo fluxo (URL só na tarefa agendada); (2) atividades movidas da triagem para o cliente passam a receber estimativa da Etapa 2 pelo Tipo de Atividade, com base nas atividades da pasta; (3) Etapa 2 usa o esforço real das atividades encerradas; (4) domínios de parceiros incluídos (numenit.com, weservice.pro, primeitbr.com.br, ngbilling.com.br etc.); (5) cliente com projeto único encerrado → triagem; (6) "Processo triagem?" = Sim em toda atividade criada.
+- 16/12/2026 17:05 (BRT): 1 e-mail — Gabriela Lino (J2R, 16:09) enviou à Loja Elétrica as credenciais do SFTP Taxone UAT/Prod: só J2R, sem atividade existente e com credenciais → ignorado (nada copiado). Revisão única da nova Etapa 2: CAF "01- Dezembro / 26" (6822823) — saldo CF 5h, nenhuma outra atividade CF com consumo na pasta (0,5h espelhado) → 34153597 "Solicitação de apoio durante análise do sistema pelo TI" e 34175491 "NF 5281" passaram de sem estimativa para 2h cada (saldo CF restante ≈ 0,5h); 34138203 (SKY) e 34155296 (CAF DFe) sem pasta/saldo para calcular. Nenhuma atividade da triagem foi movida. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T19:09:12Z**
