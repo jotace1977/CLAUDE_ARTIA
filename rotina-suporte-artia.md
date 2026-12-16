@@ -751,3 +751,4 @@ Observações:
 - 15/12/2026 20:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35). Último e-mail processado permanece 2026-12-15T21:07:59Z.
 - 15/12/2026 21:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35). Último e-mail processado permanece 2026-12-15T21:07:59Z.
 - 15/12/2026 22:05 (BRT): 1 e-mail — Roger (J2R, 21:47) em 34202825 "NF 2348 ERRO EMISSÃO" (AVIVA, triagem): IE do fornecedor alterada para não habilitado no portal da NF-e, por isso a devolução não é emitida → descrição atualizada (sem Teams). Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T00:47:37Z**
+- 15/12/2026 23:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35). Último e-mail processado permanece 2026-12-16T00:47:37Z.
