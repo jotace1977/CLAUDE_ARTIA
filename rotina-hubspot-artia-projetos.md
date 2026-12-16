@@ -1,6 +1,6 @@
 # Rotina HubSpot → Artia: projetos dos negócios "Fechado ganho"
 
-Especificação operacional da rotina que roda **todo dia às 01h47 (horário de Brasília)** e cria no Artia
+Especificação operacional da rotina que roda **todo dia às 07h47 e às 12h47 (horário de Brasília)** e cria no Artia
 um projeto para cada novo negócio ganho no HubSpot. Esta é a fonte de verdade da rotina: a sessão agendada
 lê este arquivo e executa os passos abaixo.
 
