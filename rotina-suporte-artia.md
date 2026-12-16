@@ -16,6 +16,7 @@ no branch `claude/upbeat-hawking-jcxlpp`.
 | Pasta de triagem "01. Chamados Recebidos (Triagem)" | 6760487 |
 | Responsável padrão: Flávia Rossi (user) | 310191 |
 | Campo personalizado "Solicitante" (hash) | d1ae7b3d993d3a867e01089edb5c98b0bf398993 |
+| Campo personalizado "Processo triagem?" (hash; opções Sim/Não) | 0978b7d306d05195730b959ec9e5b2e26f9eb1b0 |
 
 Tipos de atividade (folder_type): CF = 718290 · CT = 718289 · ABAP = 718291 · GS = 718292
 
@@ -24,19 +25,37 @@ Consultor Técnico 16067 (Marcelo Garcia) — composição de 08/12; Welder Figu
 
 ## Mapeamento domínio → cliente → contrato
 
+**Domínios de parceiros/terceiros definidos pelo usuário em 16/12/2026** (o e-mail desses domínios conta como e-mail
+do cliente na Etapa 1):
+
+| Domínio | Cliente |
+|---|---|
+| @epiuse.com.br | CEREAL |
+| @numenit.com | Logicalis |
+| @weservice.pro | Logicalis |
+| @fiap.com.br | ALURA |
+| @hiranoassessoria.com.br | ALURA |
+| @ctrens.com.br | CAF |
+| @despegar.com | DECOLAR |
+| @primeitbr.com.br | ENVU |
+| @br.ey.com | EY (Ernst & Young) |
+| @ngbilling.com.br | VERO |
+| @sigamat.com.br | VERO |
+| @aviva.com.br | AVIVA |
+
 | Domínio(s) | Cliente (pasta) | Contrato(s) / projeto | Destino |
 |---|---|---|---|
 | **palladiumhotelgroup.com** | PALLADIUM | 6807848 (PS_019_2023 - SUPORTE TAX ONE) | 1 contrato; pasta mês "01- Dezembro / 26" = **6822836** (saldos CT 34145502, CF 34145504, ABAP 34145505, GS 34145506 - 5h cada; constatado em 11/12 quando a Flávia moveu 34178059 para lá) |
 | aviva.com.br | AVIVA | 6807837 (BPO CARGAS) e 6807836 (Suporte Tax One) | 2 contratos → triagem |
 | grupocereal.com.br, **epiuse.com.br** | CEREAL | 6807838 | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811519; as atividades CEREAL foram movidas para lá manualmente — constatado em 08/12) |
 | fiap.com.br, alura.com.br, **hiranoassessoria.com.br** | ALURA | 6807835 | 1 contrato; pasta mês "01- Dezembro / 26" = **6811505** (saldos CF 34088638 24h, CT 34088639 8h, GS 34088640 6h; atividades antigas movidas manualmente) |
-| verointernet.com.br, **sigamat.com.br** (parceira Protheus da VERO) | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
-| la.logicalis.com, **weservice** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
+| verointernet.com.br, **sigamat.com.br** (parceira Protheus da VERO), **ngbilling.com.br** | VERO | 6810337 (DF-E) e 6807834 (TAX ONE) | 2 contratos → triagem |
+| la.logicalis.com, **weservice.pro**, **numenit.com** | Logicalis | 6807832 e 6760809 | 2 contratos → triagem |
 | lojaeletrica.com.br | Loja Elétrica | 6812128 | 1 contrato → pasta do mês ("01 - Dezembro / 26" = 6812129) |
 | cafbrasil.com.br, **ctrens.com.br** | CAF | 6807847 + 6830102 | **2 contratos desde 11/12** (6807847 Tax One, pasta "01- Dezembro / 26" = 6822823; e "PS - 000176_2025 - CAF - SUPORTE ONE SOURCE DFE" = 6830102, criado em 11/12, sem atividades de saldo) → **triagem**; ctrens = CAF (grupo cafmobility) — confirmado pelo usuário em 07/12 |
 | despegar.com, decolar.com | DECOLAR | 6807833 ("PS_073_2026 - DECOLAR - SUPORTE DFe Saas_maio_26 à abril_27") | 1 contrato → pasta do mês ("08- Dezembro / 26" = 6811165; Jan/27 = 6811166) — confirmado pelo usuário em 07/12 |
 | ey.com, br.ey.com, gds.ey.com, ar.ey.com | EY | 6807839 (Mercury Tax One), 6810385 (Mercury DF-E), 6807841 (Microsoft), 6807842 (PMI), 6807843 (Medtronic) | vários contratos → triagem (incluído em 08/12) |
-| envu.com | ENVU | 6807844 (PS_204_2026 BPO TAX ONE) e 6817310 (PS_202_2026 Aditivo 2026/27) | 2 contratos → triagem (incluído em 08/12; e-mails da EY que tratam da ENVU também vão para a conversa ENVU) |
+| envu.com, **primeitbr.com.br** | ENVU | 6807844 (PS_204_2026 BPO TAX ONE) e 6817310 (PS_202_2026 Aditivo 2026/27) | 2 contratos → triagem (incluído em 08/12; e-mails da EY que tratam da ENVU também vão para a conversa ENVU) |
 | sky.com.br, terceiro-sky.com.br | SKY | 6807850 ("PS_064_2026 - SKY - SUPORTE DF-E SAAS") | novos chamados → **triagem** (decisão do usuário em 07/12); a atividade 34138203 foi movida manualmente para o projeto em 04/12 e permanece lá |
 | progressoprint.com.br | Progresso Copiadoras | — (nenhum contrato identificado) | → triagem (incluído em 09/12; 1º chamado: 34159985) |
 | konicaminolta.com | KONICA | 6807845 ("PS_106_2022 - KONICA - Suporte DW e Onesource") | 1 contrato → pasta do mês ("01- Dezembro / 26" = 6811559) — incluído em 10/12 |
@@ -64,23 +83,49 @@ Observações:
 - E-mails com credenciais/senhas não são copiados para o Artia.
 - Título = assunto; Descrição = e-mails em ordem cronológica + rodapé `[Rotina Suporte] Criada automaticamente…`
   (marcador que identifica atividades da rotina); Responsável = Flávia Rossi; Solicitante = campo personalizado.
-- Pasta do mês (1 contrato): início = dia 1, término = último dia do mês, Tipo = CF, estimativa conforme Etapa 2.
+- Pasta do mês (1 contrato **ativo**): início = dia 1, término = último dia do mês, Tipo = CF, estimativa conforme Etapa 2.
 - Triagem (2+ contratos ou sem pasta do mês): sem estimativa (saldo só se aplica quando a atividade for movida ao contrato).
+- **Cliente com um único projeto e esse projeto encerrado** → a atividade fica na triagem "01. Chamados Recebidos
+  (Triagem)" (6760487), mesmo havendo pasta do mês. Antes de criar na pasta do contrato, conferir o status do projeto
+  (artia_show_project / artia_list_projects). Regra do usuário de 16/12/2026.
+- **Toda atividade criada pela rotina** (pasta do contrato ou triagem, qualquer processo) recebe o campo personalizado
+  "Processo triagem?" (hash 0978b7d306d05195730b959ec9e5b2e26f9eb1b0) = **"Sim"**, junto com o Solicitante — já no
+  create; conferir no retorno e, se vier vazio, reenviar no update. Regra do usuário de 16/12/2026.
+- Cliente identificado pelo domínio do remetente conforme as duas tabelas de mapeamento acima (domínios de
+  parceiros/terceiros contam como cliente).
 - **Particularidade da API:** ao *criar*, o Artia remove as quebras de linha e o travessão "–" do título. Criar com
   descrição curta e em seguida *atualizar* com a descrição completa usando `<br>` (o update preserva). Usar "-" no título.
-- Notificação Teams (webhook do Power Automate, Adaptive Card):
+- Notificação Teams (webhook do Power Automate, Adaptive Card; a URL fica só no prompt da tarefa agendada horária,
+  nunca no repositório — trocada pelo novo fluxo em 16/12/2026; o resumo diário lê a URL dessa mesma tarefa):
   - Criada no contrato: "uma atividade foi criada para o cliente [Cliente], pela pessoa [Solicitante] no Projeto [Projeto]"
     (+ "CONTRATO NÃO POSSUI SALDO DE HORAS PARA EXECUÇÃO DA ATIVIDADE." quando saldo ≤ 0).
   - Triagem: "um ticket foi aberto pela pessoa [Solicitante] e pela empresa [Empresa] e aguarda triagem na pasta [Pasta]".
   - Atualizações de descrição não notificam.
 
-**Etapa 2 – saldo por cargo** (cargo = Tipo de Atividade da atividade da rotina)
-`saldo = estimado(cargo) − real(cargo) − Σ reservas das outras atividades da rotina do mesmo cargo`
-(reserva = estimado − real espelhado da atividade da rotina).
+**Etapa 2 – saldo por cargo** (cargo = Tipo de Atividade: CF / CT / ABAP / GS)
+Referência: as **demais atividades da mesma pasta do contrato** (mês) com o mesmo Tipo de Atividade — sejam da
+rotina ou criadas manualmente — exceto as atividades de saldo.
+`saldo(cargo) = horas contratadas (estimado da atividade de saldo do cargo) − Σ consumo das demais atividades do cargo`
+- consumo de atividade **encerrada** = **esforço real** (se encerrou com real menor que o estimado, a diferença volta
+  ao saldo; se maior, abate o real).
+- consumo de atividade **aberta** = maior entre estimado e real (reserva o estimado; abate o real se já passou).
+- Não somar também o real da atividade de saldo (os espelhos da Etapa 3 já representam esse real — evita contar 2x).
+  (Regra revista pelo usuário em 16/12/2026: substitui a fórmula anterior "estimado − real − reservas".)
 - saldo ≥ 2h → estimativa 2h · 0 < saldo < 2h → estimativa = saldo · saldo ≤ 0 → sem estimativa
   + comentário "CONTRATO NÃO POSSUI SALDO DE HORAS PARA EXECUÇÃO DA ATIVIDADE." (e na notificação).
 - Estimativa alterada manualmente (≠ 2h) → passa a reservar o novo valor.
 - As atividades de saldo nunca têm o esforço estimado alterado. Recalcular a cada execução.
+- **Atividade movida da triagem para a pasta do cliente** (regra do usuário de 16/12/2026): a cada execução, conferir a
+  pasta atual das atividades da rotina criadas na triagem (lista "Atividades da rotina na triagem" abaixo). Se a
+  atividade não estiver mais em 6760487 e estiver numa pasta de contrato, aplicar a Etapa 2 conforme o **Tipo de
+  Atividade** dela (o que a Flávia definiu; se vazio, CF), usando a atividade de saldo do cargo e as demais atividades da
+  pasta destino; preencher a estimativa (e, se faltarem, as datas do mês da pasta). Sem saldo → sem estimativa +
+  comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
+
+#### Atividades da rotina na triagem (acompanhar até serem movidas)
+34159985 (Progresso) · 34202825 (AVIVA) · 34213782 (CAF nota 5320) — e as que forem criadas na triagem daqui em
+diante. Na primeira execução após 16/12/2026 16:05, revisar também as demais atividades com o rodapé
+`[Rotina Suporte]` que já saíram da triagem sem estimativa.
 
 **Etapa 3 – espelhamento de apontamentos**
 - Apontamento em atividade da rotina → equipe do autor → duplica (data, início, duração, observação) na atividade de
@@ -771,3 +816,4 @@ Observações:
 - 16/12/2026 14:05 (BRT): 3 e-mails — conversa "SAFX52 - 03/2026" (34133959): Gabriela Lino (J2R, 13:24) informa que após os ajustes de conexão o erro no DS4 persiste; Rhita Garcia (EPI-USE, 13:44) pede ao Donato/Igor (CEREAL) que orientem → descrição atualizada (sem Teams); comunicado interno do Marketing (assinatura/capa Teams) ignorado. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T16:45:09Z**
 - 16/12/2026 15:05 (BRT): 1 e-mail — Flávia Rossi (J2R, 14:40) em 34213782 "176 - Rejeição: IE do local de Entrega - nota 5320" (ainda na triagem): ajuste da IE feito, mas a nota foi rejeitada de novo pelo cBenef → descrição atualizada (sem Teams). Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T17:40:58Z**
 - 16/12/2026 16:05 (BRT): 3 e-mails — 2 da Gabriela Lino (J2R, 15:51 e 15:58) em 34133949 "Relatório de Saldos de Estoques" (Loja Elétrica, pasta "01 - Dezembro / 26"): propõe reunião com o fiscal (Adriana/Evandro) em 17/12 ou 18/12 às 11h e envia o resultado do almoxarifado "EC - Estoque Contábil" para avaliação → descrição atualizada (sem Teams); Lucimara (J2R, 15:07) enviou à Sonaca o arquivo EFD ICMS IPI 11/2026 — só e-mail da J2R e sem atividade existente → ignorado. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T18:59:11Z**
+- 16/12/2026 16:57 (BRT): **ajustes do usuário na rotina** — (1) webhook do Teams trocado pelo novo fluxo (URL só na tarefa agendada); (2) atividades movidas da triagem para o cliente passam a receber estimativa da Etapa 2 pelo Tipo de Atividade, com base nas atividades da pasta; (3) Etapa 2 usa o esforço real das atividades encerradas; (4) domínios de parceiros incluídos (numenit.com, weservice.pro, primeitbr.com.br, ngbilling.com.br etc.); (5) cliente com projeto único encerrado → triagem; (6) "Processo triagem?" = Sim em toda atividade criada.
