@@ -46,6 +46,7 @@ Observações:
 - Quando o mês de recebimento não tiver pasta no contrato, a atividade vai para a triagem com a observação na descrição.
 - Atividades de saldo do contrato Loja Elétrica (Dez/26): CF 34091492 (50h) · GS 34091493 (8h).
 - Atividades de saldo do contrato AVIVA BPO CARGAS (6807837, pasta "12- Dezembro / 26" = 6811197): CF-TAX ONE 34087181 (44h) · GS 34087182 (8h). Não há saldo CT nem Desenvolvimento nessa pasta.
+- Atividades de saldo do contrato DECOLAR (6807833, pasta "08- Dezembro / 26" = 6811165): CF-DFe 34087109 (42h) · GS 34087110. Constatado em 16/12.
 - Atividades de saldo do contrato CEREAL (6807838, pasta "01- Dezembro / 26" = 6811519): CF-TAX ONE 34088683 (80h) · ABAP 34088684 (16h) · GS 34088685 (16h).
 - Atividades de saldo do contrato CAF (6807847, pasta "01- Dezembro / 26" = 6822823): CT 34145432 · CF 34145433 · ABAP 34145435 · GS 34145436 (5h cada).
 - Atividades de saldo do contrato KONICA (6807845, pasta "01- Dezembro / 26" = 6811559): CF-TAX ONE 34088748 (16h) · ABAP 34088749 (4h) · GS 34088750 (4h).
@@ -765,3 +766,4 @@ Observações:
 - 16/12/2026 09:05 (BRT): 1 e-mail — Luana (AVIVA, 08:43) agradece em 34202825 "NF 2348 ERRO EMISSÃO" (triagem) e vai reportar ao fornecedor → descrição atualizada (sem Teams). Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T11:44:20Z**
 - 16/12/2026 10:05 (BRT): 2 e-mails — Felipe Ueda (Logicalis, 09:12) em 34155298 "Logicalis - Cronograma - Agendamento de Jobs OBTI /MSAFX/" (pasta "11- Dezembro / 26"): cobra o Deocleciano, ainda há jobs no usuário antigo → descrição atualizada (sem Teams); aniversário (Marketing, interno) ignorado. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T12:41:23Z**
 - 16/12/2026 11:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35). Último e-mail processado permanece 2026-12-16T12:41:23Z.
+- 16/12/2026 12:05 (BRT): 1 e-mail — Guillermo Ruiz (Despegar, 11:44) encaminhou ao suporte a cobrança da Gina Araujo (11:31) sobre o erro 103 nos cancelamentos de Barueri (layout das NFs até 02/2026; +40 mil notas a cancelar neste mês) → criada 34213712 "Error 103 cancelamentos Barueri" na pasta DECOLAR "08- Dezembro / 26" (CF, Flávia, 2h; saldo CF-DFe 42h → 40h livres); Teams 202. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-16T14:44:58Z**
