@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34216749 (CAF - Rejeição: IE do local de Entrega)
+34159985 (Progresso), 34216749 (CAF - Rejeição: IE do local de Entrega), 34217253 (Sonaca - Troca de senha TAX ONE)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -836,3 +836,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 17/12/2026 07:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
 - 17/12/2026 08:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35, maior ID 29445844); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
 - 17/12/2026 09:05 (BRT): 1 e-mail — Isabela Novaes Vieira (CAF, 08:32) "Rejeição: IE do local de Entrega" (pede ajuda com aprovações; notas só em print) → conversa nova, CAF tem 2 contratos → criada 34216749 na triagem (Solicitante e Processo triagem? = Sim; relacionada a 34193975 e 34213782); Teams "aguardando triagem" HTTP 202. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-17T11:32:54Z**
+- 17/12/2026 10:05 (BRT): 2 e-mails — Isabela (CAF, 09:28) "RES: Rejeição: IE do local de Entrega" pede liberar a NF 275 → acrescentado em 34216749 (sem Teams); Jessica Picirilli (Sonaca, 09:16) "Troca de senha TAX ONE" (reset de senha; domínio sonaca-es.com sem mapeamento) → criada **34217253** na triagem (CF, Flávia, sem estimativa, Solicitante e Processo triagem? = Sim); Teams "aguardando triagem" HTTP 202. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-17T12:28:12Z**
