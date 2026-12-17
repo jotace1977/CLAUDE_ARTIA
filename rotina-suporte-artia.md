@@ -834,3 +834,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 17/12/2026 05:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
 - 17/12/2026 06:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
 - 17/12/2026 07:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
+- 17/12/2026 08:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35, maior ID 29445844); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
