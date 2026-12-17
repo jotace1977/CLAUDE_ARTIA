@@ -18,6 +18,7 @@ lê este arquivo e executa os passos abaixo.
 | Oferta (Serviço ou Produto) | `oferta__produto_` | negócio |
 | Tipo (aba financeira) | `tipo__sugar_` (BPO, Subscrição, Suporte, Time Material, Turn Key) | negócio |
 | Nº Proposta J2R | `no_proposta_j2r` | negócio |
+| Nº Oportunidade Thomson | `no_oportunidade__planilha_` | negócio |
 | Data início contrato | `data_inicio_contrato_suporte_bpo_outsourcing` | negócio |
 | Data final do contrato | `data_final_do_contrato_suporte_bpo_outsourcing` | negócio |
 | Valor | `amount` | negócio |
@@ -41,6 +42,7 @@ lê este arquivo e executa os passos abaixo.
 | Campo de projeto "ERP" (hash) | da03fcbb82650fd76644b717d47a8f6def18fde4 |
 | Campo de projeto "Horas Orçadas" (hash) | 3133e13f2a120b8279b0cacf043821b47324c306 |
 | Campo de projeto "Tanque de Horas?" (Sim/Não) (hash) | a255a604d540d570ce325cf12566e28484141b3c |
+| Campo de projeto "Número Oportunidade SF" (numérico) (hash) | f26102744d6c4b78de1bd95be0a9a65856377d85 |
 
 Tipos de projeto: TM 707853 · TK 708502 · BPO 708508 · Suporte Tax One 708505 · Suporte DFe 708506 ·
 Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fábrica Software 708503.
@@ -79,6 +81,10 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
    - ERP: mapear o ERP da empresa para as opções do Artia (tabela abaixo); se não houver correspondência, não preencher
      e reportar.
    - Tanque de Horas?: "Sim" se a Oferta ou o título contém "tanque de horas" ou se `tanque` > 0; senão "Não".
+   - Número Oportunidade SF (vale para os dois grupos): preencher com o "Nº Oportunidade Thomson"
+     (`no_oportunidade__planilha_`) **somente se ele estiver preenchido** no HubSpot; se estiver em branco, deixar o
+     campo em branco no Artia (não enviar o campo). O campo do Artia é numérico: remover espaços e pontuação; se
+     sobrar algo que não seja só dígitos, deixar em branco e reportar no resumo.
    - Descrição: `Criado automaticamente a partir do HubSpot. Oferta: <oferta>. [HubSpot deal <id>]`.
    - **Grupo Suporte**: Início estimado = Data início contrato; Término estimado = Data final do contrato.
    - **Grupo Projetos**: Horas Orçadas = CF1 + CF2 + CT + CTA + GP + GS (+ Tanque, se preenchido).
@@ -138,3 +144,7 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
   04 - Março / 27 · 05 - Abril / 27 · 06 - Maio / 27.
 - Horas mensais do PS_209_2026 corrigidas no HubSpot (CF1 50h, GS 8h) e replicadas no Artia: as 6 atividades CF
   (34091492/94/96/98, 34091500/02) passaram de 300h para 50h e as 6 GS (34091493/95/97/99, 34091501/03) de 48h para 8h.
+
+### 17/12/2026 (ajuste manual)
+- Regra nova: todo projeto criado pela rotina recebe "Número Oportunidade SF" = "Nº Oportunidade Thomson" do negócio,
+  só quando preenchido no HubSpot (em branco → fica em branco). Vale apenas para projetos criados daqui em diante.
