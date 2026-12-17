@@ -825,3 +825,5 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 16/12/2026 21:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
 - 16/12/2026 22:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
 - 16/12/2026 23:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
+- 16/12/2026 23:32 (BRT): Resumo diário: Teams HTTP 202; e-mail pendente — o conector agora tem Mail.Send, mas o envio ficou aguardando aprovação e a sessão foi reiniciada antes da resposta (não enviado).
+- 17/12/2026 00:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem só com 34159985 (Progresso). Último e-mail processado: 2026-12-16T21:21:47Z
