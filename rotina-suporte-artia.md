@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso)
+34159985 (Progresso), 34226441 (Sonaca - Erro 403 - conector SAP DF-e Alestis)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -846,3 +846,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 17/12/2026 16:05 (BRT): 1 e-mail — Gabriela Lino (J2R, 15:16) em 34207929 ENVU Mercadorias: nota ajustada conforme pedido do Thales, resultado anexo para conferência → descrição atualizada (sem Teams). Sem apontamentos novos (total 36; 0,5h de 29479378 segue pendente). Triagem: só 34159985. **Último e-mail processado: 2026-12-17T18:17:01Z**
 - 17/12/2026 17:05 (BRT): 3 e-mails — Isabela (CAF, 16:44) pede à Flávia aprovar NFs → acrescentado em 34216749 (pasta CAF Suporte OneSource DFe 6830102; sem Teams); Lucimara → Sonaca "Lista de ISS Agosto de 2026" (16:16, conciliação de notas extemporâneas 08/2026 e guia para 28/12, após reunião) e "EFD ICMS IPI 11-2026" (17:01, arquivo gerado após ajuste da NF 40244) — só J2R e sem atividade existente → ignorados. Sem apontamentos novos (total 36; 0,5h de 29479378 segue pendente). Triagem: só 34159985. **Último e-mail processado: 2026-12-17T20:01:31Z**
 - 17/12/2026 18:05 (BRT): 1 e-mail — Welder (J2R, 17:24) respondeu à Isabela (CAF) "notas aprovadas" → acrescentado em 34216749 (sem Teams). Sem apontamentos novos (total 36; 0,5h de 29479378 segue pendente). Triagem: só 34159985. **Último e-mail processado: 2026-12-17T20:24:08Z**
+- 17/12/2026 19:05 (BRT): 2 e-mails (mesma conversa) — Gabriel Rodrigues De Farias (Sonaca/TI, 18:11, prioridade alta) "Erro 403 - [usuário do conector]": conector SAP DF-e (tenant alestis) recebe HTTP 403 no webservice DF-e desde ~17h; + Lucimara (18:14) incluiu Welder e Marcelo Garcia → criada **34226441** "Erro 403 - conector SAP DF-e Alestis" na triagem (CF, Flávia, sem estimativa, Solicitante e Processo triagem? = Sim; título sem o login do conector; URL/IP/token não copiados); Teams "aguardando triagem" HTTP 202. Sem apontamentos novos (total 36; 0,5h de 29479378 segue pendente). **Último e-mail processado: 2026-12-17T21:14:49Z**
