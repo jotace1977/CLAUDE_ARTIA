@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34216749 (CAF - Rejeição: IE do local de Entrega), 34217253 (Sonaca - Troca de senha TAX ONE), 34219094 (Sonaca - Suporte - entrega da nota Joseense)
+34159985 (Progresso)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -158,6 +158,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34154083 / 29445373 (Gabriela, CF, 11/12 13:00) | CF 34115120 / 29445737 | 0,5h |
 | 34135514 / 29445339 (Gabriela, CF, 11/12 15:00) | CF 34088472 / 29445738 (Logicalis 6811442) | 2,5h |
 | 34135514 / 29445123 (Gabriela, CF, 03/12 10:00) | CF 34088472 / 29445739 | 0,5h |
+| 34133970 / 29479378 (Lucimara, CF, 01/12 09:00, lançado em 17/12) | CF-TAX ONE 34087181 / 29479772 (09:00) + 29479770 (10:00) + 29479771 (17:00) + 29479773 (17:30) (AVIVA BPO CARGAS 6811197; dividido por conflito com 29417149 e espelhos ENVU de 01/12) | 2,5h + **0,5h PENDENTE** (sem horário livre em 01/12: Artia recusou 08:00 e 08:30) |
 | 34154083 / 29445263 (Gabriela, CF, 03/12 16:00) | CF 34115120 / 29445740 (às 14:00) | 2h |
 | 34154083 / 29445278 (Gabriela, CF, 07/12 09:00) | CF 34115120 / 29445749 (09:00 0,5h) + 29445758 (11:00 1h) | 1,5h |
 | 34154083 / 29445380 (Gabriela, CF, 07/12 14:30) | CF 34115120 / 29445760 (13:00 0,5h) + 29445761 (15:30 0,5h) | **1h de 1,5h - 0,5h PENDENTE** (sem horário livre do usuário da integração em 07/12) |
@@ -841,3 +842,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 17/12/2026 12:05 (BRT): 2 e-mails — Igor Moreira Santos (CEREAL, 12:02) "RE: SAFX52 - 03/2026": ajustes de acesso ao DS4 realizados, pede validar → acrescentado em 34133959 (sem Teams); Jessica Picirilli (Sonaca, 11:59) "Suporte" (conversa nova: pede ajuda da Lucimara para entrega da nota Joseense hoje, antes das coletivas; domínio sem mapeamento) → criada **34219094** "Suporte - entrega da nota Joseense" na triagem (CF, Flávia, sem estimativa, Solicitante e Processo triagem? = Sim); Teams "aguardando triagem" HTTP 202. Sem apontamentos novos (total 35). **Último e-mail processado: 2026-12-17T15:02:40Z**
 - 17/12/2026 13:05 (BRT): sem e-mails novos; sem apontamentos novos (total 35); triagem: 34159985, 34216749, 34217253, 34219094. Último e-mail processado: 2026-12-17T15:02:40Z
 - 17/12/2026 14:05 (BRT): 1 e-mail — Thales Reyes (EY/ENVU, 14:00) "RE: [External] ENVU - Mercadorias - Análise Dados TaxOne 11/2026 | Pontos para Validação" envia à Gabriela o ajuste citado na reunião de status (anexo) → acrescentado em 34207929 (pasta PS_202_2026 Envu Aditivo 2026/27; sem Teams). Sem apontamentos novos (total 35); triagem: 34159985, 34216749, 34217253, 34219094. **Último e-mail processado: 2026-12-17T17:00:53Z**
+- 17/12/2026 15:05 (BRT): 2 e-mails — Lucimara (J2R, 14:13) em 34219094 Sonaca "vou enviar convite de reunião" → descrição atualizada (sem Teams); Gabriela (J2R, 14:57) "ENVU Carga 1Quinzena Dezembro 2026" (carga 01-15/12 concluída, resultado anexo) — só J2R e sem atividade existente → ignorado. Triagem manual da Flávia (estimativas manuais mantidas, 1h cada): 34216749 CAF → "PS - 000176_2025 - CAF - SUPORTE ONE SOURCE DFE" 6830102 (resp. Welder); 34217253 e 34219094 Sonaca → Alestis 6829819 (resp. Lucimara). Triagem: só 34159985. Etapa 3: apontamento novo 29479378 (Lucimara, CF, 3h, 01/12 09:00) em 34133970 "Carga Sauipe" (AVIVA) → espelhado 2,5h em CF-TAX ONE 34087181 (29479772, 29479770, 29479771, 29479773); 0,5h pendente por falta de horário livre em 01/12. Total apontamentos consultores: 36. **Último e-mail processado: 2026-12-17T17:57:46Z**
