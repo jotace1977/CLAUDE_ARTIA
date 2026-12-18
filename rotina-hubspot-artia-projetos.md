@@ -234,3 +234,11 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
   nada criado nem copiado. No Comercial a maior versão é a v3 — conferir com o time.
 - Teams: alerta enviado no chat "Rotina HubSpot → Artia".
 - Duplicados e pendências: os mesmos da execução das 12h51.
+
+### 18/12/2026 (disparo manual às 15h36 BRT — registrada a partir da sessão manual, pois o push da rotina foi recusado)
+- 25 negócios avaliados. **Criado**: projeto 6845242 "PS_195_2026 - DECOLAR - Implantação Módulo da RT" (grupo 01,
+  pasta DECOLAR existente). TK, ERP Oracle EBS r12, Horas Orçadas 376 (CF 200 + CT 120 + GP 56), Tanque Não,
+  Número Oportunidade SF 15593509. Receita realizada R$ 67.284,68 em 18/12/2026.
+- SharePoint: pasta do PS_195 em `J2R Projetos/DECOLAR` já existia (criada à mão, 00.Proposta_v2 e "05.Satatus");
+  nada criado nem copiado. No Comercial a maior versão é a v3.
+- Teams: alerta enviado. Duplicados e pendências: os mesmos das execuções anteriores (PS_193 agora entre os duplicados).
