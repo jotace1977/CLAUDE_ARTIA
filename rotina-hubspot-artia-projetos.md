@@ -136,7 +136,15 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
        criar na pasta 00 o arquivo `LEIA-ME - documentos não encontrados.txt`, explicando o que não foi encontrado
        e onde foi procurado (caminho no Comercial), com a data da execução e o Nº de proposta.
     g. Erros no SharePoint não desfazem o que já foi criado no Artia: reportar e seguir para o próximo negócio.
-11. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
+11. **Alerta no Teams** — somente quando a execução criar pelo menos um projeto (sem projeto novo, não envia nada):
+    postar uma mensagem no chat em grupo do Teams "Rotina HubSpot → Artia"
+    (chatId `19:3b0ad1c176584cb38febdc60e08b3017@thread.v2`; membros: Alessandra Antunes, Juarez Loures,
+    Roger Munhoz, Talita Lima, Carlos Eduardo de Amorim, André Fabian) usando o conector Microsoft 365, em HTML,
+    com: data/hora da execução e, para cada projeto criado, o título, cliente, grupo de trabalho ("01. Projetos em
+    Andamento" ou "02. Suporte em Andamento"), tipo de projeto, valor do contrato e, para o grupo Projetos, o link da
+    pasta criada no SharePoint e os documentos copiados/não encontrados. Uma única mensagem por execução. Não
+    mencionar pendências internas da rotina (falhas de push etc.). Se o envio falhar, registrar no relatório e seguir.
+12. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
     e, para o grupo Projetos, o caminho criado no SharePoint, a versão copiada e os arquivos copiados/não encontrados.
     Registrar a execução no Histórico abaixo (commit na branch da rotina).
 
@@ -204,3 +212,7 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
   PS_210_2026 (LOGICALIS, aditivo Suporte Tax One), PS_182_2026 (QUALICORP, 2 negócios). AVIVA: Artia PS_108_2026 x
   HubSpot PS_180_2026.
 - Push do histórico recusado: repositório jotace1977/CLAUDE_ARTIA não está nas fontes da rotina.
+
+### 18/12/2026 (ajuste manual — alerta)
+- Regra nova (passo 11): quando a execução criar projeto, postar o resumo no chat em grupo do Teams
+  "Rotina HubSpot → Artia" (criado hoje com Alessandra, Juarez, Roger, Talita, Carlos Amorim e André).
