@@ -223,3 +223,14 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 - Criado PS_200_2026 - Falconi - Implantação Modulo RT (Artia 6845012, negócio 67086283610).
 - Regra corrigida: o cargo "Desenvolvedor Java" (`desenvolvedor_java`) passa a entrar em Horas Orçadas e gera a
   atividade `DEV`. Horas Orçadas do PS_200_2026 corrigidas de 760 para 840 (CF1 576 + GP 184 + DEV 80).
+
+### 18/12/2026 (disparo manual às 15h26 BRT — registrada a partir da sessão manual, pois o push da rotina foi recusado)
+- Disparo anterior (15h22) não viu o PS_193_2026: o negócio entrou em "Fechado ganho" às 15h21m43s e a busca do
+  HubSpot ainda não o retornava.
+- **Criado**: projeto 6845193 "PS_193_2026 - DECOLAR - Atualização do Tax One - Oracle R12" (grupo 01, pasta DECOLAR
+  existente; negócio 66895708712). TK, ERP Oracle EBS r12, Horas Orçadas 1118 (CF 616 + CT 296 + GP 206),
+  Tanque Não, Número Oportunidade SF em branco (vazio no HubSpot). Receita realizada R$ 200.723,57 em 18/12/2026.
+- SharePoint: pasta do PS_193 em `J2R Projetos/DECOLAR` já existia (criada à mão, com 00.Proposta_v2 e "05.Satatus");
+  nada criado nem copiado. No Comercial a maior versão é a v3 — conferir com o time.
+- Teams: alerta enviado no chat "Rotina HubSpot → Artia".
+- Duplicados e pendências: os mesmos da execução das 12h51.
