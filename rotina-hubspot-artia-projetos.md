@@ -192,3 +192,6 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
   proposta (.pdf) da maior versão da oportunidade em `J2R Comercial`; sem PDF, não copia o .docx; o que faltar
   vira um TXT de aviso na pasta 00 e entra no relatório. Não aplicado retroativamente (estruturas existentes foram
   criadas à mão).
+- Confirmado com o usuário: o Nº Oportunidade Thomson vai no campo "Número Oportunidade SF" (não na Justificativa).
+  Projeto PS_216_2026 (KODAK, 6837763): Justificativa limpa e "Número Oportunidade SF" corrigido de 15593058 para
+  15593057 (valor do HubSpot).
