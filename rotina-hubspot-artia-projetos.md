@@ -195,3 +195,12 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 - Confirmado com o usuário: o Nº Oportunidade Thomson vai no campo "Número Oportunidade SF" (não na Justificativa).
   Projeto PS_216_2026 (KODAK, 6837763): Justificativa limpa e "Número Oportunidade SF" corrigido de 15593058 para
   15593057 (valor do HubSpot).
+
+### 18/12/2026 (agendada, 12h51 BRT — registrada a partir da sessão manual, pois o push da rotina foi recusado)
+- 22 negócios avaliados; 10 de Subscrição/Desenvolvimento ignorados. Nenhum projeto criado; nada criado no SharePoint.
+- Duplicados (já existiam): PS_216_2026 KODAK · PS_209_2026 e PS_198_2026 Loja Elétrica · PS_202_2026 Envu ·
+  PS_192_2026 e PS_165_2026 Hydratight · PS_148_2026 e PS_090_2026 QUALICORP · AVIVA. Nada faltando para completar.
+- Pendências: sem datas de contrato no HubSpot — PS_225_2026 (SKY BRASIL, aditivo Suporte DFe SaaS 8h),
+  PS_210_2026 (LOGICALIS, aditivo Suporte Tax One), PS_182_2026 (QUALICORP, 2 negócios). AVIVA: Artia PS_108_2026 x
+  HubSpot PS_180_2026.
+- Push do histórico recusado: repositório jotace1977/CLAUDE_ARTIA não está nas fontes da rotina.
