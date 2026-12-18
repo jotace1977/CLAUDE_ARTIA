@@ -29,6 +29,7 @@ lê este arquivo e executa os passos abaixo.
 | CTA - Consultor Técnico ABAP | `cta__consultor_tecnico_abap` | negócio |
 | GP - Gerente de Projetos | `gp__gerente_de_projetos` | negócio |
 | GS - Gerente de Serviços | `gs__gerente_de_servicos` | negócio |
+| DEV - Desenvolvedor Java | `desenvolvedor_java` | negócio |
 | Empresa (nome) | `name` | empresa associada |
 | Tipo da empresa | `type` ("Cliente base" = rótulo "Cliente base - J2R") | empresa associada |
 | ERP | `erp` (empresa; se vazio, usar `erp__empresas` do negócio) | empresa associada |
@@ -93,12 +94,13 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
      sobrar algo que não seja só dígitos, deixar em branco e reportar no resumo.
    - Descrição: `Criado automaticamente a partir do HubSpot. Oferta: <oferta>. [HubSpot deal <id>]`.
    - **Grupo Suporte**: Início estimado = Data início contrato; Término estimado = Data final do contrato.
-   - **Grupo Projetos**: Horas Orçadas = CF1 + CF2 + CT + CTA + GP + GS (+ Tanque, se preenchido).
+   - **Grupo Projetos**: Horas Orçadas = CF1 + CF2 + CT + CTA + GP + GS + DEV (Desenvolvedor Java) (+ Tanque, se preenchido).
 8. **Lançamento financeiro**: receita realizada (`kind = accomplished`, `classification = revenue`) no projeto,
    título "Valor do contrato - <Nº proposta>", data = data de fechamento, valor = `amount`.
    Sem valor → não lança e reporta.
 9. **Atividades de cargo** — horas por cargo vindas de Horas Projetadas, só os cargos com horas > 0:
-   `CF` = CF1 + CF2 (uma única atividade) · `CT` = CT · `ABAP` = CTA · `GP` = GP · `GS` = GS.
+   `CF` = CF1 + CF2 (uma única atividade) · `CT` = CT · `ABAP` = CTA · `GP` = GP · `GS` = GS ·
+   `DEV` = Desenvolvedor Java.
    - **Grupo Suporte (sempre)**: criar uma pasta por mês entre Início e Término estimado, nome
      `NN - Mês / AA`, onde NN é a sequência do mês dentro do contrato com 2 dígitos (01 = mês de início), para a
      ordem alfanumérica seguir a ordem do contrato (ex.: contrato dez/26–mai/27 → "01 - Dezembro / 26",
@@ -216,3 +218,8 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 ### 18/12/2026 (ajuste manual — alerta)
 - Regra nova (passo 11): quando a execução criar projeto, postar o resumo no chat em grupo do Teams
   "Rotina HubSpot → Artia" (criado hoje com Alessandra, Juarez, Roger, Talita, Carlos Amorim e André).
+
+### 18/12/2026 (execução manual pelo usuário + correção)
+- Criado PS_200_2026 - Falconi - Implantação Modulo RT (Artia 6845012, negócio 67086283610).
+- Regra corrigida: o cargo "Desenvolvedor Java" (`desenvolvedor_java`) passa a entrar em Horas Orçadas e gera a
+  atividade `DEV`. Horas Orçadas do PS_200_2026 corrigidas de 760 para 840 (CF1 576 + GP 184 + DEV 80).
