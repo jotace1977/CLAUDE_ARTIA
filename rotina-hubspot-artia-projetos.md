@@ -44,6 +44,12 @@ lê este arquivo e executa os passos abaixo.
 | Campo de projeto "Tanque de Horas?" (Sim/Não) (hash) | a255a604d540d570ce325cf12566e28484141b3c |
 | Campo de projeto "Número Oportunidade SF" (numérico) (hash) | f26102744d6c4b78de1bd95be0a9a65856377d85 |
 
+**SharePoint (site J2R, biblioteca "Documentos", conector Microsoft 365)**
+- driveId: `b!VuWru_1e70OphRxiaFc32t122ToLRmNMiG2dG55JgMo6zLeNFiucRaqM5S4tb-LQ`
+- Origem (comercial): `J2R Comercial/<faixa de letras>/<CLIENTE>/<PS_nnn_aaaa - …>/v1, v2, v3…`
+  (pasta "J2R Comercial" = item `01DESBO2PDZW6VJ7PPKNEJIAXZOK4V4QIF`; **nunca** usar "J2R Comercial Legado").
+- Destino (projetos): `J2R Projetos/<CLIENTE>/<PS_nnn_aaaa - …>/` com as subpastas do passo 10.
+
 Tipos de projeto: TM 707853 · TK 708502 · BPO 708508 · Suporte Tax One 708505 · Suporte DFe 708506 ·
 Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fábrica Software 708503.
 
@@ -100,7 +106,38 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
      são replicadas em todos os meses), início = 1º dia do mês, término = último dia do mês.
      Os títulos CF/CT/ABAP/GS são os mesmos que a rotina Suporte→Artia usa como atividades de saldo.
    - **Grupo Projetos**: só quando "Tanque de Horas?" = Sim, criar no projeto uma atividade por cargo com o esforço.
-10. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências.
+10. **Estrutura no SharePoint — somente grupo Projetos ("01. Projetos em Andamento")**, para cada projeto criado
+    nesta execução (não vale para o grupo Suporte nem para projetos já existentes). Usar o conector Microsoft 365.
+    **Nunca** excluir, mover, renomear ou sobrescrever nada no SharePoint; só criar pastas, copiar e criar o TXT.
+    a. **Achar a oportunidade no Comercial**: procurar pasta cujo nome começa com o Nº de proposta normalizado
+       (ex.: `PS_216_2026`, comparação sem acento/caixa; aceitar `PS_216_2026 -`, `PS_216_2026_`) dentro de
+       `J2R Comercial` (descartar resultados de "J2R Comercial Legado" e de outras bibliotecas). A pasta-mãe dela é a
+       **pasta comercial do cliente** (ex.: `J2R Comercial/K-LMNO/KODAK`).
+       Se não achar a oportunidade, procurar a pasta do cliente em `J2R Comercial/<faixa>/` pelo nome da empresa
+       (mesma normalização do passo 6); se também não achar, usar o nome da empresa do HubSpot.
+    b. **Pasta do cliente em `J2R Projetos`**: procurar, entre as filhas diretas de `J2R Projetos`, pasta com o mesmo
+       nome da pasta comercial do cliente (sem acento/caixa/pontuação; ex.: "LOJA ELÉTRICA" ≈ "LOJA ELETRICA").
+       Se não existir, criar com **o nome da pasta comercial** do cliente.
+    c. **Pasta do projeto** dentro da pasta do cliente: se já existir pasta que começa com o Nº de proposta
+       normalizado, usar essa (pode ter sido criada à mão). Senão, criar com o **mesmo nome da pasta da
+       oportunidade no Comercial** (ex.: `PS_216_2026 - KODAK - PARAM_NOVAS SAFXs MOD RT_OBTI`); sem oportunidade
+       no Comercial, usar o título do projeto no Artia.
+    d. **Subpastas** (criar só as que faltam): `00.Proposta_vN` · `01.Kick Off` · `02.Execução` ·
+       `03.Termos Aceite` · `04.Cutover+Golive+Hypercare` · `05.Status`.
+       `vN` = a maior versão encontrada na oportunidade (pastas `v1`, `v2`, … — comparar o número, v10 > v9),
+       ex.: `00.Proposta_v3`. Sem pasta de versão, o nome é `00.Proposta`. Se já existir alguma pasta que começa
+       com `00.Proposta` no projeto, não criar outra nem copiar de novo (reexecução não duplica).
+    e. **Copiar para a pasta 00** (cópia; o original fica no Comercial), a partir da pasta da maior versão:
+       - **Price**: arquivos `.xlsx`/`.xlsm`. Se houver mais de um, copiar os que têm "price" ou o nome do cliente no
+         nome do arquivo; se nenhum tiver, copiar todos.
+       - **Proposta**: somente `.pdf`. Se não houver PDF, **não** copiar `.docx`/`.doc` e reportar
+         "proposta em PDF não encontrada".
+    f. **TXT de aviso**: se faltou a proposta em PDF e/ou o price (ou não achou a oportunidade/versão no Comercial),
+       criar na pasta 00 o arquivo `LEIA-ME - documentos não encontrados.txt`, explicando o que não foi encontrado
+       e onde foi procurado (caminho no Comercial), com a data da execução e o Nº de proposta.
+    g. Erros no SharePoint não desfazem o que já foi criado no Artia: reportar e seguir para o próximo negócio.
+11. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
+    e, para o grupo Projetos, o caminho criado no SharePoint, a versão copiada e os arquivos copiados/não encontrados.
     Registrar a execução no Histórico abaixo (commit na branch da rotina).
 
 ### Mapa de ERP (HubSpot → Artia)
@@ -148,3 +185,10 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 ### 17/12/2026 (ajuste manual)
 - Regra nova: todo projeto criado pela rotina recebe "Número Oportunidade SF" = "Nº Oportunidade Thomson" do negócio,
   só quando preenchido no HubSpot (em branco → fica em branco). Vale apenas para projetos criados daqui em diante.
+
+### 18/12/2026 (ajuste manual)
+- Regra nova (passo 10): para projetos novos do grupo "01. Projetos em Andamento", criar no SharePoint
+  `J2R Projetos/<CLIENTE>/<pasta da oportunidade>/` com 00.Proposta_vN … 05.Status e copiar o price (.xlsx/.xlsm) e a
+  proposta (.pdf) da maior versão da oportunidade em `J2R Comercial`; sem PDF, não copia o .docx; o que faltar
+  vira um TXT de aviso na pasta 00 e entra no relatório. Não aplicado retroativamente (estruturas existentes foram
+  criadas à mão).
