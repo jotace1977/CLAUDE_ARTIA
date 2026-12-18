@@ -144,7 +144,8 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
     Roger Munhoz, Talita Lima, Carlos Eduardo de Amorim, André Fabian) usando o conector Microsoft 365, em HTML,
     com: data/hora da execução e, para cada projeto criado, o título, cliente, grupo de trabalho ("01. Projetos em
     Andamento" ou "02. Suporte em Andamento"), tipo de projeto, valor do contrato, Número Oportunidade SF
-    (o valor gravado no projeto, ou "não informado" quando em branco) e, para o grupo Projetos, o link da
+    (o valor gravado no projeto; quando em branco, escrever em negrito
+    `<b>Nº Oportunidade não informado no HubSpot</b>`) e, para o grupo Projetos, o link da
     pasta criada no SharePoint e os documentos copiados/não encontrados. Uma única mensagem por execução. Não
     mencionar pendências internas da rotina (falhas de push etc.). Se o envio falhar, registrar no relatório e seguir.
 12. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
