@@ -887,3 +887,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 21/12/2026 07:05 - sem novidades (0 e-mails; apontamentos 36; triagem 5). Último e-mail processado: 2026-12-18T21:17:55Z.
 - 21/12/2026 08:05 - sem novidades (0 e-mails - caixa conferida sem filtro: total 5341 inalterado desde sexta, último 18/12 18:17; apontamentos 36; triagem 5). Último e-mail processado: 2026-12-18T21:17:55Z.
 - 21/12/2026 09:05 - sem e-mails novos na caixa suporte@ desde 18/12 18:17 (a caixa pessoal do conector recebe normalmente hoje, então a leitura funciona; conferir se a caixa suporte@ está recebendo). Apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
+- 21/12/2026 10:05 - sem e-mails novos em suporte@ (desde 18/12 18:17); apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
