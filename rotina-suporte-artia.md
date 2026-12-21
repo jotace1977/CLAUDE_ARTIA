@@ -876,3 +876,5 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 18/12/2026 21:05 - sem novidades (0 e-mails novos após 21:17:55Z; apontamentos 36, sem novos; triagem inalterada: 5 atividades). Último e-mail processado: 2026-12-18T21:17:55Z.
 - 18/12/2026 22:05 - sem novidades (0 e-mails novos após 21:17:55Z; apontamentos 36, sem novos; triagem inalterada: 5 atividades). Envio por e-mail dos resumos de 16/12 e 17/12 tentado novamente às 21:05; a aprovação ficou sem resposta, então nada foi enviado. Último e-mail processado: 2026-12-18T21:17:55Z.
 - 18/12/2026 23:05 - sem novidades (0 e-mails novos; apontamentos 36; triagem inalterada: 5). Último e-mail processado: 2026-12-18T21:17:55Z.
+- 18/12/2026 23:30 - Resumo diário: Teams HTTP 202; e-mail não enviado (Mail.Send concedido, mas a aprovação do envio ficou sem resposta e a sessão reiniciou).
+- 21/12/2026 00:05 - sem novidades (0 e-mails novos desde 18/12 18:17; apontamentos 36, sem novos; triagem inalterada: 5). Último e-mail processado: 2026-12-18T21:17:55Z.
