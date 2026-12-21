@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual)
+34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -889,3 +889,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 21/12/2026 09:05 - sem e-mails novos na caixa suporte@ desde 18/12 18:17 (a caixa pessoal do conector recebe normalmente hoje, então a leitura funciona; conferir se a caixa suporte@ está recebendo). Apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
 - 21/12/2026 10:05 - sem e-mails novos em suporte@ (desde 18/12 18:17); apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
 - 21/12/2026 11:05 - sem e-mails novos em suporte@ (desde 18/12 18:17); apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
+- 21/12/2026 12:05 - 8 e-mails novos (14:11Z-14:58Z). Descrições atualizadas: 34207929 ENVU Mercadorias e 34154082 ENVU Serviços (Gabriela); 34155988 CEREAL R-2010 04/2026, 34211640 CEREAL Unidade de medida S/4 x TAX ONE e 34211642 CEREAL Tipo de produto HAWA (Patricia cobrando retorno). Criada na triagem 34294675 "AJUDA URGENTE" (Saertex - saertex.com sem mapeamento; desativar recepção de notas na migração do SAP), Teams triagem 202. Auto-resposta da Saertex ignorada. Apontamentos 36 (sem novos); triagem 6. Último e-mail processado: 2026-12-21T14:58:48Z.
