@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
+34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34295160 (Logicalis - ESTOQUE - NCM'S ref 11.2026)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -173,6 +173,11 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34154083 / 29430846 (Gabriela, CF, 01/12 11:00) | CF 34115120 / 29431182 (ENVU "02 - Dezembro / 26" 6817312) | 1h |
 | 34154083 / 29430992 (Gabriela, CF, 01/12 13:00) | CF 34115120 / 29431183 (ENVU 6817312) | 4h |
 | 34155988 / 29431033 (Gabriela, CF, 09/12 15:30-18:00) | CF-TAX ONE 34088683 / 29431186 (10:45, 1,25h) + 29431187 (14:30, 1,25h) (CEREAL; dividido por conflito de horário e "Horário não permitido" às 18:00 e 12:00-13:00) | 2,5h |
+| 34179006 / 29498603 (Gabriela, CF, 02/12 10:30) | CF 34088472 / 29498677 (Logicalis 6811442) | 1,5h |
+| 34176886 / 29498662 (Gabriela, CF, 02/12 15:00) | CF 34088472 / 29498678 (Logicalis 6811442) | 1,5h |
+| 34179006 / 29498591 (Gabriela, CF, 01/12 10:00) | - | **0,5h PENDENTE** (01/12 sem horário livre do usuário da integração) |
+| 34135514 / 29498593 (Gabriela, CF, 01/12 10:30) | - | **0,5h PENDENTE** (01/12 sem horário livre) |
+| 34179006 / 29498598 (Gabriela, CF, 01/12 17:00) | - | **1h PENDENTE** (01/12 sem horário livre) |
 
 ## Histórico de execuções
 
@@ -890,3 +895,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 21/12/2026 10:05 - sem e-mails novos em suporte@ (desde 18/12 18:17); apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
 - 21/12/2026 11:05 - sem e-mails novos em suporte@ (desde 18/12 18:17); apontamentos 36; triagem 5. Último e-mail processado: 2026-12-18T21:17:55Z.
 - 21/12/2026 12:05 - 8 e-mails novos (14:11Z-14:58Z). Descrições atualizadas: 34207929 ENVU Mercadorias e 34154082 ENVU Serviços (Gabriela); 34155988 CEREAL R-2010 04/2026, 34211640 CEREAL Unidade de medida S/4 x TAX ONE e 34211642 CEREAL Tipo de produto HAWA (Patricia cobrando retorno). Criada na triagem 34294675 "AJUDA URGENTE" (Saertex - saertex.com sem mapeamento; desativar recepção de notas na migração do SAP), Teams triagem 202. Auto-resposta da Saertex ignorada. Apontamentos 36 (sem novos); triagem 6. Último e-mail processado: 2026-12-21T14:58:48Z.
+- 21/12/2026 13:05 - 2 e-mails novos. Atualizada 34294675 "AJUDA URGENTE" (Flávia pede apoio da Saertex para acesso ao servidor; dados de acesso omitidos). Criada na triagem 34295160 "ESTOQUE - NCM'S ref 11.2026" (Logicalis, 2 contratos; Giulia Zaninete, enc. por Gabriela), Teams triagem 202. Etapa 3: 5 apontamentos novos da Gabriela na Logicalis (6811442) - 2 espelhados em CF 34088472 (29498677, 29498678, 02/12, 3h); 3 de 01/12 (2h) PENDENTES por falta de horário livre do usuário da integração em 01/12. Triagem 7. Último e-mail processado: 2026-12-21T15:51:32Z.
