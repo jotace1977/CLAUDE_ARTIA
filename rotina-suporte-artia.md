@@ -195,6 +195,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34133949 / 29506585 (Gabriela, CF, 15/12 15:30) | CF 34091492 / 29507081 (Loja Elétrica) | 2,5h |
 | 34133949 / 29506605 (Gabriela, CF, 16/12 15:30) | CF 34091492 / 29507082 (Loja Elétrica) | 0,5h |
 | 34133949 / 29506578 (Gabriela, CF, 09/12 13:00) | - | **1h PENDENTE** (09/12 sem horário livre do usuário da integração) |
+| 34176886 / 29507139 (Gabriela, CF, 03/12 11:00) | CF 34088472 / 29507688 (Logicalis 6811442; deslocado para 17:00 por conflito) | 1h |
 
 ## Histórico de execuções
 
@@ -940,3 +941,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 22/12/2026 13:05 - 1 e-mail novo. Atualizada 34211640 "UNIDADE DE MEDIDA S/4 x TAX ONE" (CEREAL 6811519 - Gabriela 12:55 pede a Daniela Marodin/Rhita Garcia o transporte da request TRQK901445 de DS4 para PS4). Sem Teams. Apontamentos 41 (sem novos); triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
 - 22/12/2026 14:05 - sem e-mails novos em suporte@; apontamentos 41 (sem novos); triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
 - 22/12/2026 15:05 - sem e-mails novos em suporte@. Etapa 3: 17 apontamentos novos da Gabriela (CF), total 58. Espelhados 16: CEREAL CF-TAX ONE 34088683 7h (29507056-29507062); EY CF-TAX ONE 34094061 3h (29507070-29507072, 29507074); Loja Elétrica CF 34091492 7h (29507075, 29507076+29507078 divididos, 29507079, 29507081, 29507082). PENDENTE 1h: 29506578 (Loja Elétrica, 09/12 13:00) - 09/12 sem horário livre do usuário da integração. Etapa 2: EY CF-TAX ONE 40h - 3h espelhadas - reservas (34153598 4h; 34155299 3h) = 30h livres. Triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
+- 22/12/2026 16:05 - sem e-mails novos em suporte@. Etapa 3: 1 apontamento novo (Gabriela, CF, 29507139, 03/12 11:00 1h, Logicalis 34176886) espelhado em CF 34088472 (29507688, deslocado para 17:00 por conflito); total 59. Triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
