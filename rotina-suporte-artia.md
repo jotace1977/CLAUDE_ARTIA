@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34295160 (Logicalis - ESTOQUE - NCM'S ref 11.2026)
+34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -916,3 +916,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 22/12/2026 06:05 - sem e-mails novos em suporte@; apontamentos 41 (sem novos); triagem 7. Último e-mail processado: 2026-12-21T15:51:32Z.
 - 22/12/2026 07:05 - sem e-mails novos em suporte@; apontamentos 41 (sem novos); triagem 7. Último e-mail processado: 2026-12-21T15:51:32Z.
 - 22/12/2026 08:05 - sem e-mails novos em suporte@; apontamentos 41 (sem novos); triagem 7. Último e-mail processado: 2026-12-21T15:51:32Z.
+- 22/12/2026 09:05 - 1 e-mail novo. Atualizada 34295160 "ESTOQUE - NCM'S ref 11.2026" com a análise da Gabriela (diferença de NCM por centro no SAP x cadastro único SAFX2013; não é falha de integração). A atividade já havia sido movida pela Flávia para Logicalis 11- Dezembro / 26 (6811442), responsável Gabriela, estimativa 2h mantida (manual); removida da lista de triagem (triagem 6). Apontamentos 41 (sem novos). Último e-mail processado: 2026-12-22T11:30:15Z.
