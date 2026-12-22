@@ -178,6 +178,23 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34179006 / 29498591 (Gabriela, CF, 01/12 10:00) | - | **0,5h PENDENTE** (01/12 sem horário livre do usuário da integração) |
 | 34135514 / 29498593 (Gabriela, CF, 01/12 10:30) | - | **0,5h PENDENTE** (01/12 sem horário livre) |
 | 34179006 / 29498598 (Gabriela, CF, 01/12 17:00) | - | **1h PENDENTE** (01/12 sem horário livre) |
+| 34138204 / 29506320 (Gabriela, CF, 02/12 09:30) | CF-TAX ONE 34088683 / 29507056 (CEREAL 6811519) | 1h |
+| 34138204 / 29506330 (Gabriela, CF, 02/12 17:30) | CF-TAX ONE 34088683 / 29507057 (CEREAL) | 0,5h |
+| 34133959 / 29506358 (Gabriela, CF, 22/12 14:30) | CF-TAX ONE 34088683 / 29507058 (CEREAL) | 0,5h |
+| 34133959 / 29506363 (Gabriela, CF, 16/12 09:00) | CF-TAX ONE 34088683 / 29507059 (CEREAL) | 1h |
+| 34133959 / 29506395 (Gabriela, CF, 17/12 15:30) | CF-TAX ONE 34088683 / 29507060 (CEREAL) | 0,5h |
+| 34133959 / 29506450 (Gabriela, CF, 18/12 09:30) | CF-TAX ONE 34088683 / 29507061 (CEREAL) | 1,5h |
+| 34133959 / 29506465 (Gabriela, CF, 21/12 13:00) | CF-TAX ONE 34088683 / 29507062 (CEREAL) | 2h |
+| 34155299 / 29506484 (Gabriela, CF, 03/12 09:00) | CF-TAX ONE 34094061 / 29507070 (EY 6812767) | 1h |
+| 34153598 / 29506536 (Gabriela, CF, 16/12 14:30) | CF-TAX ONE 34094061 / 29507071 (EY) | 1h |
+| 34153599 / 29506544 (Gabriela, CF, 18/12 14:30) | CF-TAX ONE 34094061 / 29507072 (EY) | 0,5h |
+| 34153599 / 29506549 (Gabriela, CF, 22/12 10:30) | CF-TAX ONE 34094061 / 29507074 (EY) | 0,5h |
+| 34133949 / 29506554 (Gabriela, CF, 03/12 10:30) | CF 34091492 / 29507075 (Loja Elétrica 6812129) | 0,5h |
+| 34133949 / 29506566 (Gabriela, CF, 03/12 14:30-16:00) | CF 34091492 / 29507076 (11:00, 1h) + 29507078 (13:00, 0,5h) (Loja Elétrica; dividido por conflito) | 1,5h |
+| 34133949 / 29506572 (Gabriela, CF, 04/12 15:00) | CF 34091492 / 29507079 (Loja Elétrica) | 2h |
+| 34133949 / 29506585 (Gabriela, CF, 15/12 15:30) | CF 34091492 / 29507081 (Loja Elétrica) | 2,5h |
+| 34133949 / 29506605 (Gabriela, CF, 16/12 15:30) | CF 34091492 / 29507082 (Loja Elétrica) | 0,5h |
+| 34133949 / 29506578 (Gabriela, CF, 09/12 13:00) | - | **1h PENDENTE** (09/12 sem horário livre do usuário da integração) |
 
 ## Histórico de execuções
 
@@ -922,3 +939,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 22/12/2026 12:05 - 3 e-mails novos. Atualizadas 34154082 "ENVU - Serviços - Ajustes 11/2026" (6817312) e 34207929 "ENVU - Mercadorias - Pontos para Validação" (6817310): Thales Reyes (EY) 11:42/11:43 confirma que os ajustes estão ok. Ignorado: "Teste - status diario" (e-mail de teste interno enviado pela própria caixa). Sem Teams. Apontamentos 41 (sem novos); triagem 6. Último e-mail processado: 2026-12-22T14:43:44Z.
 - 22/12/2026 13:05 - 1 e-mail novo. Atualizada 34211640 "UNIDADE DE MEDIDA S/4 x TAX ONE" (CEREAL 6811519 - Gabriela 12:55 pede a Daniela Marodin/Rhita Garcia o transporte da request TRQK901445 de DS4 para PS4). Sem Teams. Apontamentos 41 (sem novos); triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
 - 22/12/2026 14:05 - sem e-mails novos em suporte@; apontamentos 41 (sem novos); triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
+- 22/12/2026 15:05 - sem e-mails novos em suporte@. Etapa 3: 17 apontamentos novos da Gabriela (CF), total 58. Espelhados 16: CEREAL CF-TAX ONE 34088683 7h (29507056-29507062); EY CF-TAX ONE 34094061 3h (29507070-29507072, 29507074); Loja Elétrica CF 34091492 7h (29507075, 29507076+29507078 divididos, 29507079, 29507081, 29507082). PENDENTE 1h: 29506578 (Loja Elétrica, 09/12 13:00) - 09/12 sem horário livre do usuário da integração. Etapa 2: EY CF-TAX ONE 40h - 3h espelhadas - reservas (34153598 4h; 34155299 3h) = 30h livres. Triagem 6. Último e-mail processado: 2026-12-22T15:55:20Z.
