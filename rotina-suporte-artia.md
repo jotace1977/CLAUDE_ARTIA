@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
+34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34311088 (VERO - NFS-e 15 dígitos Lafaiete SAFX07/SAFX09; 2 contratos), 34311089 (AVIVA - Certificado digital; 2 contratos)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) e 34243642 (CAF - IE do local de Entrega NF 5336; movida em 23/12 para a raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -976,3 +976,6 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 23/12/2026 13:05 - sem novidades (sem e-mails novos; apontamentos 74). Último e-mail processado: 2026-12-23T14:19:57Z.
 - 23/12/2026 14:05 - sem novidades (sem e-mails novos; apontamentos 74). Último e-mail processado: 2026-12-23T14:19:57Z.
 - 23/12/2026 15:05 - sem novidades (sem e-mails novos; apontamentos 74). Último e-mail processado: 2026-12-23T14:19:57Z.
+- 23/12/2026 16:05 - 2 e-mails, 2 assuntos novos (clientes com 2 contratos → triagem): Brenda Carvalho (VERO, 16:02) encaminha análise sobre NFS-e de 15 dígitos de Conselheiro Lafaiete (limite de 12 do NUM_DOCFIS; 7.551 notas suspensas; retorno até 28/12) → criada **34311088** (CF, Flávia, Solicitante, Processo triagem? = Sim; relacionada a 34133951); Rafael Lauriano (AVIVA, 15:29) responde em "Aviva| Certificado digital" com as informações do certificado pedidas pela Lucimara → criada **34311089**. Teams "aguardando triagem" x2 (HTTP 202). Etapa 2: sem alterações. Etapa 3: sem apontamentos novos (74). Último e-mail processado: 2026-12-23T19:03:03Z.
+- 23/12/2026 17:05 - 9 e-mails, todos na conversa VERO NFS-e 15 dígitos: Brenda (16:11) pede prioridade à Flávia; Suporte (16:43) direciona ao Marcelo Garcia → descrição da 34311088 atualizada (sem Teams). Ignorados: resposta automática de férias do André e 6 avisos de falha de entrega (respostas do Suporte de 16:15 e 16:19 não entregues). Etapa 2: sem alterações. Etapa 3: sem apontamentos novos (74). Último e-mail processado: 2026-12-23T19:43:39Z.
+- 23/12/2026 18:05 - 1 e-mail: Marcelo Garcia (17:56) confirma o limite de 12 caracteres no layout do TaxOne e informa chamado aberto na Thomson Reuters (nº 214124) → descrição da 34311088 atualizada (sem Teams). Etapa 2: sem alterações. Etapa 3: sem apontamentos novos (74). Último e-mail processado: 2026-12-23T20:56:28Z.
