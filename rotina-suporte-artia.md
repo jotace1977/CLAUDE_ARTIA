@@ -123,10 +123,10 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34242860 (Logicalis - MATERIAIS - MERCADORIA), 34243642 (CAF - IE do local de Entrega - NF 5336), 34245776 (EY - TaxOne Acessos Sandbox), 34242857 (DUPLICADA - aguarda exclusão manual), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34308589 (ENVU - Carga 1Quinzena Dezembro - dúvida produto agro; 2 contratos)
+34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
-  atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
+  atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) e 34243642 (CAF - IE do local de Entrega NF 5336; movida em 23/12 para a raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
 
 **Etapa 3 – espelhamento de apontamentos**
 - Apontamento em atividade da rotina → equipe do autor → duplica (data, início, duração, observação) na atividade de
@@ -199,6 +199,12 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34133951 / 29508843 (Marcelo Garcia, CT, 01/12 08:00 4h) | - | **4h PENDENTE** (pasta VERO DF-E não tem atividade de saldo CT; só CF-DFe e GS-DFe; atividade movida em 22/12 para "09- Dezembro / 26" 6811472) |
 | 34133951 / 29508847 (Marcelo Garcia, CT, 02/12 08:00 4h) | - | **4h PENDENTE** (idem) |
 | 34308736 / 29508990 (Marcelo Garcia, CT, 21/12 08:00 4h - Decolar) | - | **4h PENDENTE** (pasta DECOLAR 6811165 não tem atividade de saldo CT; só CF-DFe 34087109 e GS 34087110) |
+| 34179006 / 29511500 (Gabriela, CF, 04/12 13:00-15:00) | CF 34088472 / 29511750 (13:00 1h) + 29511751 (17:00 1h) (Logicalis 6811442; dividido por conflito) | 2h |
+| 34242860 / 29511734 (Gabriela, CF, 08/12 08:00-12:00) | CF 34088472 / 29511752 (09:00 3h) + 29511753 (13:00 1h) (Logicalis; início antes das 09:00 não permitido) | 4h |
+| 34179006 / 29511233 (Gabriela, CF, 09/12 17:30) | - | **0,5h PENDENTE** (09/12 sem horário livre do usuário da integração) |
+| 34136625 / 29511333, 29511336, 29511339, 29511343, 29511345 (Marcelo Garcia, CT, 09/12 a 15/12, 2h+2h+2h+2h+4h - Decolar) | - | **12h PENDENTES** (DECOLAR 6811165 sem atividade de saldo CT) |
+| 34213712 / 29511358 (Marcelo Garcia, CT, 16/12 13:00 4h) e 29511363 (21/12 13:00 4h) - Decolar | - | **8h PENDENTES** (idem) |
+| 34177157 / 29511353 (Marcelo Garcia, CT, 11/12 10:00 1h - VERO Florianópolis) | - | **1h PENDENTE** (VERO 6811472 sem atividade de saldo CT) |
 
 ## Histórico de execuções
 
@@ -964,3 +970,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 23/12/2026 08:05 - 2 e-mails ignorados: relatórios automáticos enviados pela própria caixa suporte@ ("Pierre Fabre - Arquivos recebidos em 23/12/2026" e "[PRD] Pierre Fabre - Status 23/12/2026 - ATENCAO"; sem e-mail de cliente, sem atividade; pierre-fabre.com não mapeado). Apontamentos 62 (sem novos). Último e-mail processado: 2026-12-23T10:30:12Z.
 - 23/12/2026 09:05 - sem novidades (sem e-mails novos; apontamentos 62). Último e-mail processado: 2026-12-23T10:30:12Z.
 - 23/12/2026 10:05 - sem novidades (sem e-mails novos; apontamentos 62). Último e-mail processado: 2026-12-23T10:30:12Z.
+- 23/12/2026 11:05 - Sem e-mails novos. Triagem: a Flávia moveu 5 atividades - 34242860 MATERIAIS e 34242857 DUPLICADA (Logicalis 6811442, já com estimativa 4,5h e 2h), 34245776 EY Acessos (EY 6812767, ABAP, estimativa 4h), 34308589 ENVU Carga 1Quinzena (ENVU 6817312, estimativa 2h) - estimativas definidas manualmente, mantidas; 34243642 CAF foi para a raiz do projeto DFe 6830102 (sem saldo, sem estimativa). Na triagem restam 34159985 e 34294675. Etapa 3: 11 apontamentos novos (total 73) - Gabriela: 4 espelhos em CF 34088472 Logicalis (29511750/51/52/53, 6h), 0,5h PENDENTE (09/12 lotado); Marcelo Garcia (CT): 21h PENDENTES (Decolar e VERO sem saldo CT). Saldo CF Logicalis: 20h contratadas e reservas das demais atividades CF somam 40,5h (estouro). Sem notificações Teams. Último e-mail processado: 2026-12-23T10:30:12Z.
