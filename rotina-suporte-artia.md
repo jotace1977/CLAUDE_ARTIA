@@ -205,6 +205,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34136625 / 29511333, 29511336, 29511339, 29511343, 29511345 (Marcelo Garcia, CT, 09/12 a 15/12, 2h+2h+2h+2h+4h - Decolar) | - | **12h PENDENTES** (DECOLAR 6811165 sem atividade de saldo CT) |
 | 34213712 / 29511358 (Marcelo Garcia, CT, 16/12 13:00 4h) e 29511363 (21/12 13:00 4h) - Decolar | - | **8h PENDENTES** (idem) |
 | 34177157 / 29511353 (Marcelo Garcia, CT, 11/12 10:00 1h - VERO Florianópolis) | - | **1h PENDENTE** (VERO 6811472 sem atividade de saldo CT) |
+| 34154083 / 29511746 (Gabriela, CF, 08/12 14:00) | CF 34115120 / 29512433 (ENVU 6817312) | 0,5h |
 
 ## Histórico de execuções
 
@@ -971,3 +972,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 23/12/2026 09:05 - sem novidades (sem e-mails novos; apontamentos 62). Último e-mail processado: 2026-12-23T10:30:12Z.
 - 23/12/2026 10:05 - sem novidades (sem e-mails novos; apontamentos 62). Último e-mail processado: 2026-12-23T10:30:12Z.
 - 23/12/2026 11:05 - Sem e-mails novos. Triagem: a Flávia moveu 5 atividades - 34242860 MATERIAIS e 34242857 DUPLICADA (Logicalis 6811442, já com estimativa 4,5h e 2h), 34245776 EY Acessos (EY 6812767, ABAP, estimativa 4h), 34308589 ENVU Carga 1Quinzena (ENVU 6817312, estimativa 2h) - estimativas definidas manualmente, mantidas; 34243642 CAF foi para a raiz do projeto DFe 6830102 (sem saldo, sem estimativa). Na triagem restam 34159985 e 34294675. Etapa 3: 11 apontamentos novos (total 73) - Gabriela: 4 espelhos em CF 34088472 Logicalis (29511750/51/52/53, 6h), 0,5h PENDENTE (09/12 lotado); Marcelo Garcia (CT): 21h PENDENTES (Decolar e VERO sem saldo CT). Saldo CF Logicalis: 20h contratadas e reservas das demais atividades CF somam 40,5h (estouro). Sem notificações Teams. Último e-mail processado: 2026-12-23T10:30:12Z.
+- 23/12/2026 12:05 - 1 e-mail: resposta do Rodrigo Teixeira (Loja Elétrica) em "Relatório de Saldos de Estoques" - descrição da 34133949 atualizada (sem Teams). Etapa 2: sem alterações. Etapa 3: 1 apontamento novo (total 74) - Gabriela 29511746 espelhado em CF 34115120 ENVU (29512433, 0,5h). Último e-mail processado: 2026-12-23T14:19:57Z.
