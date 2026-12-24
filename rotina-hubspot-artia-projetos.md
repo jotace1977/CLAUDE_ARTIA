@@ -31,6 +31,9 @@ lê este arquivo e executa os passos abaixo.
 | GS - Gerente de Serviços | `gs__gerente_de_servicos` | negócio |
 | DEV - Desenvolvedor Java | `desenvolvedor_java` | negócio |
 | Gerente do Projeto (nome, texto livre) | `gerente_do_projeto` | negócio |
+| Empresa Emissora NFS-e (J2R Consultoria / Ekemona) | `empresa_emissora_nfs_e` | negócio |
+| Número Pedido de Compras (PO) | `numero_pedido_de_compras` | negócio |
+| Vendedor (proprietário) | `hubspot_owner_id` | negócio |
 | Empresa (nome) | `name` | empresa associada |
 | Tipo da empresa | `type` ("Cliente base" = rótulo "Cliente base - J2R") | empresa associada |
 | ERP | `erp` (empresa; se vazio, usar `erp__empresas` do negócio) | empresa associada |
@@ -181,7 +184,33 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
     c. Sem GP encontrado: não enviar e-mail nem mensagem individual; no alerta do grupo (passo 11) e no resumo,
        escrever **GP não definido** para o projeto.
     d. Falha no envio: não desfaz nada; registrar no resumo e seguir.
-13. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
+13. **E-mail de instruções de faturamento** — para cada projeto NOVO criado nesta execução (os dois grupos), um
+    e-mail HTML pelo conector Microsoft 365:
+    - Para: o vendedor (proprietário do negócio, resolvido como no passo 12a) e o GP (se encontrado no passo 7).
+      Cc: roger.munhoz@j2rconsultoria.com.br, jose.antunes@j2rconsultoria.com.br e
+      daniela.galan@j2rconsultoria.com.br (Financeiro). Sem duplicar endereços. Enviar mesmo sem GP (só o vendedor
+      no Para; se também não houver vendedor, mandar Para Daniela e reportar).
+    - Assunto: `Faturamento do projeto: <título do projeto>`.
+    - Conteúdo:
+      a. **Empresa emissora da NFS-e**: propriedade `empresa_emissora_nfs_e` do negócio ("J2R Consultoria" ou
+         "Ekemona"). Vazia → em negrito **Empresa emissora da NFS-e não informada no HubSpot**.
+      b. **Nº do Pedido de Compras (PO)**: propriedade `numero_pedido_de_compras`. Vazia → em negrito
+         **Nº do PO não informado no HubSpot**.
+      c. **Valor total do projeto**: lido da planilha de Price (a mesma .xlsx/.xlsm da maior versão usada no passo
+         10, em `J2R Comercial`; para Suporte, localizar da mesma forma pelo Nº de proposta), aba
+         **"Milestone Faturamento"**, linha "VALOR TOTAL (com IMPOSTOS INCLUSO)" (célula E24). Se diferir do
+         `amount` do HubSpot, mostrar os dois e destacar a diferença.
+      d. **Parcelas e regra de faturamento**: o quadro da aba "Milestone Faturamento", intervalo **B9:F24**,
+         reproduzido como tabela HTML (colunas: Milestone, Nº, Descrição da parcela, Valor, %). Mostrar o cabeçalho
+         da linha 9 (nº de parcelas e valor da receita), só as linhas de parcela com valor > 0 e a linha de total.
+         Incluir abaixo as observações que estiverem logo depois do quadro (ex.: "Vencimento das NFs em até 10 dias
+         corridos após a emissão").
+      e. Dados de identificação: cliente, Nº de proposta, Número Oportunidade SF, vendedor, GP, links do negócio no
+         HubSpot e do projeto/pasta.
+    - Price não encontrado, sem a aba "Milestone Faturamento" ou ilegível: enviar o e-mail com a, b e e e, no lugar de
+      c/d, em negrito **Price não encontrado — valor e parcelas a confirmar com o vendedor**; reportar no resumo.
+    - Falha no envio não desfaz nada: registrar e seguir.
+14. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
     e, para o grupo Projetos, o caminho criado no SharePoint, a versão copiada e os arquivos copiados/não encontrados.
     Registrar a execução no Histórico abaixo (commit na branch da rotina).
 
@@ -319,3 +348,5 @@ Em HTML (títulos em negrito, listas com marcadores):
 - Regra nova (passo 12): ao criar projeto com GP encontrado, e-mail ao GP com cópia para JC, Roger e o vendedor
   (proprietário do negócio no HubSpot), e mensagem 1:1 no Teams para o GP. Sem GP: sem aviso individual.
 - E-mail ao GP passa a trazer a seção "Próximos passos para iniciar o projeto" (modelo validado pelo usuário).
+- Regra nova (passo 13): e-mail de instruções de faturamento por projeto criado (vendedor + GP, cc Roger, JC e
+  Daniela Galan) com empresa emissora da NFS-e, PO, valor total e quadro de parcelas do Price (B9:F24).
