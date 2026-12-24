@@ -171,6 +171,10 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
          cargo, datas (Suporte), Número Oportunidade SF (em negrito "Nº Oportunidade não informado no HubSpot"
          quando vazio), vendedor, link do negócio no HubSpot e, para o grupo Projetos, link da pasta no SharePoint e
          documentos copiados/não encontrados.
+       - Ao final do corpo, a seção **"Próximos passos para iniciar o projeto"** (texto validado pelo usuário em
+         24/12/2026), preenchendo os campos entre < > com os dados do projeto. Para o grupo Suporte, omitir as
+         referências à pasta do SharePoint (passos 2 e 5/7 ficam sem link) e usar as pastas mensais já criadas no
+         lugar das fases do passo 3. Mostrar no passo 3 só os cargos com horas > 0. Ver o modelo abaixo.
     b. **Mensagem no Teams direto ao GP**: abrir (ou reaproveitar) o chat 1:1 com o GP pelo e-mail dele e postar
        uma mensagem curta (HTML) com título, cliente, valor e os links (HubSpot e SharePoint). Somente chat 1:1 com
        o GP; não criar outros chats.
@@ -180,6 +184,38 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 13. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
     e, para o grupo Projetos, o caminho criado no SharePoint, a versão copiada e os arquivos copiados/não encontrados.
     Registrar a execução no Histórico abaixo (commit na branch da rotina).
+
+### Modelo — "Próximos passos para iniciar o projeto" (e-mail ao GP, passo 12a)
+
+Em HTML (títulos em negrito, listas com marcadores):
+
+**Próximos passos para iniciar o projeto**
+
+1. **Conferir o projeto no Artia**
+   - Abra o projeto **<título>** no grupo **<grupo de trabalho>**.
+   - Confira cliente, tipo de projeto, ERP, Horas Orçadas e o lançamento de receita.
+   - Preencha o que ficou em branco: Produto, Tipo de Integração e, se faltar, ERP e Nº Oportunidade SF.
+2. **Ler a proposta vendida**
+   - Na pasta do projeto no SharePoint, abra a `00.Proposta_vN` e leia a proposta e o price: <link>.
+   - Confirme escopo, premissas e horas por cargo. Se algo não bater com o Artia, fale com o vendedor <nome>.
+3. **Planejar o cronograma**
+   - Informe no projeto o Início e o Término estimados.
+   - Crie as pastas de fase, por exemplo Kick Off, Levantamento, Configuração, Testes, Go-live e Hypercare.
+   - Crie as atividades de cada fase com datas e esforço estimado.
+   - A soma do esforço deve respeitar as Horas Orçadas: <total>, sendo <horas por cargo com horas > 0>.
+4. **Alocar os consultores**
+   - Adicione os consultores como participantes do projeto.
+   - Em cada atividade, informe o responsável, as datas e as horas estimadas.
+   - Confira a disponibilidade de cada consultor no período, para não sobrecarregar.
+5. **Preparar e agendar o Kick Off**
+   - Monte a apresentação de Kick Off e salve na pasta `01.Kick Off` do SharePoint.
+   - Agende a reunião com o cliente e com o time alocado.
+6. **Iniciar o projeto**
+   - Depois do Kick Off, mude o status do projeto de **"Não Iniciado"** para **"Em Andamento"** e informe o Início real.
+   - Avise os consultores para começarem a apontar horas nas atividades.
+7. **Acompanhar**
+   - Registre o status report semanal na pasta `05.Status` do SharePoint.
+   - Acompanhe no Artia as horas apontadas contra as Horas Orçadas.
 
 ### Mapa de ERP (HubSpot → Artia)
 
@@ -282,3 +318,4 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 ### 24/12/2026 (ajuste manual — aviso ao GP)
 - Regra nova (passo 12): ao criar projeto com GP encontrado, e-mail ao GP com cópia para JC, Roger e o vendedor
   (proprietário do negócio no HubSpot), e mensagem 1:1 no Teams para o GP. Sem GP: sem aviso individual.
+- E-mail ao GP passa a trazer a seção "Próximos passos para iniciar o projeto" (modelo validado pelo usuário).
