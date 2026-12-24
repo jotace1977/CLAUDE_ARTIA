@@ -215,11 +215,20 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
          "Mensalidade"/"mensal" é cobrança recorrente: marcar "(mensal)" ao lado do valor.
          Incluir abaixo as observações que estiverem logo depois do quadro (ex.: "Vencimento das NFs em até 10 dias
          corridos após a emissão").
-      f. **Pendência para o Juarez**: se QUALQUER um entre Data início do contrato, Data fim do contrato e Nº do PO
-         estiver em branco, incluir logo após a mensagem inicial um comentário em destaque (negrito, fundo amarelo):
+      f. **Pendência para o Juarez**: se houver QUALQUER pendência de informação comercial — Data início do
+         contrato, Data fim do contrato, Nº do PO ou Empresa emissora da NFS-e em branco no HubSpot; Price não
+         encontrado (ou sem a aba "Milestone Faturamento"); proposta em PDF não encontrada (passo 10) —, incluir logo após a mensagem inicial um comentário em destaque (negrito, fundo amarelo):
          "@Juarez, por favor atualize a Daniela com as informações que faltam: <lista dos campos em branco>.", e
-         colocar juarez.loures@j2rconsultoria.com.br em Cc se ele ainda não estiver no e-mail. Com os três
-         preenchidos, não incluir o comentário.
+         colocar juarez.loures@j2rconsultoria.com.br em Cc se ele ainda não estiver no e-mail. Sem nenhuma
+         pendência, não incluir o comentário.
+      g. **Mensagem no Teams para o Juarez** (só quando houver pendência do item f; uma por projeto, depois do
+         e-mail): no chat 1:1 com juarez.loures@j2rconsultoria.com.br (chatId
+         19:14869658-b696-4d81-8092-3dc43e778126_7e5841dc-14d5-43c3-b9ae-7f27bc3aaa0d@unq.gbl.spaces; se falhar,
+         abrir/reaproveitar o chat 1:1 pelo e-mail), mensagem HTML curta: "Juarez, o projeto <título> (cliente
+         <cliente>) foi criado no Artia, mas faltam informações para o faturamento:" + lista em negrito das
+         pendências + "Por favor, entre em contato com a Daniela para atualizar essas informações, ou responda o
+         e-mail 'Faturamento do projeto: <título>' completando o que falta." + link do negócio no HubSpot. Sem
+         pendência, não enviar. Falha no envio: registrar e seguir.
       e. Dados de identificação: cliente, Nº de proposta, Número Oportunidade SF, vendedor, GP, links do negócio no
          HubSpot e do projeto/pasta.
     - **Mensagem no Teams para a Daniela** (um por projeto criado, depois do e-mail): no chat 1:1 com
@@ -227,7 +236,7 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
       se falhar, abrir/reaproveitar o chat 1:1 pelo e-mail), mensagem HTML curta: "Daniela, novo projeto para incluir
       no Forecast de faturamento: <título>" + cliente, empresa emissora, valor total (Price), nº de parcelas,
       datas do contrato e PO (vazios → em negrito "não informado no HubSpot"), e "Detalhes completos no e-mail
-      'Faturamento do projeto: <título>'". Se faltar data ou PO, acrescentar "O Juarez foi avisado para te passar
+      'Faturamento do projeto: <título>'". Se houver pendência do item f, acrescentar "O Juarez foi avisado para te passar
       as informações que faltam." Falha no envio: registrar e seguir.
     - Price não encontrado, sem a aba "Milestone Faturamento" ou ilegível: enviar o e-mail com a, b e e e, no lugar de
       c/d, em negrito **Price não encontrado — valor e parcelas a confirmar com o vendedor**; reportar no resumo.
@@ -375,3 +384,5 @@ Em HTML (títulos em negrito, listas com marcadores):
 - E-mail de faturamento: mensagem inicial para a Daniela incluir no Forecast de faturamento, datas de início/fim do
   contrato e comentário para o @Juarez quando datas ou PO estiverem em branco.
 - Mensagem no Teams para a Daniela a cada projeto criado, resumindo o e-mail de faturamento.
+- Pendência do Juarez ampliada (datas, PO, empresa emissora, Price ou proposta PDF não encontrados) e mensagem no
+  Teams 1:1 para o Juarez quando houver pendência.
