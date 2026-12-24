@@ -68,6 +68,8 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
    - senão, contém "implantacao" → **Projetos** (grupo 6671087);
    - senão → ignorar (ex.: Subscrição, Desenvolvimento, Assessment, Outsourcing).
 3. **Duplicados** — pular o negócio se:
+   - o campo **Observação** do negócio (`observacao`, card "Horas Projetadas") contém o texto `CRIADO NO ARTIA`
+     (comparação sem acento/caixa) — é o primeiro filtro, conferido antes de qualquer outro; ou
    - já existe projeto no Artia (nos dois grupos) cuja descrição contém `[HubSpot deal <id>]`; ou
    - já existe projeto em qualquer um dos dois grupos cujo nome contém o mesmo Nº de proposta
      (normalizado, ex.: `PS_182_2026`); ou
@@ -108,6 +110,10 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
      Ex.: PS_233_2026 → "Carlos Amorim" = usuário Carlos Amorim (carlos.amorim@).
    - **Grupo Suporte**: Início estimado = Data início contrato; Término estimado = Data final do contrato.
    - **Grupo Projetos**: Horas Orçadas = CF1 + CF2 + CT + CTA + GP + GS + DEV (Desenvolvedor Java) (+ Tanque, se preenchido).
+7.1. **Marcar o negócio no HubSpot** (logo depois de criar o projeto, antes do resto): gravar no campo
+   `observacao` o texto `CRIADO NO ARTIA em dd/mm/aaaa | ` seguido do texto que já existia no campo (sem apagar
+   nada; se estava vazio, só `CRIADO NO ARTIA em dd/mm/aaaa`). É a ÚNICA alteração permitida no HubSpot. Se a
+   gravação falhar, seguir com o resto e reportar (a proteção de duplicados por deal id/nº de proposta continua).
 8. **Lançamento financeiro**: receita realizada (`kind = accomplished`, `classification = revenue`) no projeto,
    título "Valor do contrato - <Nº proposta>", data = data de fechamento, valor = `amount`.
    Sem valor → não lança e reporta.
@@ -386,3 +392,5 @@ Em HTML (títulos em negrito, listas com marcadores):
 - Mensagem no Teams para a Daniela a cada projeto criado, resumindo o e-mail de faturamento.
 - Pendência do Juarez ampliada (datas, PO, empresa emissora, Price ou proposta PDF não encontrados) e mensagem no
   Teams 1:1 para o Juarez quando houver pendência.
+- Regra nova (passos 3 e 7.1): negócio com "CRIADO NO ARTIA" no campo Observação é ignorado; ao criar o projeto, a
+  rotina grava "CRIADO NO ARTIA em dd/mm/aaaa | " no início do campo, mantendo as anotações existentes.
