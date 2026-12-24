@@ -33,6 +33,7 @@ lê este arquivo e executa os passos abaixo.
 | Gerente do Projeto (nome, texto livre) | `gerente_do_projeto` | negócio |
 | Empresa Emissora NFS-e (J2R Consultoria / Ekemona) | `empresa_emissora_nfs_e` | negócio |
 | Número Pedido de Compras (PO) | `numero_pedido_de_compras` | negócio |
+| Juarez Loures (Diretor Comercial) — e-mail | juarez.loures@j2rconsultoria.com.br | Microsoft 365 |
 | Vendedor (proprietário) | `hubspot_owner_id` | negócio |
 | Empresa (nome) | `name` | empresa associada |
 | Tipo da empresa | `type` ("Cliente base" = rótulo "Cliente base - J2R") | empresa associada |
@@ -192,6 +193,12 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
       no Para; se também não houver vendedor, mandar Para Daniela e reportar).
     - Assunto: `Faturamento do projeto: <título do projeto>`.
     - Conteúdo:
+      0. **Mensagem inicial para a Daniela** (primeiro parágrafo do e-mail): "Daniela, por favor inclua este contrato
+         no Forecast de faturamento. Seguem abaixo as informações do projeto e as parcelas previstas."
+      a0. **Vigência do contrato** (aba Financeiro do negócio): Data início do contrato
+         (`data_inicio_contrato_suporte_bpo_outsourcing`) e Data fim do contrato
+         (`data_final_do_contrato_suporte_bpo_outsourcing`), no formato dd/mm/aaaa. Vazia → em negrito
+         **Data de início/fim do contrato não informada no HubSpot**.
       a. **Empresa emissora da NFS-e**: propriedade `empresa_emissora_nfs_e` do negócio ("J2R Consultoria" ou
          "Ekemona"). Vazia → em negrito **Empresa emissora da NFS-e não informada no HubSpot**.
       b. **Nº do Pedido de Compras (PO)**: propriedade `numero_pedido_de_compras`. Vazia → em negrito
@@ -205,6 +212,11 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
          da linha 9 (nº de parcelas e valor da receita), só as linhas de parcela com valor > 0 e a linha de total.
          Incluir abaixo as observações que estiverem logo depois do quadro (ex.: "Vencimento das NFs em até 10 dias
          corridos após a emissão").
+      f. **Pendência para o Juarez**: se QUALQUER um entre Data início do contrato, Data fim do contrato e Nº do PO
+         estiver em branco, incluir logo após a mensagem inicial um comentário em destaque (negrito, fundo amarelo):
+         "@Juarez, por favor atualize a Daniela com as informações que faltam: <lista dos campos em branco>.", e
+         colocar juarez.loures@j2rconsultoria.com.br em Cc se ele ainda não estiver no e-mail. Com os três
+         preenchidos, não incluir o comentário.
       e. Dados de identificação: cliente, Nº de proposta, Número Oportunidade SF, vendedor, GP, links do negócio no
          HubSpot e do projeto/pasta.
     - Price não encontrado, sem a aba "Milestone Faturamento" ou ilegível: enviar o e-mail com a, b e e e, no lugar de
@@ -350,3 +362,5 @@ Em HTML (títulos em negrito, listas com marcadores):
 - E-mail ao GP passa a trazer a seção "Próximos passos para iniciar o projeto" (modelo validado pelo usuário).
 - Regra nova (passo 13): e-mail de instruções de faturamento por projeto criado (vendedor + GP, cc Roger, JC e
   Daniela Galan) com empresa emissora da NFS-e, PO, valor total e quadro de parcelas do Price (B9:F24).
+- E-mail de faturamento: mensagem inicial para a Daniela incluir no Forecast de faturamento, datas de início/fim do
+  contrato e comentário para o @Juarez quando datas ou PO estiverem em branco.
