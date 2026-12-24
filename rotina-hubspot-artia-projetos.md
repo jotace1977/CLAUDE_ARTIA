@@ -157,7 +157,27 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
     `<b>Nº Oportunidade não informado no HubSpot</b>`) e, para o grupo Projetos, o link da
     pasta criada no SharePoint e os documentos copiados/não encontrados. Uma única mensagem por execução. Não
     mencionar pendências internas da rotina (falhas de push etc.). Se o envio falhar, registrar no relatório e seguir.
-12. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
+12. **Aviso individual ao GP** — para cada projeto criado nesta execução cujo responsável (GP) foi encontrado no
+    passo 7 (os dois grupos), usando o conector Microsoft 365:
+    a. **E-mail** (um por projeto, HTML), enviado pela conta da rotina:
+       - Para: o e-mail do GP (o e-mail do usuário do Artia encontrado no passo 7).
+       - Cc: jose.antunes@j2rconsultoria.com.br, roger.munhoz@j2rconsultoria.com.br e o **vendedor** do negócio:
+         o proprietário do negócio no HubSpot (`hubspot_owner_id` → nome via busca de proprietários), com o e-mail
+         resolvido pela busca de pessoas do Microsoft 365 (usuário da organização, domínio j2rconsultoria.com.br,
+         exatamente um resultado). Sem e-mail do vendedor: enviar sem ele e reportar. Não repetir endereços (se o
+         GP ou o vendedor já for JC/Roger, não duplicar).
+       - Assunto: `Novo projeto no Artia: <título do projeto>`.
+       - Corpo: saudação ao GP; título, cliente, grupo de trabalho, tipo, valor do contrato, horas orçadas por
+         cargo, datas (Suporte), Número Oportunidade SF (em negrito "Nº Oportunidade não informado no HubSpot"
+         quando vazio), vendedor, link do negócio no HubSpot e, para o grupo Projetos, link da pasta no SharePoint e
+         documentos copiados/não encontrados.
+    b. **Mensagem no Teams direto ao GP**: abrir (ou reaproveitar) o chat 1:1 com o GP pelo e-mail dele e postar
+       uma mensagem curta (HTML) com título, cliente, valor e os links (HubSpot e SharePoint). Somente chat 1:1 com
+       o GP; não criar outros chats.
+    c. Sem GP encontrado: não enviar e-mail nem mensagem individual; no alerta do grupo (passo 11) e no resumo,
+       escrever **GP não definido** para o projeto.
+    d. Falha no envio: não desfaz nada; registrar no resumo e seguir.
+13. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
     e, para o grupo Projetos, o caminho criado no SharePoint, a versão copiada e os arquivos copiados/não encontrados.
     Registrar a execução no Histórico abaixo (commit na branch da rotina).
 
@@ -258,3 +278,7 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 - Regra nova (passo 7): o responsável do projeto no Artia vem do campo "Gerente do Projeto" (`gerente_do_projeto`)
   do negócio, procurado entre os usuários do Artia; sem correspondência, fica a conta da rotina e é reportado.
   O GP também passa a aparecer no alerta do Teams. Não aplicado a projetos já existentes.
+
+### 24/12/2026 (ajuste manual — aviso ao GP)
+- Regra nova (passo 12): ao criar projeto com GP encontrado, e-mail ao GP com cópia para JC, Roger e o vendedor
+  (proprietário do negócio no HubSpot), e mensagem 1:1 no Teams para o GP. Sem GP: sem aviso individual.
