@@ -402,3 +402,23 @@ Em HTML (títulos em negrito, listas com marcadores):
 - Marcação retroativa complementar (24/12/2026, manual): "CRIADO NO ARTIA" também em QUALICORP PS_148 (64435002728)
   e PS_090 (61764898911) e AVIVA PS_180 (65076764962). PS_182 QUALICORP NÃO marcado: ainda não tem projeto (pendência
   de datas de contrato).
+
+### 24/12/2026 (agendada, 12h51 BRT)
+- 27 negócios avaliados. 12 já marcados "CRIADO NO ARTIA" ignorados (PS_198, PS_209, PS_216, PS_202, PS_192, PS_165,
+  PS_200, PS_193, PS_195, PS_148, PS_090, AVIVA). 10 de Subscrição/Desenvolvimento ignorados pela Oferta.
+- **Criado**: projeto 6860467 "PS_233_2026 - IMPLANTACAO CONVERTER ND e NC" (grupo 01, pasta CAF 6759260, cliente CAF
+  68147; negócio 70096034155). TK, ERP SAP S/4HANA, Horas Orçadas 16 (CF 12 + GP 4), Tanque Não (sem atividades de
+  cargo), responsável Carlos Amorim, Número Oportunidade SF em branco (vazio no HubSpot). Receita realizada
+  R$ 3.168,00 em 24/12/2026.
+- HubSpot: negócio 70096034155 marcado "CRIADO NO ARTIA em 24/12/2026" (o campo estava vazio).
+- SharePoint: criada `J2R Projetos/CAF/PS_233_2026 - CAF - DFe Converter ND e NC` com 00.Proposta_v1 a 05.Status;
+  copiados Price_v1.xlsm e Proposta_v1.pdf.
+- Enviados: alerta no grupo do Teams; e-mail e mensagem 1:1 ao GP; e-mail de faturamento; Teams para a Daniela e para
+  o Juarez.
+- Pendências do PS_233 (Juarez): Data início e Data fim do contrato e Nº do PO em branco no HubSpot.
+  Conferir: Price R$ 3.778,50 x HubSpot R$ 3.168,00 (diferença = mensalidade R$ 610,50); horas do Price
+  (CF1 16h + Mensalidade 3h) x HubSpot (CF 12h + GP 4h).
+- Pendências (não criados, sem datas de contrato no HubSpot): PS_225_2026 (SKY BRASIL), PS_210_2026 (LOGICALIS),
+  PS_182_2026 (QUALICORP, 2 negócios).
+- Push do histórico recusado na sessão agendada (repo fora das fontes da rotina); registrado manualmente na sessão
+  principal.
