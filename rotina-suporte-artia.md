@@ -993,3 +993,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 24/12/2026 05:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-23T20:56:28Z.
 - 24/12/2026 06:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-23T20:56:28Z.
 - 24/12/2026 07:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-23T20:56:28Z.
+- 24/12/2026 08:05 - 3 e-mails ignorados: relatórios automáticos enviados pela própria caixa suporte@ ("Pierre Fabre - Arquivos recebidos em 24/12/2026 - 56 XML e 4 template(s)" e "[PRD] Pierre Fabre - Status 24/12/2026 - ERRO") e resposta automática de um destinatário da Pierre Fabre; sem e-mail de cliente, sem atividade (pierre-fabre.com não mapeado). Apontamentos 74 (sem novos). Último e-mail processado: 2026-12-24T10:30:31Z.
