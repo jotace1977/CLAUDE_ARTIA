@@ -1,0 +1,85 @@
+{
+  "cabecalho": "CAF BRASIL  |  PS_233_2026",
+  "capa": {
+    "tipo": "Kick Off Implantação",
+    "subtitulo": ["Notas Fiscais de Débito e Crédito no DF-e Converter", "Reforma Tributária – IBS/CBS (NT 2025.002)", "Baixa de estoque (CFOP 5.927) · Recusa de materiais", "Emissão via mensageria Onesource DF-e (Thomson Reuters)"],
+    "rodape": ["CAF Brasil Ind. e Comércio S.A.  |  PS_233_2026  |  Dezembro 2026", "Gerente de Projetos: Carlos Amorim"]
+  },
+  "agenda": {"escopo": "Cenários ND/NC · DF-e Converter · Mensageria", "equipe": "Times J2R e CAF"},
+  "escopo": {
+    "titulo": "Escopo: DF-e Converter ND/NC",
+    "colunas": [
+      {"titulo": "Mapeamento", "itens": ["Cenários com a área fiscal CAF", "CFOP, tpNFDebito e tpNFCredito", "cClassTrib, emitentes e séries", "Layout de entrada (XML)"]},
+      {"titulo": "DF-e Converter", "itens": ["XML finNFe 5 (crédito) e 6 (débito)", "Grupo DFeReferenciado", "Grupo IBS/CBS (regra 1001)", "Envio pela mensageria DF-e"]},
+      {"titulo": "Cenários", "itens": ["Baixa de estoque CFOP 5.927 → ND", "Recusa de materiais → NC", "Outras hipóteses: sob avaliação", "Empresas CAF e CTRENS"]},
+      {"titulo": "Testes e Produção", "itens": ["Testes em homologação", "Validação fiscal CAF", "Liberação em produção", "Fora: integração BAAN/SAP, Tax One"]}
+    ]
+  },
+  "cronograma": {
+    "titulo": "Cronograma Macro – até 30 dias após o aceite",
+    "fases": [
+      {"fase": "Kick Off e mobilização da equipe", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R + CAF"},
+      {"fase": "Mapeamento dos cenários com a área fiscal", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R + CAF Fiscal"},
+      {"fase": "Definição do layout de entrada (XML)", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R + CAF"},
+      {"fase": "Evolução do DF-e Converter (ND/NC)", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R"},
+      {"fase": "Testes em homologação e validação fiscal", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R + CAF Fiscal"},
+      {"fase": "Liberação em produção ◆ (início da mensalidade)", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R"},
+      {"fase": "Acompanhamento das primeiras emissões", "inicio": "[A PREENCHER]", "fim": "[A PREENCHER]", "responsavel": "J2R"}
+    ],
+    "fonte": "Fonte: Proposta PS_233_2026 v1 (cl. 13: implantação em até 30 dias corridos após o aceite e o recebimento das informações)  ·  ◆ = marco  ·  Datas a preencher pelo GP"
+  },
+  "metodologia": [
+    {"nome": "Prepare", "desc": "Kickoff, equipe e acessos"},
+    {"nome": "Explore", "desc": "Mapeamento dos cenários ND/NC"},
+    {"nome": "Realize Build", "desc": "Layout de entrada e evolução do DF-e Converter"},
+    {"nome": "Realize", "desc": "XML finNFe 5/6 com IBS/CBS"},
+    {"nome": "Deploy", "desc": "Testes em homologação e validação fiscal"},
+    {"nome": "Go-Live", "desc": "Liberação em produção, aceite formal"},
+    {"nome": "Hypercare", "desc": "Acompanhamento das primeiras emissões"}
+  ],
+  "premissas": [
+    {"titulo": "Acessos e Ambientes", "desc": "DF-e Converter e mensageria Onesource DF-e (homologação e produção)"},
+    {"titulo": "Massa de Dados", "desc": "Exemplos reais de baixa de estoque e de recusa, com a chave da NF-e original (14.1)"},
+    {"titulo": "Layout de Entrada", "desc": "XML padrão Governo; mudança de layout é alteração de escopo (14.3)"},
+    {"titulo": "Definições Fiscais", "desc": "Motivo, cClassTrib e valores de IBS/CBS definidos pela área fiscal CAF (14.2)"},
+    {"titulo": "Homologação Final", "desc": "Validação fiscal e aceite pela CAF (3 dias úteis) (14.8)"},
+    {"titulo": "Licenças e Infraestrutura", "desc": "Mensageria DF-e ativa, certificado digital válido e layout NT 2025.002 (14.4)"}
+  ],
+  "riscos": [
+    {"risco": "Atraso no envio dos exemplos e definições pela CAF (o prazo de 30 dias conta do recebimento)", "nivel": "ALTO", "mitigacao": "Solicitar no Kick Off com data definida; acompanhamento semanal pelo GP"},
+    {"risco": "Mensageria ou certificado digital desatualizados para a NT 2025.002", "nivel": "ALTO", "mitigacao": "Confirmar versão da mensageria e validade do certificado no Kick Off (14.4)"},
+    {"risco": "Rejeição na SEFAZ por tributos fora do grupo IBS/CBS (regra 1001)", "nivel": "MÉDIO", "mitigacao": "Validação no DF-e Converter antes do envio; testes em homologação"},
+    {"risco": "Novas Notas Técnicas alterando tpNFDebito, tpNFCredito ou cClassTrib", "nivel": "MÉDIO", "mitigacao": "Monitoramento das NTs; atualização dos cenários contratados coberta pela mensalidade (14.15)"},
+    {"risco": "Janela de festas dez/jan e entrada do SAP S/4HANA (mar/2027)", "nivel": "BAIXO", "mitigacao": "Validar agenda da área fiscal; avaliar emissão pelo SAP após o go-live (6.3)"}
+  ],
+  "equipe": {
+    "j2r": [
+      ["Gerente de Projetos (GP):", "Carlos Amorim"],
+      ["Consultor Funcional RT:", "[A PREENCHER] – mapeamento dos cenários"],
+      ["Consultor Técnico DF-e:", "[A PREENCHER] – DF-e Converter"],
+      ["Responsável Comercial:", "Juarez Loures"]
+    ],
+    "cliente_titulo": "🤝  CAF – Áreas Envolvidas",
+    "cliente": [
+      ["Gerente Fiscal / Contadora:", "Renata Cristina Teixeira"],
+      ["Equipe Tributária / Fiscal:", "[A PREENCHER]"],
+      ["Responsável pelo Contrato:", "[A PREENCHER]"],
+      ["TI CAF (BAAN):", "[A PREENCHER]"],
+      ["Gestor de Projetos:", "[A PREENCHER]"]
+    ]
+  },
+  "governanca": [
+    {"titulo": "Status Semanal", "desc": "Status Report semanal (slide resumo + tracker de tarefas).\nDia da semana: [A PREENCHER]"},
+    {"titulo": "Termos de Aceite", "desc": "Emitidos ao fim de cada etapa\nPrazo: 3 dias úteis para retorno (14.8)."},
+    {"titulo": "Change Management", "desc": "Escopo fechado. Mudança somente via solicitação formal, com impacto em prazo/custo → aditivo ou nova proposta (12.1 / 14.10)."},
+    {"titulo": "Canais de Comunicação", "desc": "Microsoft Teams (principal) · WhatsApp (urgências) · E-mail (formal). Execução remota, 09h–18h seg–sex."},
+    {"titulo": "Gestão de Riscos", "desc": "Revisão semanal do risk register. Escalonamento ao GP para riscos ALTO/CRÍTICO em até 24h."}
+  ],
+  "proximos_passos": [
+    {"titulo": "Equipe CAF e Responsáveis", "desc": "Confirmar usuários-chave (fiscal e TI BAAN) e agenda do mapeamento.\nPrazo: [A PREENCHER]"},
+    {"titulo": "Exemplos e Layout", "desc": "Enviar exemplos de baixa de estoque (CFOP 5.927) e de recusa, com a chave da NF-e original.\nPrazo: [A PREENCHER]"},
+    {"titulo": "Mensageria e Certificado", "desc": "Confirmar mensageria Onesource DF-e ativa, certificado válido e layout NT 2025.002.\nPrazo: [A PREENCHER]"},
+    {"titulo": "Rotina de Governança", "desc": "Status Report semanal e agenda das sessões de mapeamento.\nInício: [A PREENCHER]"}
+  ],
+  "gp": {"nome": "Carlos Amorim", "email": "carlos.amorim@j2rconsultoria.com.br", "telefone": "(11) 4119-9850"}
+}
