@@ -222,6 +222,13 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
          preenchidos, não incluir o comentário.
       e. Dados de identificação: cliente, Nº de proposta, Número Oportunidade SF, vendedor, GP, links do negócio no
          HubSpot e do projeto/pasta.
+    - **Mensagem no Teams para a Daniela** (um por projeto criado, depois do e-mail): no chat 1:1 com
+      daniela.galan@j2rconsultoria.com.br (chatId 19:14869658-b696-4d81-8092-3dc43e778126_b28ea7c7-47cc-41e3-8fa9-b22a6a8643b0@unq.gbl.spaces;
+      se falhar, abrir/reaproveitar o chat 1:1 pelo e-mail), mensagem HTML curta: "Daniela, novo projeto para incluir
+      no Forecast de faturamento: <título>" + cliente, empresa emissora, valor total (Price), nº de parcelas,
+      datas do contrato e PO (vazios → em negrito "não informado no HubSpot"), e "Detalhes completos no e-mail
+      'Faturamento do projeto: <título>'". Se faltar data ou PO, acrescentar "O Juarez foi avisado para te passar
+      as informações que faltam." Falha no envio: registrar e seguir.
     - Price não encontrado, sem a aba "Milestone Faturamento" ou ilegível: enviar o e-mail com a, b e e e, no lugar de
       c/d, em negrito **Price não encontrado — valor e parcelas a confirmar com o vendedor**; reportar no resumo.
     - Falha no envio não desfaz nada: registrar e seguir.
@@ -367,3 +374,4 @@ Em HTML (títulos em negrito, listas com marcadores):
   Daniela Galan) com empresa emissora da NFS-e, PO, valor total e quadro de parcelas do Price (B9:F24).
 - E-mail de faturamento: mensagem inicial para a Daniela incluir no Forecast de faturamento, datas de início/fim do
   contrato e comentário para o @Juarez quando datas ou PO estiverem em branco.
+- Mensagem no Teams para a Daniela a cada projeto criado, resumindo o e-mail de faturamento.
