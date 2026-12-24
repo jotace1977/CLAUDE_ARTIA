@@ -30,6 +30,7 @@ lê este arquivo e executa os passos abaixo.
 | GP - Gerente de Projetos | `gp__gerente_de_projetos` | negócio |
 | GS - Gerente de Serviços | `gs__gerente_de_servicos` | negócio |
 | DEV - Desenvolvedor Java | `desenvolvedor_java` | negócio |
+| Gerente do Projeto (nome, texto livre) | `gerente_do_projeto` | negócio |
 | Empresa (nome) | `name` | empresa associada |
 | Tipo da empresa | `type` ("Cliente base" = rótulo "Cliente base - J2R") | empresa associada |
 | ERP | `erp` (empresa; se vazio, usar `erp__empresas` do negócio) | empresa associada |
@@ -93,6 +94,14 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
      campo em branco no Artia (não enviar o campo). O campo do Artia é numérico: remover espaços e pontuação; se
      sobrar algo que não seja só dígitos, deixar em branco e reportar no resumo.
    - Descrição: `Criado automaticamente a partir do HubSpot. Oferta: <oferta>. [HubSpot deal <id>]`.
+   - **Responsável (GP)** (vale para os dois grupos): ler `gerente_do_projeto` do negócio. Se preenchido, procurar o
+     usuário na lista de usuários da organização no Artia comparando sem acento/caixa: nome igual, ou o nome do
+     HubSpot contido no nome do Artia (ou vice-versa), ou o e-mail `nome.sobrenome@…` formado pelo primeiro e último
+     nome. Ignorar usuários suspensos e contas genéricas (cf@, ct@, comercial@ etc.). Se houver **exatamente um**
+     usuário, informar o responsável do projeto com esse usuário na criação. Se o usuário não participa do grupo
+     de trabalho e o Artia recusar, criar sem responsável. Vazio, sem correspondência ou mais de um candidato:
+     criar sem informar (o Artia deixa a conta da rotina, José Carlos Antunes) e reportar no resumo.
+     Ex.: PS_233_2026 → "Carlos Amorim" = usuário Carlos Amorim (carlos.amorim@).
    - **Grupo Suporte**: Início estimado = Data início contrato; Término estimado = Data final do contrato.
    - **Grupo Projetos**: Horas Orçadas = CF1 + CF2 + CT + CTA + GP + GS + DEV (Desenvolvedor Java) (+ Tanque, se preenchido).
 8. **Lançamento financeiro**: receita realizada (`kind = accomplished`, `classification = revenue`) no projeto,
@@ -143,7 +152,7 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
     (chatId `19:3b0ad1c176584cb38febdc60e08b3017@thread.v2`; membros: Alessandra Antunes, Juarez Loures,
     Roger Munhoz, Talita Lima, Carlos Eduardo de Amorim, André Fabian) usando o conector Microsoft 365, em HTML,
     com: data/hora da execução e, para cada projeto criado, o título, cliente, grupo de trabalho ("01. Projetos em
-    Andamento" ou "02. Suporte em Andamento"), tipo de projeto, valor do contrato, Número Oportunidade SF
+    Andamento" ou "02. Suporte em Andamento"), tipo de projeto, valor do contrato, responsável (GP) no Artia, Número Oportunidade SF
     (o valor gravado no projeto; quando em branco, escrever em negrito
     `<b>Nº Oportunidade não informado no HubSpot</b>`) e, para o grupo Projetos, o link da
     pasta criada no SharePoint e os documentos copiados/não encontrados. Uma única mensagem por execução. Não
@@ -244,3 +253,8 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
 - SharePoint: pasta do PS_195 em `J2R Projetos/DECOLAR` já existia (criada à mão, 00.Proposta_v2 e "05.Satatus");
   nada criado nem copiado. No Comercial a maior versão é a v3.
 - Teams: alerta enviado. Duplicados e pendências: os mesmos das execuções anteriores (PS_193 agora entre os duplicados).
+
+### 24/12/2026 (ajuste manual — responsável)
+- Regra nova (passo 7): o responsável do projeto no Artia vem do campo "Gerente do Projeto" (`gerente_do_projeto`)
+  do negócio, procurado entre os usuários do Artia; sem correspondência, fica a conta da rotina e é reportado.
+  O GP também passa a aparecer no alerta do Teams. Não aplicado a projetos já existentes.
