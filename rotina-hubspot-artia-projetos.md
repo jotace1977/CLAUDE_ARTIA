@@ -210,6 +210,9 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
       d. **Parcelas e regra de faturamento**: o quadro da aba "Milestone Faturamento", intervalo **B9:F24**,
          reproduzido como tabela HTML (colunas: Milestone, Nº, Descrição da parcela, Valor, %). Mostrar o cabeçalho
          da linha 9 (nº de parcelas e valor da receita), só as linhas de parcela com valor > 0 e a linha de total.
+         O nº de parcelas informado no e-mail é a contagem das linhas com valor > 0 (NÃO usar o número da célula
+         B9, que conta linhas vazias com 0% — ex.: PS_233 mostra "11" para 2 parcelas). Linha cuja descrição tenha
+         "Mensalidade"/"mensal" é cobrança recorrente: marcar "(mensal)" ao lado do valor.
          Incluir abaixo as observações que estiverem logo depois do quadro (ex.: "Vencimento das NFs em até 10 dias
          corridos após a emissão").
       f. **Pendência para o Juarez**: se QUALQUER um entre Data início do contrato, Data fim do contrato e Nº do PO
