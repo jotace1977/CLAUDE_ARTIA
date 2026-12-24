@@ -399,3 +399,6 @@ Em HTML (títulos em negrito, listas com marcadores):
   Implantação (68662893715), PS_202 Envu (67505109365), PS_192 (66895706408) e PS_165 (64877372427) Hydratight,
   PS_200 Falconi Implantação (67086283610), PS_193 (66895708712) e PS_195 (66895771453) DECOLAR. Não marcados:
   QUALICORP PS_148/PS_090/PS_182 e AVIVA (seguem protegidos pela checagem de duplicados).
+- Marcação retroativa complementar (24/12/2026, manual): "CRIADO NO ARTIA" também em QUALICORP PS_148 (64435002728)
+  e PS_090 (61764898911) e AVIVA PS_180 (65076764962). PS_182 QUALICORP NÃO marcado: ainda não tem projeto (pendência
+  de datas de contrato).
