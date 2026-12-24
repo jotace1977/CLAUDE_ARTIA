@@ -450,3 +450,13 @@ Em HTML (títulos em negrito, listas com marcadores):
   DFe Converter ND e NC/01.Kick Off/PS_233_2026_CAF - Kickoff_v1.pptx`; Carlos Amorim avisado por e-mail (cc JC e
   Roger) e Teams 1:1. Regras novas: passo 13.1 (Kick Off automático no grupo 01) e destinatários do e-mail de
   faturamento (Para Daniela e Roger; Cc vendedor, GP, JC, + Juarez se pendência).
+
+### 24/12/2026 (execução manual de teste, 13h04 BRT)
+- Objetivo: confirmar que o repositório está nas fontes da rotina e que o push do histórico funciona.
+- 27 negócios avaliados (os mesmos da execução das 12h51). **Nenhum projeto criado.**
+- 13 já marcados "CRIADO NO ARTIA" ignorados: PS_233, PS_216, PS_209, PS_202, PS_200, PS_198, PS_195, PS_193, PS_192,
+  PS_180 (AVIVA), PS_165, PS_148 e PS_090. 10 de Subscrição/Desenvolvimento ignorados pela Oferta.
+- Pendências (não criados, sem Data início/final do contrato no HubSpot; conferido que não há projeto com esses números
+  nos dois grupos do Artia): PS_225_2026 (SKY BRASIL), PS_210_2026 (LOGICALIS), PS_182_2026 (QUALICORP, 2 negócios).
+- Sem projeto novo, nada a fazer em SharePoint, Kick Off, Teams (grupo, GP, Daniela, Juarez), e-mails (GP e faturamento)
+  e marcação no HubSpot.
