@@ -186,8 +186,10 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
          referências à pasta do SharePoint (passos 2 e 5/7 ficam sem link) e usar as pastas mensais já criadas no
          lugar das fases do passo 3. Mostrar no passo 3 só os cargos com horas > 0. Ver o modelo abaixo.
     b. **Mensagem no Teams direto ao GP**: abrir (ou reaproveitar) o chat 1:1 com o GP pelo e-mail dele e postar
-       uma mensagem curta (HTML) com título, cliente, valor e os links (HubSpot e SharePoint). Somente chat 1:1 com
-       o GP; não criar outros chats.
+       uma mensagem curta (HTML) com título, cliente, valor e os links (HubSpot e SharePoint). Se o Kick Off do
+       passo 13.1 foi gerado, incluir a linha: "O PPT do Kick Off (v1) foi criado e salvo na pasta 01.Kick Off do
+       projeto: <link do arquivo>. Valide e complete o que está em vermelho como [A PREENCHER]." Somente chat 1:1
+       com o GP; não criar outros chats.
     c. Sem GP encontrado: não enviar e-mail nem mensagem individual; no alerta do grupo (passo 11) e no resumo,
        escrever **GP não definido** para o projeto.
     d. Falha no envio: não desfaz nada; registrar no resumo e seguir.
