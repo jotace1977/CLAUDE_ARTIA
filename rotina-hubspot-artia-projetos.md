@@ -193,10 +193,10 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
     d. Falha no envio: não desfaz nada; registrar no resumo e seguir.
 13. **E-mail de instruções de faturamento** — para cada projeto NOVO criado nesta execução (os dois grupos), um
     e-mail HTML pelo conector Microsoft 365:
-    - Para: o vendedor (proprietário do negócio, resolvido como no passo 12a) e o GP (se encontrado no passo 7).
-      Cc: roger.munhoz@j2rconsultoria.com.br, jose.antunes@j2rconsultoria.com.br e
-      daniela.galan@j2rconsultoria.com.br (Financeiro). Sem duplicar endereços. Enviar mesmo sem GP (só o vendedor
-      no Para; se também não houver vendedor, mandar Para Daniela e reportar).
+    - Para: daniela.galan@j2rconsultoria.com.br (Financeiro) e roger.munhoz@j2rconsultoria.com.br.
+      Cc: o vendedor (proprietário do negócio, resolvido como no passo 12a), o GP (se encontrado no passo 7) e
+      jose.antunes@j2rconsultoria.com.br (+ Juarez quando houver pendência, item f). Sem duplicar endereços.
+      Enviar mesmo sem GP ou sem vendedor (reportar o que faltou). (Destinatários ajustados em 24/12/2026.)
     - Assunto: `Faturamento do projeto: <título do projeto>`.
     - Conteúdo:
       0. **Mensagem inicial para a Daniela** (primeiro parágrafo do e-mail): "Daniela, por favor inclua este contrato
@@ -247,6 +247,28 @@ Projeto de Implantação 714182 · Alocações Outsourcing 708504 · Desenv. Fá
     - Price não encontrado, sem a aba "Milestone Faturamento" ou ilegível: enviar o e-mail com a, b e e e, no lugar de
       c/d, em negrito **Price não encontrado — valor e parcelas a confirmar com o vendedor**; reportar no resumo.
     - Falha no envio não desfaz nada: registrar e seguir.
+13.1. **Kick Off v1 (somente grupo Projetos)** — para cada projeto NOVO do grupo 01 com a pasta do projeto criada
+    no SharePoint (passo 10), gerar o PPT de Kick Off a partir do modelo J2R e salvá-lo na subpasta `01.Kick Off`:
+    a. Ler a proposta (PDF/DOCX da maior versão copiada no passo 10), o Price e o negócio no HubSpot.
+    b. Escrever `dados.json` no formato de `kickoff/exemplo_PS_233.json` (mesmas chaves e quantidades de itens:
+       escopo 4 colunas × até 4 itens, cronograma com as fases, metodologia 7 fases, premissas 6, riscos 5 com nível
+       CRÍTICO/ALTO/MÉDIO/BAIXO, equipe J2R 4 linhas e cliente 5 linhas, governança 5, próximos passos 4). Usar só o
+       que está na proposta/Price/HubSpot; o que não estiver (datas das fases, consultores, equipe do cliente,
+       prazos, logo) vai como `[A PREENCHER]` — o gerador pinta esses textos de vermelho. Cabeçalho
+       `<CLIENTE> | PS_nnn_aaaa`; capa com GP e mês/ano da execução; GP = responsável do passo 7 (sem GP:
+       `[A PREENCHER]`).
+    c. Rodar `python3 kickoff/gerar_kickoff.py kickoff/template_kickoff.pptx dados.json "<saida>.pptx"` (se faltar
+       a biblioteca: `pip install python-pptx lxml`). Conferir o texto do resultado (sem sobras do modelo da Loja
+       Elétrica: grep por "Loja", "Talita", "PS_198" deve dar vazio).
+    d. Enviar com a ferramenta de upload do SharePoint para `01.Kick Off`, nome `PS_nnn_aaaa_<Cliente> - Kickoff_v1.pptx`,
+       usando `contentBase64` como referência de arquivo (`sha256:<hex>:<caminho absoluto>`) e conflito = falhar
+       (nunca sobrescrever; se já existir, não enviar e reportar).
+    e. Avisar o GP: no e-mail do passo 12a, incluir o parágrafo "O template v1 do Kick Off foi criado na pasta
+       01.Kick Off (link). Valide o conteúdo e complete o que está em vermelho como [A PREENCHER] (logo, datas do
+       cronograma, consultores, equipe do cliente, prazos)"; na mensagem 1:1 do Teams (12b), uma linha com o link.
+       Por isso, gerar o Kick Off ANTES de enviar o e-mail/Teams ao GP.
+    f. Falha em qualquer etapa: não bloqueia o resto; reportar "Kick Off não gerado: <motivo>" e não citar o Kick Off
+       nos avisos ao GP.
 14. **Relatório** da execução: projetos criados (cliente, grupo, título), duplicados ignorados, pendências,
     e, para o grupo Projetos, o caminho criado no SharePoint, a versão copiada e os arquivos copiados/não encontrados.
     Registrar a execução no Histórico abaixo (commit na branch da rotina).
@@ -422,3 +444,7 @@ Em HTML (títulos em negrito, listas com marcadores):
   PS_182_2026 (QUALICORP, 2 negócios).
 - Push do histórico recusado na sessão agendada (repo fora das fontes da rotina); registrado manualmente na sessão
   principal.
+- Kick Off v1 do PS_233_2026 gerado pelo modelo (kickoff/) e salvo manualmente em `J2R Projetos/CAF/PS_233_2026 - CAF -
+  DFe Converter ND e NC/01.Kick Off/PS_233_2026_CAF - Kickoff_v1.pptx`; Carlos Amorim avisado por e-mail (cc JC e
+  Roger) e Teams 1:1. Regras novas: passo 13.1 (Kick Off automático no grupo 01) e destinatários do e-mail de
+  faturamento (Para Daniela e Roger; Cc vendedor, GP, JC, + Juarez se pendência).
