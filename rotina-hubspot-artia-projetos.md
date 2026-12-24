@@ -394,3 +394,8 @@ Em HTML (títulos em negrito, listas com marcadores):
   Teams 1:1 para o Juarez quando houver pendência.
 - Regra nova (passos 3 e 7.1): negócio com "CRIADO NO ARTIA" no campo Observação é ignorado; ao criar o projeto, a
   rotina grava "CRIADO NO ARTIA em dd/mm/aaaa | " no início do campo, mantendo as anotações existentes.
+- Marcação retroativa (24/12/2026, manual): "CRIADO NO ARTIA | " gravado no início do campo Observação, mantendo o
+  texto anterior, nos negócios PS_198 Loja Elétrica Implantação (67085164659), PS_209 (67823324449), PS_216 KODAK
+  Implantação (68662893715), PS_202 Envu (67505109365), PS_192 (66895706408) e PS_165 (64877372427) Hydratight,
+  PS_200 Falconi Implantação (67086283610), PS_193 (66895708712) e PS_195 (66895771453) DECOLAR. Não marcados:
+  QUALICORP PS_148/PS_090/PS_182 e AVIVA (seguem protegidos pela checagem de duplicados).
