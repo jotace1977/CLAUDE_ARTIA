@@ -1009,3 +1009,5 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 24/12/2026 21:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-24T10:30:31Z.
 - 24/12/2026 22:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-24T10:30:31Z.
 - 24/12/2026 23:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-24T10:30:31Z.
+- 24/12/2026 23:30 - Resumo diário: Teams HTTP 202; e-mail pendente (Mail.Send concedido, mas o envio ficou aguardando aprovação e não foi executado).
+- 25/12/2026 00:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-24T10:30:31Z.
