@@ -460,3 +460,14 @@ Em HTML (títulos em negrito, listas com marcadores):
   nos dois grupos do Artia): PS_225_2026 (SKY BRASIL), PS_210_2026 (LOGICALIS), PS_182_2026 (QUALICORP, 2 negócios).
 - Sem projeto novo, nada a fazer em SharePoint, Kick Off, Teams (grupo, GP, Daniela, Juarez), e-mails (GP e faturamento)
   e marcação no HubSpot.
+
+### 25/12/2026 (agendada, 07h51 BRT)
+- 27 negócios avaliados (os mesmos de 24/12/2026). **Nenhum projeto criado.**
+- 13 já marcados "CRIADO NO ARTIA" ignorados: PS_233, PS_216, PS_209, PS_202, PS_200, PS_198, PS_195, PS_193, PS_192,
+  PS_180 (AVIVA), PS_165, PS_148 e PS_090. 10 de Subscrição/Desenvolvimento ignorados pela Oferta.
+- Pendências (não criados, sem Data início/final do contrato no HubSpot; conferido que não há projeto com esses números
+  nos dois grupos do Artia): PS_225_2026 (SKY BRASIL), PS_210_2026 (LOGICALIS), PS_182_2026 (QUALICORP, 2 negócios).
+- Sem projeto novo: nada criado no SharePoint, nenhum Kick Off, nenhum alerta/mensagem no Teams, nenhum e-mail e
+  nenhuma marcação no HubSpot.
+- A conferir com o time: no grupo Suporte há dois projetos ENVU parecidos, PS_202_2026 (6817310, criado pela rotina) e
+  PS_204_2026 "BPO TAX ONE" (6807844, criado à mão em 17/11), ambos com término em 31/10/2027 — possível duplicidade.
