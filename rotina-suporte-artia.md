@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34311088 (VERO - NFS-e 15 dígitos Lafaiete SAFX07/SAFX09; 2 contratos), 34311089 (AVIVA - Certificado digital; 2 contratos), 34313312 (VERO - Acesso ao Dfe Homologação; 2 contratos), 34313896 (VERO - URGENTE Divergência de status de cancelamento NFS-e; 2 contratos), 34314109 (ENVU - Resultado Teste D365 em Autonboard; 2 contratos)
+34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) e 34243642 (CAF - IE do local de Entrega NF 5336; movida em 23/12 para a raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -217,6 +217,25 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34135513 / 29521761 (Gabriela, CF, 02/12 18:00) | CF 34091492 / 29522036 (Loja Elétrica 6812129; deslocado para 13:00) | 0,5h |
 | 34154083 / 29521370 (Gabriela, CF, 07/12 08:00 1h) | - | **1h PENDENTE** (07/12 sem horário livre do usuário da integração) |
 | 34207929 / 29521717 (Gabriela, CF, 28/12 10:00 2h - ENVU Aditivo 6817310) | - | **2h PENDENTES** (pasta do Aditivo ENVU 6817310 não tem atividade de saldo) |
+| 34179006 / 29522201 (Gabriela, CF, 14/12 10:00) | CF 34088472 / 29522258 (Logicalis 6811442) | 1h |
+| 34176886 / 29522200 (Gabriela, CF, 14/12 09:00) | CF 34088472 / 29522259 (09:30 0,5h) + 29522260 (13:00 0,5h) | 1h |
+| 34201708 / 29522207 (Gabriela, CF, 14/12 08:30) | CF 34088472 / 29522261 (13:30) | 0,5h |
+| 34176887 / 29522208 (Gabriela, CF, 15/12 11:30) | CF 34088472 / 29522262 (13:30) | 0,5h |
+| 34176887 / 29522209 (Gabriela, CF, 15/12 13:00) | CF 34088472 / 29522263 (14:00) | 1h |
+| 34242860 / 29522213 (Gabriela, CF, 18/12 11:00) | CF 34088472 / 29522264 | 0,5h |
+| 34242860 / 29522231 (Gabriela, CF, 18/12 13:00) | CF 34088472 / 29522265 | 1,5h |
+| 34242860 / 29522233 (Gabriela, CF, 18/12 15:00 1h) | - | **1h PENDENTE** (Artia: "Limite de apontamento por esforço estimado excedido" em CF 34088472) |
+| 34135514 / 29522222 (Gabriela, CF, 22/12 11:30 0,5h) | - | **0,5h PENDENTE** (idem, limite do estimado em CF 34088472) |
+| 34179006 / 29522187 (Gabriela, CF, 07/12 11:30 0,5h) | - | **0,5h PENDENTE** (07/12 sem horário livre) |
+| 34176887 / 29522196 (Gabriela, CF, 11/12 11:30 0,5h) | - | **0,5h PENDENTE** (11/12 sem horário livre) |
+| 34179006 / 29522199 (Gabriela, CF, 11/12 17:30-18:30 1h) | - | **1h PENDENTE** (11/12 sem horário livre) |
+| 34138204 / 29522162 (Gabriela, CF, 03/12 18:00-19:00) | CF-TAX ONE 34088683 / 29522266 (13:30 0,5h) | 0,5h + **0,5h PENDENTE** (03/12 sem outro horário livre) |
+| 34155988 / 29522172 (Gabriela, CF, 16/12 10:30-12:00) | CF-TAX ONE 34088683 / 29522267 (11:00 1h) + 29522268 (13:00 0,5h) (CEREAL 6811519) | 1,5h |
+| 34138204 / 29522176 (Gabriela, CF, 16/12 13:00) | CF-TAX ONE 34088683 / 29522269 (13:30) | 1h |
+| 34308589 / 29522114 (Gabriela, CF, 17/12 10:30) | CF 34115120 / 29522270 (ENVU 6817312) | 1,5h |
+| 34308589 / 29522116 (Gabriela, CF, 17/12 14:00) | CF 34115120 / 29522271 | 1,5h |
+| 34313312 / 29522110 (Flávia, GS, 23/12 15:30) | GS-DFe 34088530 / 29522272 (VERO DF-E 6811472) | 0,5h |
+| 34313312 / 29522118 (Flávia, GS, 28/12 08:30) | GS-DFe 34088530 / 29522273 (09:00) | 0,5h |
 
 ## Histórico de execuções
 
@@ -1067,3 +1086,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - ENVU "Resultado Teste D365 em Autonboard v2.0.72.8" (encaminhado pela Gabriela 11:41; cliente pergunta se o teste foi positivo e sem ajustes manuais) → criada **34314109** na triagem (ENVU tem 2 contratos; CF, Flávia, sem estimativa). Teams "Ticket aguardando triagem" (HTTP 202).
   - Etapa 3: 11 apontamentos novos da Gabriela (total 74 → 85); 9 espelhados (ver mapa; 8 em ENVU CF 34115120 e 1 em Loja Elétrica CF 34091492). Pendentes: 1h ENVU 07/12 (sem horário livre) e 2h ENVU Aditivo (pasta 6817310 sem atividade de saldo).
   - **Último e-mail processado: 2026-12-28T15:00:46Z**
+- 28/12/2026 13:05 (BRT): sem e-mails novos.
+  - Triagem: a Flávia moveu 34311088, 34313312 e 34313896 para VERO DF-E "09- Dezembro / 26" (6811472) com estimativas manuais (4h CF, 1h CF, 4h CT) - mantidas; saldo CF-DFe 48h - 25h reservadas = 23h livres; 34313896 é CT e a pasta não tem saldo CT. 34311089 (AVIVA Certificado digital) foi para AVIVA BPO CARGAS 6811197 sem tipo/estimativa → Etapa 2: CF-TAX ONE 44h - 39h = 5h livres → estimativa 2h e datas 01-31/12. 34314109 (ENVU Autonboard, criada às 12:05) não existe mais no Artia (excluída manualmente). Restam na triagem 34159985 e 34294675.
+  - Etapa 3: 19 apontamentos novos (total 103): Gabriela 17 (Logicalis 12, CEREAL 3, ENVU 2) e Flávia 2 (VERO). 17 espelhos criados (ver mapa). Pendentes: Logicalis 3,5h (1,5h por limite do estimado na CF 34088472; 2h sem horário livre em 07/12 e 11/12) e CEREAL 0,5h (03/12).
+  - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
