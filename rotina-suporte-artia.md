@@ -252,6 +252,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34206984 / 29522698 (Flávia, GS, 09/12 14:30 0,5h) | - | **0,5h PENDENTE** (09/12 sem horário livre do usuário da integração) |
 | 34206340 / 29522668 (Flávia, GS, 09/12 11:30 0,5h - "ALURA - Gestão Suporte") | - | **0,5h PENDENTE** (09/12 sem horário livre; destino seria GS 34088640) |
 | 34206296 "Atividades Internas" (pasta 6835232, projeto interno J2R) / 20 apontamentos da Flávia (29522713 a 29522870, 01/12 a 28/12, 13,5h) | - | não espelhar: atividade interna, sem contrato nem atividade de saldo |
+| 34206296 "Atividades Internas" / 29523047, 29523052, 29523063, 29523070 (Flávia, 2,5h) | - | não espelhar: atividade interna |
+| 34153597 (CAF DFe, raiz do projeto 6830102) / 13 apontamentos da Flávia 29523107 a 29523161 (04/12 a 21/12, 7h) | - | **7h PENDENTES** (projeto CAF DFe 6830102 sem atividades de saldo) |
 
 ## Histórico de execuções
 
@@ -1112,3 +1114,6 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 28/12/2026 15:05 (BRT): sem e-mails novos; triagem inalterada (34159985, 34294675).
   - Etapa 3: 23 apontamentos novos da Flávia (total 144). 20 são em "Atividades Internas" (projeto interno; não espelhados). 1h AVIVA espelhada em GS 34087182. Pendentes 1h (AVIVA e ALURA em 09/12, dia lotado).
   - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
+- 28/12/2026 16:05 (BRT): 1 e-mail - Isabela (CAF, 15:31) "URGENTE - IE do local de Entrega" pede aprovação de notas → acrescentado à 34239042 (mesmo título, CAF DFe 6830102; sem Teams). Triagem inalterada.
+  - Etapa 3: 17 apontamentos novos da Flávia (total 161): 13 na CAF DFe (7h, PENDENTES - sem saldo) e 4 internos (não espelhados).
+  - **Último e-mail processado: 2026-12-28T18:31:55Z**
