@@ -248,6 +248,10 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34133949 / 29522434 (Gabriela, CF, 23/12 18:00) | CF 34091492 / 29522614 (deslocado para 13:30) | 0,5h |
 | 34155299 / 29522447 (Gabriela, CF, 03/12 08:30 0,5h - EY) | - | **0,5h PENDENTE** (03/12 sem horário livre do usuário da integração) |
 | Logicalis 6811442 / 29522403 (04/12 1h), 29522351 (17/12 1h), 29522414 (17/12 0,5h), 29522418 (17/12 0,5h), 29522374 (21/12 2h), 29522382 (22/12 1h), 29522387 (22/12 0,5h) (Gabriela, CF) | - | **6,5h PENDENTES** (CF 34088472 atingiu o limite do esforço estimado) |
+| 34206984 / 29522689 (Flávia, GS, 18/12 11:00-12:00 - "Aviva - Gestão de Atividades Suporte") | GS 34087182 / 29522940 (11:30 0,5h) + 29522941 (15:00 0,5h) (AVIVA 6811197) | 1h |
+| 34206984 / 29522698 (Flávia, GS, 09/12 14:30 0,5h) | - | **0,5h PENDENTE** (09/12 sem horário livre do usuário da integração) |
+| 34206340 / 29522668 (Flávia, GS, 09/12 11:30 0,5h - "ALURA - Gestão Suporte") | - | **0,5h PENDENTE** (09/12 sem horário livre; destino seria GS 34088640) |
+| 34206296 "Atividades Internas" (pasta 6835232, projeto interno J2R) / 20 apontamentos da Flávia (29522713 a 29522870, 01/12 a 28/12, 13,5h) | - | não espelhar: atividade interna, sem contrato nem atividade de saldo |
 
 ## Histórico de execuções
 
@@ -1104,4 +1108,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
 - 28/12/2026 14:05 (BRT): sem e-mails novos; triagem inalterada (34159985, 34294675).
   - Etapa 3: 18 apontamentos novos da Gabriela (total 121). 9 espelhados: CEREAL 7,5h em CF-TAX ONE 34088683 e Loja Elétrica 4h em CF 34091492. 29522361 é o relançamento de 29521968 (excluído), que já estava espelhado. Pendentes: Logicalis 6,5h (limite do estimado na CF 34088472) e EY 0,5h (03/12 lotado).
+  - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
+- 28/12/2026 15:05 (BRT): sem e-mails novos; triagem inalterada (34159985, 34294675).
+  - Etapa 3: 23 apontamentos novos da Flávia (total 144). 20 são em "Atividades Internas" (projeto interno; não espelhados). 1h AVIVA espelhada em GS 34087182. Pendentes 1h (AVIVA e ALURA em 09/12, dia lotado).
   - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
