@@ -1117,3 +1117,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 28/12/2026 16:05 (BRT): 1 e-mail - Isabela (CAF, 15:31) "URGENTE - IE do local de Entrega" pede aprovação de notas → acrescentado à 34239042 (mesmo título, CAF DFe 6830102; sem Teams). Triagem inalterada.
   - Etapa 3: 17 apontamentos novos da Flávia (total 161): 13 na CAF DFe (7h, PENDENTES - sem saldo) e 4 internos (não espelhados).
   - **Último e-mail processado: 2026-12-28T18:31:55Z**
+- 28/12/2026 17:05 (BRT): 1 e-mail - Suporte J2R (16:11) em "URGENTE - IE do local de Entrega" (NF 2 aprovada; NF 3 com erro de valor do produto a avaliar) → descrição da 34239042 atualizada (sem Teams). Triagem inalterada. Etapa 3: nenhum apontamento novo (total 161). **Último e-mail processado: 2026-12-28T19:11:27Z**
