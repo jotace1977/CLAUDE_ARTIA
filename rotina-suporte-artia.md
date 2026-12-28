@@ -123,7 +123,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34311088 (VERO - NFS-e 15 dígitos Lafaiete SAFX07/SAFX09; 2 contratos), 34311089 (AVIVA - Certificado digital; 2 contratos)
+34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34311088 (VERO - NFS-e 15 dígitos Lafaiete SAFX07/SAFX09; 2 contratos), 34311089 (AVIVA - Certificado digital; 2 contratos), 34313312 (VERO - Acesso ao Dfe Homologação; 2 contratos), 34313896 (VERO - URGENTE Divergência de status de cancelamento NFS-e; 2 contratos), 34314109 (ENVU - Resultado Teste D365 em Autonboard; 2 contratos)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) e 34243642 (CAF - IE do local de Entrega NF 5336; movida em 23/12 para a raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -206,6 +206,17 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34213712 / 29511358 (Marcelo Garcia, CT, 16/12 13:00 4h) e 29511363 (21/12 13:00 4h) - Decolar | - | **8h PENDENTES** (idem) |
 | 34177157 / 29511353 (Marcelo Garcia, CT, 11/12 10:00 1h - VERO Florianópolis) | - | **1h PENDENTE** (VERO 6811472 sem atividade de saldo CT) |
 | 34154083 / 29511746 (Gabriela, CF, 08/12 14:00) | CF 34115120 / 29512433 (ENVU 6817312) | 0,5h |
+| 34154083 / 29521733 (Gabriela, CF, 23/12 09:00) | CF 34115120 / 29522019 (ENVU 6817312) | 1h |
+| 34154082 / 29521673 (Gabriela, CF, 16/12 16:00) | CF 34115120 / 29522020 | 1,5h |
+| 34154083 / 29521507 (Gabriela, CF, 14/12 11:00) | CF 34115120 / 29522022 | 1h |
+| 34154083 / 29521520 (Gabriela, CF, 14/12 14:00-18:30) | CF 34115120 / 29522023 (14:00 4h) + 29522024 (09:00 0,5h) (fim após 18:00, dividido) | 4,5h |
+| 34308589 / 29521968 (Gabriela, CF, 15/12 08:00-11:30) | CF 34115120 / 29522025 (09:00 3h) + 29522026 (13:00 0,5h) | 3,5h |
+| 34308589 / 29521688 (Gabriela, CF, 16/12 17:30-19:00) | CF 34115120 / 29522028 (17:30 0,5h) + 29522029 (10:00 1h) | 1,5h |
+| 34154083 / 29521501 (Gabriela, CF, 11/12 08:00-11:30) | CF 34115120 / 29522030 (09:00 1,5h) + 29522031 (11:30 0,5h) + 29522032 (14:00 1h) + 29522033 (17:30 0,5h) | 3,5h |
+| 34160911 / 29521387 (Gabriela, CF, 10/12 08:00-10:00) | CF 34115120 / 29522034 (09:00 1,5h) + 29522035 (13:30 0,5h) | 2h |
+| 34135513 / 29521761 (Gabriela, CF, 02/12 18:00) | CF 34091492 / 29522036 (Loja Elétrica 6812129; deslocado para 13:00) | 0,5h |
+| 34154083 / 29521370 (Gabriela, CF, 07/12 08:00 1h) | - | **1h PENDENTE** (07/12 sem horário livre do usuário da integração) |
+| 34207929 / 29521717 (Gabriela, CF, 28/12 10:00 2h - ENVU Aditivo 6817310) | - | **2h PENDENTES** (pasta do Aditivo ENVU 6817310 não tem atividade de saldo) |
 
 ## Histórico de execuções
 
@@ -1045,3 +1056,14 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 28/12/2026 07:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-27T10:30:16Z.
 - 28/12/2026 08:05 - 2 e-mails ignorados: relatórios automáticos Pierre Fabre enviados pela própria caixa suporte@ ("Arquivos recebidos em 28/12/2026 - 0 XML e 2 template(s)" e "[PRD] Status 28/12/2026 - ERRO"); sem e-mail de cliente. Apontamentos 74 (sem novos). Status PRD Pierre Fabre com ERRO pelo 5º dia seguido (24/12 a 28/12). Último e-mail processado: 2026-12-28T10:30:16Z.
 - 28/12/2026 09:05 - sem novidades (0 e-mails; apontamentos 74). Último e-mail processado: 2026-12-28T10:30:16Z.
+- 28/12/2026 10:05 (BRT): 1 e-mail — encaminhamento interno da Flávia (09:05) da conversa VERO/Sigamat "Acesso ao Dfe Homologação" (pedido de acesso ao ambiente de homologação do DFe; usuário já criado pela Flávia em 28/12, aguardando retorno do cliente) → criada **34313312** na triagem (VERO tem 2 contratos; CF, Flávia, sem estimativa). Dados de acesso do e-mail não copiados. Teams "Ticket aguardando triagem" (HTTP 202). Sem apontamentos novos (total 74). (Registro feito na execução seguinte.) Último e-mail processado: 2026-12-28T12:05:48Z.
+- 28/12/2026 11:05 (BRT): 6 e-mails em 3 conversas:
+  - VERO "NFS-e com 15 dígitos em Conselheiro Lafaiete" (34311088, triagem): Marcelo Garcia 10:06 pede SAFX07/SAFX09 de exemplo; Vero 10:08 pede à e45/NG Billing que enviem → descrição atualizada.
+  - Logicalis "Cronograma - Agendamento de Jobs OBTI /MSAFX/" (34155298, pasta "11- Dezembro / 26"): Logicalis 10:59 cobra o Deocleciano sobre a alteração do usuário dos jobs no TAX ONE → descrição atualizada.
+  - VERO "URGENTE - DFe - Divergência de status de cancelamento de NFS-e entre NG, Prefeitura e DFe" (2 e-mails da Vero 10:54/10:56 + Suporte 10:59 direcionando ao Marcelo Garcia; 8 RPS canceladas na Prefeitura/NG seguem autorizadas no DFe; filial Conselheiro Lafaiete) → criada **34313896** na triagem (VERO tem 2 contratos; CF, Flávia, sem estimativa). Teams "Ticket aguardando triagem" (HTTP 202).
+  - Sem apontamentos novos (total 74). **Último e-mail processado: 2026-12-28T13:59:52Z**
+- 28/12/2026 12:05 (BRT): 6 e-mails:
+  - VERO "NFS-e com 15 dígitos em Conselheiro Lafaiete" (34311088, triagem): 5 e-mails (e45 envia exemplos de RPS/NFS-e; Vero pede a SAFX gerada; e45 informa que o NG não consegue gerar o arquivo com 15 dígitos; Vero pede ao Marcelo levar à Thomson; Marcelo 12:00 propõe incluir o número no campo 282 NUM_DOCFIS_SERV da SAFX07 e 12 dígitos nos demais) → descrição atualizada.
+  - ENVU "Resultado Teste D365 em Autonboard v2.0.72.8" (encaminhado pela Gabriela 11:41; cliente pergunta se o teste foi positivo e sem ajustes manuais) → criada **34314109** na triagem (ENVU tem 2 contratos; CF, Flávia, sem estimativa). Teams "Ticket aguardando triagem" (HTTP 202).
+  - Etapa 3: 11 apontamentos novos da Gabriela (total 74 → 85); 9 espelhados (ver mapa; 8 em ENVU CF 34115120 e 1 em Loja Elétrica CF 34091492). Pendentes: 1h ENVU 07/12 (sem horário livre) e 2h ENVU Aditivo (pasta 6817310 sem atividade de saldo).
+  - **Último e-mail processado: 2026-12-28T15:00:46Z**
