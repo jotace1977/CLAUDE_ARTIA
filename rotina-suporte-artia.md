@@ -236,6 +236,18 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34308589 / 29522116 (Gabriela, CF, 17/12 14:00) | CF 34115120 / 29522271 | 1,5h |
 | 34313312 / 29522110 (Flávia, GS, 23/12 15:30) | GS-DFe 34088530 / 29522272 (VERO DF-E 6811472) | 0,5h |
 | 34313312 / 29522118 (Flávia, GS, 28/12 08:30) | GS-DFe 34088530 / 29522273 (09:00) | 0,5h |
+| 34154083 / 29522361 (Gabriela, CF, 15/12 08:00-11:30 3,5h) | **= espelhos 29522025 + 29522026** (o apontamento 29521968 foi excluído pela consultora e relançado como 29522361 na atividade 34154083; não duplicar) | 3,5h |
+| 34211640 / 29522300 (Gabriela, CF, 17/12 16:00) | CF-TAX ONE 34088683 / 29522606 (CEREAL 6811519) | 2h |
+| 34211642 / 29522339 (Gabriela, CF, 21/12 15:00) | CF-TAX ONE 34088683 / 29522607 | 2h |
+| 34211640 / 29522306 (Gabriela, CF, 22/12 09:30) | CF-TAX ONE 34088683 / 29522608 | 1h |
+| 34211640 / 29522312 (Gabriela, CF, 22/12 11:00) | CF-TAX ONE 34088683 / 29522609 | 0,5h |
+| 34211640 / 29522317 (Gabriela, CF, 23/12 10:00) | CF-TAX ONE 34088683 / 29522610 | 2h |
+| 34133949 / 29522441 (Gabriela, CF, 22/12 13:00) | CF 34091492 / 29522611 (Loja Elétrica 6812129) | 0,5h |
+| 34133949 / 29522442 (Gabriela, CF, 22/12 15:30) | CF 34091492 / 29522612 | 2,5h |
+| 34133949 / 29522431 (Gabriela, CF, 23/12 13:00) | CF 34091492 / 29522613 | 0,5h |
+| 34133949 / 29522434 (Gabriela, CF, 23/12 18:00) | CF 34091492 / 29522614 (deslocado para 13:30) | 0,5h |
+| 34155299 / 29522447 (Gabriela, CF, 03/12 08:30 0,5h - EY) | - | **0,5h PENDENTE** (03/12 sem horário livre do usuário da integração) |
+| Logicalis 6811442 / 29522403 (04/12 1h), 29522351 (17/12 1h), 29522414 (17/12 0,5h), 29522418 (17/12 0,5h), 29522374 (21/12 2h), 29522382 (22/12 1h), 29522387 (22/12 0,5h) (Gabriela, CF) | - | **6,5h PENDENTES** (CF 34088472 atingiu o limite do esforço estimado) |
 
 ## Histórico de execuções
 
@@ -1089,4 +1101,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 28/12/2026 13:05 (BRT): sem e-mails novos.
   - Triagem: a Flávia moveu 34311088, 34313312 e 34313896 para VERO DF-E "09- Dezembro / 26" (6811472) com estimativas manuais (4h CF, 1h CF, 4h CT) - mantidas; saldo CF-DFe 48h - 25h reservadas = 23h livres; 34313896 é CT e a pasta não tem saldo CT. 34311089 (AVIVA Certificado digital) foi para AVIVA BPO CARGAS 6811197 sem tipo/estimativa → Etapa 2: CF-TAX ONE 44h - 39h = 5h livres → estimativa 2h e datas 01-31/12. 34314109 (ENVU Autonboard, criada às 12:05) não existe mais no Artia (excluída manualmente). Restam na triagem 34159985 e 34294675.
   - Etapa 3: 19 apontamentos novos (total 103): Gabriela 17 (Logicalis 12, CEREAL 3, ENVU 2) e Flávia 2 (VERO). 17 espelhos criados (ver mapa). Pendentes: Logicalis 3,5h (1,5h por limite do estimado na CF 34088472; 2h sem horário livre em 07/12 e 11/12) e CEREAL 0,5h (03/12).
+  - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
+- 28/12/2026 14:05 (BRT): sem e-mails novos; triagem inalterada (34159985, 34294675).
+  - Etapa 3: 18 apontamentos novos da Gabriela (total 121). 9 espelhados: CEREAL 7,5h em CF-TAX ONE 34088683 e Loja Elétrica 4h em CF 34091492. 29522361 é o relançamento de 29521968 (excluído), que já estava espelhado. Pendentes: Logicalis 6,5h (limite do estimado na CF 34088472) e EY 0,5h (03/12 lotado).
   - **Último e-mail processado: 2026-12-28T15:00:46Z** (sem alteração)
