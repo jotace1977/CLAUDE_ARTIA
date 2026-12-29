@@ -270,6 +270,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34216749 (CAF DFe 6830102) / 29526316 (Flávia, 14/12 13:00 0,5h) | - | **0,5h PENDENTE** (CAF DFe sem saldo) |
 | AVIVA 6811197 / 8 apontamentos da Lucimara (CF): 29526423 (01/12 13:00 3h), 29526440 (01/12 16:00 2h), 29526497, 29526504, 29526524, 29526550, 29526580 (02/12, 8h no total), 29526741 (09/12 14:30 1h) - atividades 34133966, 34133969, 34133963, 34133962, 34133965, 34157204 | - | **14h PENDENTES** (01, 02 e 09/12 lotados para o usuário da integração) |
 | 34153597 (CAF DFe 6830102) / 29526740 (Welder, 21/12 15:00 2h) e 29526744 (Welder, 29/12 13:00 1h) | - | **3h PENDENTES** (CAF DFe sem saldo) |
+| 34173477 / 29526760 (Lucimara, CF, 10/12 16:00 2h - AVIVA) | CF-TAX ONE 34087181 / 29527050 (10/12 14:00-15:30, deslocado) | 1,5h; **0,5h PENDENTE** (10/12 lotado) |
+| AVIVA 6811197 / 29526785 (Lucimara, 07/12 15:00 3h, 34150313) e 29526792 (Lucimara, 08/12 15:00 3h, 34151089) | - | **6h PENDENTES** (07 e 08/12 lotados) |
+| 34135514 / 29526835 (Gabriela, CF, 29/12 11:30 0,5h - Logicalis) | - | **0,5h PENDENTE** (CF 34088472 Logicalis: limite de esforço estimado excedido) |
 
 ## Histórico de execuções
 
@@ -1167,3 +1170,11 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - VERO "URGENTE - DFe - Divergência de status de cancelamento de NFS-e..." (Brenda 11:23: verificar também o RPS 18, série de teste, a cancelar) → acrescentado à 34313896 (sem Teams).
   - Etapa 3: 10 apontamentos novos (total 186): Lucimara 8 na AVIVA (14h) → PENDENTES (dias 01, 02 e 09/12 lotados); Welder 2 na CAF DFe (3h) → PENDENTES (sem saldo; CAF acumulado 16h).
   - Triagem: 34159985, 34294675, 34319349. **Último e-mail processado: 2026-12-29T14:36:44Z**
+- 29/12/2026 13:05 (BRT): 7 e-mails:
+  - PALLADIUM: Flávia (12:50) registrou "Palladium - Erro FromTo / TaxOne" (solicitante Marivaldo) → criada 34319372 na pasta 6822836 (CF, sem estimativa: saldo CF ~0,5h livre); Teams 202.
+  - Logicalis "CRIAÇÃO CALENDÁRIO - MIT" (Giulia Zaninete 12:11) → criada 34319373 na triagem (2 contratos); Teams 202.
+  - VERO: Marcelo Garcia (12:39) pede contato com a Prefeitura → acrescentado à 34313896.
+  - Lucimara reencaminhou 3 conversas antigas: "Apuração retenções - Registro F600" (ALURA) → acrescentada a mensagem de 03/12 à 33872099; "EFD CONTRIBUIÇÕES CTRQ 102026" (AVIVA) → conteúdo já constava na 34173477, nada alterado; "Livro de entradas CTRQ 11-2026" (AVIVA, envio da Lucimara de 18/12, sem e-mail do cliente) → não criada atividade.
+  - Ignorado: notificação automática Thomson Reuters.
+  - Etapa 3: 4 apontamentos novos (total 190): Lucimara AVIVA 29526760 → espelho parcial 29527050 (1,5h) + 0,5h PENDENTE; 29526785 e 29526792 (6h) PENDENTES; Gabriela Logicalis 29526835 (0,5h) PENDENTE (limite CF).
+  - Triagem: 34159985, 34294675, 34319349, 34319373. **Último e-mail processado: 2026-12-29T15:50:47Z**
