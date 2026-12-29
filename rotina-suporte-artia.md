@@ -268,6 +268,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34318106 / 29525242 (01/12 0,5h), 29525248 (02/12 0,5h), 29525253 (03/12 0,5h), 29525255 (09/12 0,5h), 29525256 (09/12 1h) - Flávia | - | **3h PENDENTES** (dias 01, 02, 03 e 09/12 lotados para o usuário da integração) |
 | CAF DFe 6830102 / 8 apontamentos da Flávia 29525263 a 29525402 (04/12 a 09/12, 5,5h; atividades 34207024, 34155296, 34149813) | - | **5,5h PENDENTES** (CAF DFe sem atividades de saldo) |
 | 34216749 (CAF DFe 6830102) / 29526316 (Flávia, 14/12 13:00 0,5h) | - | **0,5h PENDENTE** (CAF DFe sem saldo) |
+| AVIVA 6811197 / 8 apontamentos da Lucimara (CF): 29526423 (01/12 13:00 3h), 29526440 (01/12 16:00 2h), 29526497, 29526504, 29526524, 29526550, 29526580 (02/12, 8h no total), 29526741 (09/12 14:30 1h) - atividades 34133966, 34133969, 34133963, 34133962, 34133965, 34157204 | - | **14h PENDENTES** (01, 02 e 09/12 lotados para o usuário da integração) |
+| 34153597 (CAF DFe 6830102) / 29526740 (Welder, 21/12 15:00 2h) e 29526744 (Welder, 29/12 13:00 1h) | - | **3h PENDENTES** (CAF DFe sem saldo) |
 
 ## Histórico de execuções
 
@@ -1160,3 +1162,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Etapa 3: 1 apontamento novo da Flávia (29526316, CAF DFe 0,5h) → PENDENTE (sem saldo). Total 176. CAF DFe pendente acumulado: 13h.
   - Triagem: 34159985 e 34294675 (Saertex agora com início real 29/12 e 100%). **Último e-mail processado: 2026-12-29T14:02:08Z**
 - 29/12/2026 (decisão do usuário): nova regra na Etapa 1 - e-mail de conversa cujo chamado está encerrado gera chamado novo "(novo - DD/MM)" vinculado ao antigo (o antigo não é reaberto); agradecimentos após o encerramento só são registrados no histórico. Vale a partir da execução de 12:05. Também enviada por e-mail a varredura dos 72 chamados em aberto (21 parecem resolvidos, 20 sem retorno do cliente, 5 aguardando cliente, 23 aguardando J2R, 3 sem informação); nada alterado no Artia.
+- 29/12/2026 12:05 (BRT): 2 e-mails:
+  - EY: Flávia (11:36) encaminhou "Carga SAFX01 TaxOne - Novembro/26" (Gisele Melo/EY, 10:32: cargas SAFX01 de nov/26 das empresas BR02 a BR07 no SharePoint, pede importação no TaxOne) → criada 34319349 na triagem (EY tem vários contratos; CF, Flávia, sem estimativa; relacionada a 34155299 Outubro/26); Teams 202.
+  - VERO "URGENTE - DFe - Divergência de status de cancelamento de NFS-e..." (Brenda 11:23: verificar também o RPS 18, série de teste, a cancelar) → acrescentado à 34313896 (sem Teams).
+  - Etapa 3: 10 apontamentos novos (total 186): Lucimara 8 na AVIVA (14h) → PENDENTES (dias 01, 02 e 09/12 lotados); Welder 2 na CAF DFe (3h) → PENDENTES (sem saldo; CAF acumulado 16h).
+  - Triagem: 34159985, 34294675, 34319349. **Último e-mail processado: 2026-12-29T14:36:44Z**
