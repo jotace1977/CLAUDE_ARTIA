@@ -257,6 +257,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34318106 "Cereal - Gestão de atividades" (CEREAL 6807838) / 29525247 (Flávia, 02/12 13:00-14:00, 1h) | CEREAL GS 34088685: 29525477 (02/12 13:30-14:00) + 29525478 (02/12 09:00-09:30) | espelhado em 2 partes (deslocado por conflito) |
 | 34318106 / 29525242 (01/12 0,5h), 29525248 (02/12 0,5h), 29525253 (03/12 0,5h), 29525255 (09/12 0,5h), 29525256 (09/12 1h) - Flávia | - | **3h PENDENTES** (dias 01, 02, 03 e 09/12 lotados para o usuário da integração) |
 | CAF DFe 6830102 / 8 apontamentos da Flávia 29525263 a 29525402 (04/12 a 09/12, 5,5h; atividades 34207024, 34155296, 34149813) | - | **5,5h PENDENTES** (CAF DFe sem atividades de saldo) |
+| 34216749 (CAF DFe 6830102) / 29526316 (Flávia, 14/12 13:00 0,5h) | - | **0,5h PENDENTE** (CAF DFe sem saldo) |
 
 ## Histórico de execuções
 
@@ -1143,3 +1144,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Etapa 3: 14 apontamentos novos da Flávia (total 175): 6 em "Cereal - Gestão de atividades" (34318106, 4h) → 1h espelhada em CEREAL GS 34088685 (29525477/29525478), 3h pendentes (dias lotados); 8 na CAF DFe (5,5h) pendentes (sem saldo). Dia 02/12 agora lotado para o usuário da integração.
   - Triagem inalterada. **Último e-mail processado: 2026-12-29T11:38:13Z**
 - 29/12/2026 10:05 (BRT): 1 e-mail - Welder (10:01) responde à Isabela/CAF em "IE do local de Entrega" (nota com rejeição 629, pede verificação) → acrescentado à 34243642 (sem Teams). Sem apontamentos novos (175). Triagem inalterada. **Último e-mail processado: 2026-12-29T13:01:30Z**
+- 29/12/2026 11:05 (BRT): 2 e-mails:
+  - DECOLAR: Andrés González (11:01) "Taboão da Serra (IBGE 3552809) - Rejeição Reg60_RTC.MunCIbgeIBS..." (município de incidência do IBS vazio nos RPS da loja Taboão; 4 perguntas) → criada 34319126 na pasta "08- Dezembro / 26" (CF, Flávia, 2h; saldo CF-DFe 42h - 26h reservadas = 16h → 14h livres); Teams 202. Dados do tomador (nome/CPF) não copiados.
+  - CAF "IE do local de Entrega": Isabela (10:05) confirma que a nota foi aprovada → acrescentado à 34243642 (sem Teams).
+  - Etapa 3: 1 apontamento novo da Flávia (29526316, CAF DFe 0,5h) → PENDENTE (sem saldo). Total 176. CAF DFe pendente acumulado: 13h.
+  - Triagem: 34159985 e 34294675 (Saertex agora com início real 29/12 e 100%). **Último e-mail processado: 2026-12-29T14:02:08Z**
