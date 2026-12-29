@@ -1220,3 +1220,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Triagem: a Flávia moveu 34319349 (EY 6812767, est. 3h) e 34319373 (Logicalis 6811442, est. 2h) - estimativas manuais mantidas. Restam 34159985 e 34294675.
   - Etapa 3: lote de 103 apontamentos retroativos da Flávia (29527302-29527481, 68h; total 304): 10h espelhadas em 15 lançamentos (VERO GS-DFe 2,5h, CAF Dez/26 GS 2,5h, EY GS 2h, Logicalis GS 2h, ALURA 0,5h, DECOLAR 0,5h); 27,5h PENDENTES (15,5h por dias lotados 03, 07-11, 14, 15/12; 12h sem saldo); 30,5h não espelhadas (17h internas; 13,5h lançadas direto em atividades de saldo, inclusive GS da raiz dos contratos Logicalis 34070726, VERO Tax One 34070779, ENVU 34070846).
   - Descobertas: EY tem GS 34094063 (8h, pasta 6812767) e Logicalis GS 34088475 (6h, pasta 6811442) - não constavam na lista de saldos; Sucafina GS 34070851 encerrada; o usuário da integração tem apontamento em outro grupo em 28/12 (verificar conflitos sem filtrar grupo). **Último e-mail processado: 2026-12-29T18:02:12Z**
+- 29/12/2026 16:05 (BRT): 5 e-mails:
+  - VERO "Validação técnica - Prefixo NFS na chave de acesso da NFS-e" (Brenda 15:20 + ack do Suporte 15:30): NG pede validação para gravar só os 50 dígitos da chave sem o prefixo NFS (2.845 notas) → criada 34319810 na triagem (2 contratos); Teams 202.
+  - Logicalis "Gerar o MIT no TAX ONE" (Jaqueline Fonseca 16:00) → criada 34319811 na triagem; Teams 202.
+  - EY "RE: Carga SAFX01 TaxOne - Novembro/26": Gisele confirmou dados conferidos → acrescentado à 34319349.
+  - Saertex "SAERTEX - desativar recepção de notas": convite de reunião Teams da Flávia (mesma conversa do AJUDA URGENTE) → acrescentado à 34294675 (sem link/senha/IP).
+  - Etapa 2: sem movimentações novas da triagem. Etapa 3: nenhum apontamento novo (total 304). **Último e-mail processado: 2026-12-29T19:01:05Z**
