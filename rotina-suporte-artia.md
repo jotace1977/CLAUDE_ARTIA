@@ -78,6 +78,16 @@ Observações:
 - 1 atividade por conversa (assunto normalizado sem RE:/RES:/ENC:/FW:).
 - Se já existe atividade da conversa no grupo 6681502 (busca por título) → acrescentar os novos e-mails ao fim da
   descrição (não criar outra).
+- **Chamado encerrado não é reaberto** (regra do usuário de 29/12/2026). Na busca por título, conferir a situação
+  (status true / status "Encerrado" 340005):
+  - Existe atividade **aberta** da conversa (inclusive uma "(novo - DD/MM)" criada antes) → acrescentar nela, como acima.
+  - Só existe atividade **encerrada** → não alterar a antiga; criar atividade nova com as regras normais de criação
+    (pasta do mês do contrato ou triagem, estimativa, Flávia, Solicitante, "Processo triagem?" = Sim, Teams).
+    - Título = assunto + " (novo - DD/MM)" (data da criação).
+    - Vincular à antiga como relacionada (related_activity_ids).
+    - Descrição começa com "Continuação do chamado encerrado "TÍTULO" (encerrado em DD/MM/AAAA)."
+  - Exceção: se os e-mails novos forem só agradecimento/confirmação ("obrigado", "deu certo", "ok") sem novo pedido
+    ou problema → não criar nada; apenas registrar no histórico da rotina.
 - Se não existe: criar **somente se a conversa tiver e-mail do cliente** (não só internos J2R). Solicitante = nome do
   remetente do cliente (se o nome vier vazio, usar a parte local do e-mail).
 - E-mails com credenciais/senhas não são copiados para o Artia.
@@ -1149,3 +1159,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - CAF "IE do local de Entrega": Isabela (10:05) confirma que a nota foi aprovada → acrescentado à 34243642 (sem Teams).
   - Etapa 3: 1 apontamento novo da Flávia (29526316, CAF DFe 0,5h) → PENDENTE (sem saldo). Total 176. CAF DFe pendente acumulado: 13h.
   - Triagem: 34159985 e 34294675 (Saertex agora com início real 29/12 e 100%). **Último e-mail processado: 2026-12-29T14:02:08Z**
+- 29/12/2026 (decisão do usuário): nova regra na Etapa 1 - e-mail de conversa cujo chamado está encerrado gera chamado novo "(novo - DD/MM)" vinculado ao antigo (o antigo não é reaberto); agradecimentos após o encerramento só são registrados no histórico. Vale a partir da execução de 12:05. Também enviada por e-mail a varredura dos 72 chamados em aberto (21 parecem resolvidos, 20 sem retorno do cliente, 5 aguardando cliente, 23 aguardando J2R, 3 sem informação); nada alterado no Artia.
