@@ -278,6 +278,36 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | Flávia - 29527301 (SKY 34138203, 03/12 14:00 0,5h) | - | **0,5h PENDENTE** (SKY sem pasta do mês/saldo) |
 | Flávia - 29527177 (CAF DFe 34193975, 28/12 15:30 2h) | - | **2h PENDENTES** (CAF DFe sem saldo) |
 | Flávia - 29527291, 29527293, 29527296, 29527300 (atividade interna 34197198, pasta 6767786, 3h) | - | não espelhados (atividade interna J2R, sem contrato de cliente) |
+| 34311088 / 29527309 (Flávia, GS, 04/12 15:00 0,5h - VERO) | GS-DFe 34088530 / 29527714 (VERO DF-E 6811472; deslocado para 09:00) | 0,5h |
+| 34206340 / 29527307 (Flávia, GS, 04/12 13:30 0,5h - ALURA) | GS 34088640 / 29527716 (ALURA 6811505; deslocado para 09:30) | 0,5h |
+| 34153598 / 29527355 (Flávia, GS, 15/12 11:30 0,5h - EY) | GS 34094063 / 29527717 (EY 6812767; deslocado para 15:00) | 0,5h |
+| 34207032 / 29527369 (Flávia, GS, 17/12 16:00-18:00 2h - CAF "Gestão Suporte Tax One") | GS 34145436 / 29527719 (09:00 1,5h) + 29527720 (13:00 0,5h) (CAF Dez/26 6822823; dividido) | 2h |
+| 34245776 / 29527372 (Flávia, GS, 18/12 14:30 1h - EY) | GS 34094063 / 29527721 (EY; deslocado para 15:30) | 1h |
+| 34207032 / 29527375 (Flávia, GS, 21/12 14:00 0,5h - CAF) | GS 34145436 / 29527722 (CAF Dez/26; deslocado para 09:00) | 0,5h |
+| 34308736 / 29527379 (Flávia, GS, 22/12 14:00 0,5h - Decolar) | GS 34087110 / 29527723 (DECOLAR 6811165) | 0,5h |
+| 34135514 / 29527378 (Flávia, GS, 22/12 13:00-14:00 1h - Logicalis) | GS 34088475 / 29527724 (13:30 0,5h) + 29527725 (11:30 0,5h) (Logicalis 6811442; dividido) | 1h |
+| 34245776 / 29527377 (Flávia, GS, 22/12 10:30 0,5h - EY) | GS 34094063 / 29527726 (EY; deslocado para 09:00) | 0,5h |
+| 34311088 / 29527383 (Flávia, GS, 23/12 16:00 0,5h - VERO) | GS-DFe 34088530 / 29527727 | 0,5h |
+| 34311088 / 29527382 (Flávia, GS, 23/12 13:00 1h - VERO) | GS-DFe 34088530 / 29527728 (deslocado para 14:00) | 1h |
+| 34313896 / 29527388 (Flávia, GS, 28/12 14:30 0,5h - VERO) | GS-DFe 34088530 / 29527729 | 0,5h |
+| 34135514 / 29527386 (Flávia, GS, 28/12 13:00 1h - Logicalis) | GS 34088475 / 29527730 (Logicalis 6811442) | 1h |
+| Flávia (GS) - 03/12: 29527302, 29527303 (Loja Elétrica 34133949) | - | **1,5h PENDENTES** (03/12 lotado; destino GS 34091493) |
+| Flávia - 29527310 (ALURA 34206340, 07/12 09:00 0,5h) | - | **0,5h PENDENTE** (07/12 lotado) |
+| Flávia - 08/12: 29527319 (VERO 34156730 1,5h), 29527318 (Logicalis 34155298 0,5h), 29527316 (ENVU 34154082 0,5h), 29527315 (ENVU 34154083 1h), 29527314 (EY 34153598 0,5h) | - | **4h PENDENTES** (08/12 lotado) |
+| Flávia - 09/12: 29527324 (Loja Elétrica 34133949 0,5h), 29527320 (VERO 34156730 0,5h) | - | **1h PENDENTE** (09/12 lotado) |
+| Flávia - 10/12: 29527336, 29527331 (VERO), 29527330 (KONICA 34173666), 29527329, 29527325 (Logicalis) - 0,5h cada | - | **2,5h PENDENTES** (10/12 lotado) |
+| Flávia - 11/12: 29527346 (Logicalis 34179006), 29527343, 29527339 (Loja Elétrica 34178058), 29527342, 29527338, 29527337 (PALLADIUM) | - | **3,5h PENDENTES** (11/12 lotado) |
+| Flávia - 14/12: 29527350 (Logicalis 34179006 1h), 29527347 (PALLADIUM 34179475 0,5h) | - | **1,5h PENDENTES** (14/12 lotado) |
+| Flávia - 29527354 (CAF 34207032, 15/12 10:30 1h) | - | **1h PENDENTE** (15/12 sem horário livre) |
+| CAF DFe 6830102 / Flávia 29527371, 29527365, 29527361, 29527360, 29527357, 29527352, 29527351, 29527332, 29527327 | - | **8h PENDENTES** (CAF DFe sem saldo) |
+| Triagem / Flávia 29527374 (Saertex 34294675 1h), 29527334, 29527323 (Progresso 34159985, 0,5h cada) | - | **2h PENDENTES** (triagem / sem contrato) |
+| Flávia - 29527304 (SKY 34138203, 03/12 0,5h) | - | **0,5h PENDENTE** (SKY sem saldo) |
+| Flávia - 29527359, 29527345 (Sucafina 34182286, projeto 6807846) | - | **1h PENDENTE** (GS 34070851 do contrato Sucafina encerrada) |
+| Flávia - 29527356 (Puratos 34207930, pasta 6837801, 0,5h) | - | **0,5h PENDENTE** (Puratos sem saldo) |
+| Flávia - 29527464, 29527462, 29527461, 29527454 (lançados direto em Loja Elétrica GS 34091493, 2,5h) | - | não espelhar: já na atividade de saldo |
+| Flávia - lançados direto nas GS da raiz dos contratos: 34070726 "GS" Logicalis 6807832 (29527481, 479, 476, 475, 472, 469, 468, 467, 466, 463, 459, 457, 456 - 6,5h); 34070779 "GS-TAX ONE" VERO Tax One 6807834 (29527480, 478, 460, 458 - 2h); 34070846 "GS" ENVU 6807844 (29527477, 473, 471, 470, 465 - 2,5h) | - | não espelhar: já na atividade de saldo GS do contrato (11h) |
+| 34197198 (interna, pasta 6767786) / Flávia 29527385, 384, 381, 380, 376, 373, 370, 368, 367, 364, 362, 358, 353, 348, 344, 341, 333, 326, 321, 317, 312, 311, 305 (14h) | - | não espelhar: atividade interna |
+| 34206296 "Atividades Internas" / 29527306 (Flávia, 04/12 3h) | - | não espelhar: atividade interna |
 
 ## Histórico de execuções
 
@@ -1184,3 +1214,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Etapa 3: 4 apontamentos novos (total 190): Lucimara AVIVA 29526760 → espelho parcial 29527050 (1,5h) + 0,5h PENDENTE; 29526785 e 29526792 (6h) PENDENTES; Gabriela Logicalis 29526835 (0,5h) PENDENTE (limite CF).
   - Triagem: 34159985, 34294675, 34319349, 34319373. **Último e-mail processado: 2026-12-29T15:50:47Z**
 - 29/12/2026 14:05 (BRT): 1 e-mail - VERO (Brenda 13:41: o cancelamento da filial já não ocorre, há chamado na Thomson; não conseguem cancelar manualmente no DFe nem consultar na Prefeitura) → acrescentado à 34313896 (sem Teams). Etapa 3: 11 apontamentos novos da Flávia (total 201) - nenhum espelhado: 2h GS (VERO, ENVU, Loja Elétrica) pendentes por dias lotados; EY 0,5h, SKY 0,5h e CAF 2h sem saldo; 3h em atividade interna (6767786) não espelhadas. Triagem: 34159985, 34294675, 34319349, 34319373. **Último e-mail processado: 2026-12-29T16:42:04Z**
+- 29/12/2026 15:05 (BRT): 2 e-mails:
+  - DECOLAR "RTC Brasil | Destaque alíquotas de IBS e CBS - 01/01/2027" (Joadeson Barros 15:01: alinhamento para emitir documentos com as novas alíquotas de CBS/IBS a partir de 01/01/2027) → criada 34319588 na pasta 6811165 (CF, 2h); Teams 202.
+  - EY "Carga SAFX01 TaxOne - Novembro/26": Gabriela (14:15) informou dados importados → acrescentado à 34319349.
+  - Triagem: a Flávia moveu 34319349 (EY 6812767, est. 3h) e 34319373 (Logicalis 6811442, est. 2h) - estimativas manuais mantidas. Restam 34159985 e 34294675.
+  - Etapa 3: lote de 103 apontamentos retroativos da Flávia (29527302-29527481, 68h; total 304): 10h espelhadas em 15 lançamentos (VERO GS-DFe 2,5h, CAF Dez/26 GS 2,5h, EY GS 2h, Logicalis GS 2h, ALURA 0,5h, DECOLAR 0,5h); 27,5h PENDENTES (15,5h por dias lotados 03, 07-11, 14, 15/12; 12h sem saldo); 30,5h não espelhadas (17h internas; 13,5h lançadas direto em atividades de saldo, inclusive GS da raiz dos contratos Logicalis 34070726, VERO Tax One 34070779, ENVU 34070846).
+  - Descobertas: EY tem GS 34094063 (8h, pasta 6812767) e Logicalis GS 34088475 (6h, pasta 6811442) - não constavam na lista de saldos; Sucafina GS 34070851 encerrada; o usuário da integração tem apontamento em outro grupo em 28/12 (verificar conflitos sem filtrar grupo). **Último e-mail processado: 2026-12-29T18:02:12Z**
