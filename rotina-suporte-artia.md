@@ -308,6 +308,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | Flávia - lançados direto nas GS da raiz dos contratos: 34070726 "GS" Logicalis 6807832 (29527481, 479, 476, 475, 472, 469, 468, 467, 466, 463, 459, 457, 456 - 6,5h); 34070779 "GS-TAX ONE" VERO Tax One 6807834 (29527480, 478, 460, 458 - 2h); 34070846 "GS" ENVU 6807844 (29527477, 473, 471, 470, 465 - 2,5h) | - | não espelhar: já na atividade de saldo GS do contrato (11h) |
 | 34197198 (interna, pasta 6767786) / Flávia 29527385, 384, 381, 380, 376, 373, 370, 368, 367, 364, 362, 358, 353, 348, 344, 341, 333, 326, 321, 317, 312, 311, 305 (14h) | - | não espelhar: atividade interna |
 | 34206296 "Atividades Internas" / 29527306 (Flávia, 04/12 3h) | - | não espelhar: atividade interna |
+| 34319372 / 29528359 (Flávia, GS, 29/12 13:00 0,5h - PALLADIUM) | GS 34145506 / 29528549 (PALLADIUM 6822836) | 0,5h |
+| 34319372 / 29528370 (Flávia, GS, 29/12 15:30 0,5h - PALLADIUM) | GS 34145506 / 29528550 (PALLADIUM 6822836) | 0,5h |
+| Triagem / Flávia 29528461 (34319810 VERO NFS-e, 29/12 15:00 0,5h) | - | **0,5h PENDENTE** (triagem) |
 
 ## Histórico de execuções
 
@@ -1226,3 +1229,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - EY "RE: Carga SAFX01 TaxOne - Novembro/26": Gisele confirmou dados conferidos → acrescentado à 34319349.
   - Saertex "SAERTEX - desativar recepção de notas": convite de reunião Teams da Flávia (mesma conversa do AJUDA URGENTE) → acrescentado à 34294675 (sem link/senha/IP).
   - Etapa 2: sem movimentações novas da triagem. Etapa 3: nenhum apontamento novo (total 304). **Último e-mail processado: 2026-12-29T19:01:05Z**
+- 29/12/2026 17:05 (BRT): 3 e-mails, todos de conversas existentes:
+  - DECOLAR "Re: RTC Brasil | Destaque alíquotas de IBS e CBS": Guillermo Ruiz (16:15) incluiu Homero Pina; Giovanna Stiefano (16:31) incluiu Carlos Amorim → acrescentado à 34319588.
+  - Logicalis "RES: Gerar o MIT no TAX ONE": Lucimara (16:50) enviou o arquivo da MIT para validação → acrescentado à 34319811.
+  - Triagem: 34319810 (VERO NFS-e) com responsável Marcelo, ainda na triagem. Etapa 2: sem movimentações novas.
+  - Etapa 3: 3 apontamentos novos da Flávia (total 307): 1h espelhada em PALLADIUM GS 34145506 (29528549, 29528550); 0,5h PENDENTE (triagem). **Último e-mail processado: 2026-12-29T19:50:57Z**
