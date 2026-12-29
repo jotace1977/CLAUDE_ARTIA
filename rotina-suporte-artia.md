@@ -315,6 +315,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34143275 / 29529472 (Lucimara, CF, 04/12 17:00 1h - ALURA) | CF 34088638 / 29529533 (ALURA 6811505; deslocado para 10:00) | 1h |
 | Lucimara (CF) - ALURA 03/12: 29529452 (34133968, 10:00 1h), 29529422 (34133964, 13:00 2h) | - | **3h PENDENTES** (03/12 lotado; destino CF 34088638) |
 | Marcelo Garcia (CT) - 29529162 (VERO DF-E 34311088, 23/12 16:00 2h) | - | **2h PENDENTES** (VERO DF-E sem saldo CT) |
+| Lucimara (CF) - ALURA: 29529545 (34133952, 07/12 11:00 0,5h), 29529553 (34159347, 09/12 13:00 0,5h) | - | **1h PENDENTE** (07/12 e 09/12 lotados; destino CF 34088638) |
+| Lucimara (CF) - Sonaca/Alestis 6829819: 29529640 (34219094, 08/12 11:00 1h), 29529625 (34217253, 17/12 10:00 0,5h) | - | não espelhado (pasta sem atividade de saldo) |
+| Marcelo Garcia (CT) - VERO DF-E 34313896: 29529646 (28/12 13:00 4h), 29529649 (29/12 13:00 3,5h) | - | **7,5h PENDENTES** (VERO DF-E sem saldo CT) |
 
 ## Histórico de execuções
 
@@ -1247,3 +1250,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Logicalis "RES: Gerar o MIT no TAX ONE": Lucimara (18:10) enviou os arquivos das empresas 002 e 004 → acrescentado à 34319811.
   - ALURA "ENC: Dúvida sobre carregamento de notas fiscais de compra - PM3": Lucimara reencaminhou à caixa suporte o histórico antigo (03/12), sem e-mail novo do cliente; atividade 34133968 já encerrada → apenas registrado.
   - Etapa 2: sem movimentações da triagem (5 chamados). Etapa 3: 4 apontamentos novos (total 314): Lucimara ALURA 1h espelhada (29529533), 3h PENDENTES (03/12 lotado); Marcelo CT VERO 2h PENDENTES. **Último e-mail processado: 2026-12-29T21:56:06Z**
+- 29/12/2026 20:05 (BRT): sem e-mails novos. Triagem manual da Flávia (estimativas manuais mantidas): 34319810 → VERO DF-E 6811472 (CF 3h, Marcelo); 34319811 → Logicalis dez 6811442 (CF 2h, Lucimara); 34320285 → AVIVA 6811197 (CT 3h, Lucimara). Triagem: 34159985 e 34294675. Etapa 3: 6 apontamentos novos (total 320) - nenhum espelhado: Lucimara ALURA 1h pendente (07/12 e 09/12 lotados), Sonaca/Alestis 1,5h sem saldo; Marcelo CT VERO 7,5h pendentes. **Último e-mail processado: 2026-12-29T21:56:06Z**
