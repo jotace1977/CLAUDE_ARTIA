@@ -311,6 +311,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34319372 / 29528359 (Flávia, GS, 29/12 13:00 0,5h - PALLADIUM) | GS 34145506 / 29528549 (PALLADIUM 6822836) | 0,5h |
 | 34319372 / 29528370 (Flávia, GS, 29/12 15:30 0,5h - PALLADIUM) | GS 34145506 / 29528550 (PALLADIUM 6822836) | 0,5h |
 | Triagem / Flávia 29528461 (34319810 VERO NFS-e, 29/12 15:00 0,5h) | - | **0,5h PENDENTE** (triagem) |
+| Marcelo Garcia (CT) - DECOLAR 6811165: 29529152 (34319126, 29/12 08:00 2h), 29529131 (34213712, 28/12 10:00 2h), 29529112 (34136625, 23/12 08:00 4h) | - | **8h PENDENTES** (DECOLAR sem atividade de saldo CT) |
 
 ## Histórico de execuções
 
@@ -1234,3 +1235,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Logicalis "RES: Gerar o MIT no TAX ONE": Lucimara (16:50) enviou o arquivo da MIT para validação → acrescentado à 34319811.
   - Triagem: 34319810 (VERO NFS-e) com responsável Marcelo, ainda na triagem. Etapa 2: sem movimentações novas.
   - Etapa 3: 3 apontamentos novos da Flávia (total 307): 1h espelhada em PALLADIUM GS 34145506 (29528549, 29528550); 0,5h PENDENTE (triagem). **Último e-mail processado: 2026-12-29T19:50:57Z**
+- 29/12/2026 18:05 (BRT): 2 e-mails de conversas existentes:
+  - DECOLAR "RE: RTC Brasil | Destaque alíquotas de IBS e CBS": Marcelo (17:49) explicou o cenário por município (valores fixos no código em SP, SBC, Jundiaí, S. Caetano, Sto André e Guarulhos) e pediu as novas alíquotas → acrescentado à 34319588 (Flávia ajustou: responsável Marcelo, estimativa 3h, severidade Alta - mantido).
+  - Logicalis "RES: Gerar o MIT no TAX ONE": Lucimara (17:16) reenviou o arquivo correto (json) → acrescentado à 34319811.
+  - Etapa 2: sem movimentações da triagem (4 chamados). Etapa 3: 3 apontamentos novos do Marcelo (CT, DECOLAR, 8h) → PENDENTES (sem saldo CT). Total 310. **Último e-mail processado: 2026-12-29T20:49:47Z**
