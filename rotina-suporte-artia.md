@@ -273,6 +273,11 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34173477 / 29526760 (Lucimara, CF, 10/12 16:00 2h - AVIVA) | CF-TAX ONE 34087181 / 29527050 (10/12 14:00-15:30, deslocado) | 1,5h; **0,5h PENDENTE** (10/12 lotado) |
 | AVIVA 6811197 / 29526785 (Lucimara, 07/12 15:00 3h, 34150313) e 29526792 (Lucimara, 08/12 15:00 3h, 34151089) | - | **6h PENDENTES** (07 e 08/12 lotados) |
 | 34135514 / 29526835 (Gabriela, CF, 29/12 11:30 0,5h - Logicalis) | - | **0,5h PENDENTE** (CF 34088472 Logicalis: limite de esforço estimado excedido) |
+| Flávia (GS) - 29527289 (VERO 34133951, 01/12 09:30 0,5h), 29527299 (ENVU 34154083, 01/12 13:00 0,5h), 29527295 (Loja Elétrica 34133949, 02/12 11:00 0,5h), 29527297 (Loja Elétrica 34135513, 03/12 11:00 0,5h) | - | **2h PENDENTES** (01, 02 e 03/12 lotados para o usuário da integração) |
+| Flávia - 29527294 (EY 34155299, 02/12 10:30 0,5h) | - | **0,5h PENDENTE** (EY sem saldo GS; 02/12 lotado) |
+| Flávia - 29527301 (SKY 34138203, 03/12 14:00 0,5h) | - | **0,5h PENDENTE** (SKY sem pasta do mês/saldo) |
+| Flávia - 29527177 (CAF DFe 34193975, 28/12 15:30 2h) | - | **2h PENDENTES** (CAF DFe sem saldo) |
+| Flávia - 29527291, 29527293, 29527296, 29527300 (atividade interna 34197198, pasta 6767786, 3h) | - | não espelhados (atividade interna J2R, sem contrato de cliente) |
 
 ## Histórico de execuções
 
@@ -1178,3 +1183,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Ignorado: notificação automática Thomson Reuters.
   - Etapa 3: 4 apontamentos novos (total 190): Lucimara AVIVA 29526760 → espelho parcial 29527050 (1,5h) + 0,5h PENDENTE; 29526785 e 29526792 (6h) PENDENTES; Gabriela Logicalis 29526835 (0,5h) PENDENTE (limite CF).
   - Triagem: 34159985, 34294675, 34319349, 34319373. **Último e-mail processado: 2026-12-29T15:50:47Z**
+- 29/12/2026 14:05 (BRT): 1 e-mail - VERO (Brenda 13:41: o cancelamento da filial já não ocorre, há chamado na Thomson; não conseguem cancelar manualmente no DFe nem consultar na Prefeitura) → acrescentado à 34313896 (sem Teams). Etapa 3: 11 apontamentos novos da Flávia (total 201) - nenhum espelhado: 2h GS (VERO, ENVU, Loja Elétrica) pendentes por dias lotados; EY 0,5h, SKY 0,5h e CAF 2h sem saldo; 3h em atividade interna (6767786) não espelhadas. Triagem: 34159985, 34294675, 34319349, 34319373. **Último e-mail processado: 2026-12-29T16:42:04Z**
