@@ -312,6 +312,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34319372 / 29528370 (Flávia, GS, 29/12 15:30 0,5h - PALLADIUM) | GS 34145506 / 29528550 (PALLADIUM 6822836) | 0,5h |
 | Triagem / Flávia 29528461 (34319810 VERO NFS-e, 29/12 15:00 0,5h) | - | **0,5h PENDENTE** (triagem) |
 | Marcelo Garcia (CT) - DECOLAR 6811165: 29529152 (34319126, 29/12 08:00 2h), 29529131 (34213712, 28/12 10:00 2h), 29529112 (34136625, 23/12 08:00 4h) | - | **8h PENDENTES** (DECOLAR sem atividade de saldo CT) |
+| 34143275 / 29529472 (Lucimara, CF, 04/12 17:00 1h - ALURA) | CF 34088638 / 29529533 (ALURA 6811505; deslocado para 10:00) | 1h |
+| Lucimara (CF) - ALURA 03/12: 29529452 (34133968, 10:00 1h), 29529422 (34133964, 13:00 2h) | - | **3h PENDENTES** (03/12 lotado; destino CF 34088638) |
+| Marcelo Garcia (CT) - 29529162 (VERO DF-E 34311088, 23/12 16:00 2h) | - | **2h PENDENTES** (VERO DF-E sem saldo CT) |
 
 ## Histórico de execuções
 
@@ -1239,3 +1242,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - DECOLAR "RE: RTC Brasil | Destaque alíquotas de IBS e CBS": Marcelo (17:49) explicou o cenário por município (valores fixos no código em SP, SBC, Jundiaí, S. Caetano, Sto André e Guarulhos) e pediu as novas alíquotas → acrescentado à 34319588 (Flávia ajustou: responsável Marcelo, estimativa 3h, severidade Alta - mantido).
   - Logicalis "RES: Gerar o MIT no TAX ONE": Lucimara (17:16) reenviou o arquivo correto (json) → acrescentado à 34319811.
   - Etapa 2: sem movimentações da triagem (4 chamados). Etapa 3: 3 apontamentos novos do Marcelo (CT, DECOLAR, 8h) → PENDENTES (sem saldo CT). Total 310. **Último e-mail processado: 2026-12-29T20:49:47Z**
+- 29/12/2026 19:05 (BRT): 3 e-mails:
+  - AVIVA "ERRO INTEGRAÇÃO NFCE TRACKER" (Maria de Sousa Alves 18:30): 8.407 NFC-e de 01 a 27/12 não integradas ao Tracker (Thermas 7.962, Filial SP 19, Sauípe 426) → criada 34320285 na triagem (AVIVA tem 2 contratos); Teams 202.
+  - Logicalis "RES: Gerar o MIT no TAX ONE": Lucimara (18:10) enviou os arquivos das empresas 002 e 004 → acrescentado à 34319811.
+  - ALURA "ENC: Dúvida sobre carregamento de notas fiscais de compra - PM3": Lucimara reencaminhou à caixa suporte o histórico antigo (03/12), sem e-mail novo do cliente; atividade 34133968 já encerrada → apenas registrado.
+  - Etapa 2: sem movimentações da triagem (5 chamados). Etapa 3: 4 apontamentos novos (total 314): Lucimara ALURA 1h espelhada (29529533), 3h PENDENTES (03/12 lotado); Marcelo CT VERO 2h PENDENTES. **Último e-mail processado: 2026-12-29T21:56:06Z**
