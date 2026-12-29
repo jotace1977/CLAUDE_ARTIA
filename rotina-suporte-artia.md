@@ -254,6 +254,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34206296 "Atividades Internas" (pasta 6835232, projeto interno J2R) / 20 apontamentos da Flávia (29522713 a 29522870, 01/12 a 28/12, 13,5h) | - | não espelhar: atividade interna, sem contrato nem atividade de saldo |
 | 34206296 "Atividades Internas" / 29523047, 29523052, 29523063, 29523070 (Flávia, 2,5h) | - | não espelhar: atividade interna |
 | 34153597 (CAF DFe, raiz do projeto 6830102) / 13 apontamentos da Flávia 29523107 a 29523161 (04/12 a 21/12, 7h) | - | **7h PENDENTES** (projeto CAF DFe 6830102 sem atividades de saldo) |
+| 34318106 "Cereal - Gestão de atividades" (CEREAL 6807838) / 29525247 (Flávia, 02/12 13:00-14:00, 1h) | CEREAL GS 34088685: 29525477 (02/12 13:30-14:00) + 29525478 (02/12 09:00-09:30) | espelhado em 2 partes (deslocado por conflito) |
+| 34318106 / 29525242 (01/12 0,5h), 29525248 (02/12 0,5h), 29525253 (03/12 0,5h), 29525255 (09/12 0,5h), 29525256 (09/12 1h) - Flávia | - | **3h PENDENTES** (dias 01, 02, 03 e 09/12 lotados para o usuário da integração) |
+| CAF DFe 6830102 / 8 apontamentos da Flávia 29525263 a 29525402 (04/12 a 09/12, 5,5h; atividades 34207024, 34155296, 34149813) | - | **5,5h PENDENTES** (CAF DFe sem atividades de saldo) |
 
 ## Histórico de execuções
 
@@ -1134,3 +1137,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 29/12/2026 06:05 (BRT): nada novo (sem e-mails após 19:11:27Z; apontamentos 161; triagem inalterada). **Último e-mail processado: 2026-12-28T19:11:27Z**
 - 29/12/2026 07:05 (BRT): nada novo (sem e-mails após 19:11:27Z; apontamentos 161; triagem inalterada). **Último e-mail processado: 2026-12-28T19:11:27Z**
 - 29/12/2026 08:05 (BRT): 3 e-mails ignorados (automáticos): relatórios Pierre Fabre da própria caixa suporte@ ("Arquivos recebidos em 29/12/2026 - 160 XML e 2 template(s)" e "[PRD] Status 29/12/2026 - ATENCAO", 3 avisos - não é mais ERRO) e resposta automática do Roger (ausente de 28/12 a 08/01; urgências com Talita, Carlos ou Flávia - atenção: Roger é o responsável pela 34294675 Saertex na triagem). Apontamentos 161 (sem novos); triagem inalterada. **Último e-mail processado: 2026-12-29T10:30:14Z**
+- 29/12/2026 09:05 (BRT): 2 e-mails:
+  - CAF "IE do local de Entrega" (Isabela 08:37, novo pedido de aprovação de notas) → acrescentado à 34243642 (mesmo título; sem Teams).
+  - Logicalis "Cronograma - Agendamento de Jobs OBTI /MSAFX/" (Deocleciano 08:17 pede ao Lucas/Numen a troca de todos os jobs restantes para o usuário de job; há job agendado até 31.01.2031) → acrescentado à 34155298.
+  - Etapa 3: 14 apontamentos novos da Flávia (total 175): 6 em "Cereal - Gestão de atividades" (34318106, 4h) → 1h espelhada em CEREAL GS 34088685 (29525477/29525478), 3h pendentes (dias lotados); 8 na CAF DFe (5,5h) pendentes (sem saldo). Dia 02/12 agora lotado para o usuário da integração.
+  - Triagem inalterada. **Último e-mail processado: 2026-12-29T11:38:13Z**
