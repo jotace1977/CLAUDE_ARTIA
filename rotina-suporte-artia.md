@@ -1142,3 +1142,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - Logicalis "Cronograma - Agendamento de Jobs OBTI /MSAFX/" (Deocleciano 08:17 pede ao Lucas/Numen a troca de todos os jobs restantes para o usuário de job; há job agendado até 31.01.2031) → acrescentado à 34155298.
   - Etapa 3: 14 apontamentos novos da Flávia (total 175): 6 em "Cereal - Gestão de atividades" (34318106, 4h) → 1h espelhada em CEREAL GS 34088685 (29525477/29525478), 3h pendentes (dias lotados); 8 na CAF DFe (5,5h) pendentes (sem saldo). Dia 02/12 agora lotado para o usuário da integração.
   - Triagem inalterada. **Último e-mail processado: 2026-12-29T11:38:13Z**
+- 29/12/2026 10:05 (BRT): 1 e-mail - Welder (10:01) responde à Isabela/CAF em "IE do local de Entrega" (nota com rejeição 629, pede verificação) → acrescentado à 34243642 (sem Teams). Sem apontamentos novos (175). Triagem inalterada. **Último e-mail processado: 2026-12-29T13:01:30Z**
