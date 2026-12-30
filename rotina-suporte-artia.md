@@ -324,6 +324,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | Lucimara (CF) - Loja Elétrica 34178058: 29529703 (11/12 15:00 1h), 29529706 (11/12 17:30 0,5h), 29529709 (11/12 16:00 0,5h) | - | **2h PENDENTES** (11/12 lotado; destino CF 34091492) |
 | Lucimara (CF) - Alestis/Sonaca 6829819 e 6829810: 29529716 (15/12 4h), 29529717 (16/12 2h), 29529719 (17/12 1h), 29529729 (17/12 0,5h), 29529734 (34320348, 17/12 3h) | - | não espelhado (contrato sem atividade de saldo) |
 | Lucimara (CF) - FIAP implantação 6863136 (34320308): 29529714 (08/12 0,5h), 29529715 (11/12 1h), 29529737 (14/12 1h) | - | não espelhado (projeto de implantação, sem saldo de suporte) |
+| Lucimara (CF) - AVIVA: 29529757 (34133967, 03/12 09:00 1h), 29529765 (34157204, 09/12 13:30 1h) | - | **2h PENDENTES** (03/12 e 09/12 lotados; destino CF-TAX ONE 34087181) |
+| Lucimara (CF) - Loja Elétrica 29529762 (34178058, 14/12 09:00 0,5h); ALURA 29529740 (34133952, 07/12 10:30 0,5h) | - | **1h PENDENTE** (14/12 e 07/12 lotados) |
+| Lucimara (CF) - Sonaca 29529739 (17/12 0,5h); FIAP implantação 29529738 (15/12 0,5h) | - | não espelhado (sem atividade de saldo) |
 
 ## Histórico de execuções
 
@@ -1259,3 +1262,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 29/12/2026 20:05 (BRT): sem e-mails novos. Triagem manual da Flávia (estimativas manuais mantidas): 34319810 → VERO DF-E 6811472 (CF 3h, Marcelo); 34319811 → Logicalis dez 6811442 (CF 2h, Lucimara); 34320285 → AVIVA 6811197 (CT 3h, Lucimara). Triagem: 34159985 e 34294675. Etapa 3: 6 apontamentos novos (total 320) - nenhum espelhado: Lucimara ALURA 1h pendente (07/12 e 09/12 lotados), Sonaca/Alestis 1,5h sem saldo; Marcelo CT VERO 7,5h pendentes. **Último e-mail processado: 2026-12-29T21:56:06Z**
 - 29/12/2026 21:05 (BRT): 2 e-mails - Lucimara reencaminhou à caixa suporte históricos antigos ("ENC: VSTP - DUVIDA INSS" de 08/12 e "ENC: EFD CONTRIBUIÇÕES CTRQ 102026" de 10/12), sem e-mail novo do cliente; conteúdo já consta em 34156731 e 34173477 → apenas registrado. Triagem sem mudanças (34159985, 34294675). Etapa 3: 2 apontamentos novos (total 322): Lucimara PALLADIUM 1h espelhada (29529702); Marcelo CT VERO 2h pendentes. **Último e-mail processado: 2026-12-29T23:14:18Z**
 - 29/12/2026 22:05 (BRT): sem e-mails novos. Triagem sem mudanças (34159985, 34294675). Etapa 3: 12 apontamentos novos da Lucimara (total 334) - nenhum espelhado: Logicalis 2h pendentes (limite de estimativa da CF 34088472), Loja Elétrica 2h pendentes (11/12 lotado), Alestis/Sonaca 10,5h e FIAP implantação 2,5h sem saldo. **Último e-mail processado: 2026-12-29T23:14:18Z**
+- 29/12/2026 23:05 (BRT): sem e-mails novos. Triagem sem mudanças (34159985, 34294675). Etapa 3: 6 apontamentos novos da Lucimara (total 340) - nenhum espelhado: AVIVA 2h, Loja Elétrica 0,5h e ALURA 0,5h pendentes (dias lotados); Sonaca 0,5h e FIAP 0,5h sem saldo. **Último e-mail processado: 2026-12-29T23:14:18Z**
