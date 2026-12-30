@@ -345,6 +345,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34319373 / 29532889 (Gabriela, CF, 22/12 18:00 0,5h - Logicalis) | - | **0,5h PENDENTE** (CF 34088472: "Limite de apontamento por esforço estimado excedido") |
 | 34322154 / 29533876 (Gabriela, 04/12 09:00 3h - pasta interna 6835232) | - | não espelhado (atividade interna) |
 | 34322154 / 29533884 (Gabriela, 07/12 10:30 1h - pasta interna 6835232) | - | não espelhado (atividade interna) |
+| 34133967 / 29534907 (Lucimara, CF, 01/12 09:00 3h - AVIVA; substitui 29529757, excluído pela consultora) | - | **3h PENDENTES** (01/12 lotado no usuário da integração; destino CF-TAX ONE 34087181) |
+| 34320308 / 29534774 (Lucimara, 11/12 13:00 2h - FIAP implantação 6863136) | - | não espelhado (pasta fora do escopo) |
+| 34322154 / 29534661 (Lucimara, 04/12 09:00 3h - pasta interna 6835232) | - | não espelhado (atividade interna) |
 
 ## Histórico de execuções
 
@@ -1300,3 +1303,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 30/12/2026 15:05 (BRT): 3 e-mails: AVIVA 34320285 "ERRO INTEGRAÇÃO NFCE TRACKER" (Lucimara: encaminhado ao time técnico) e VERO 34313896 (Marcelo: novo chamado na Thomson #214588) atualizadas; agradecimento do cliente na 34321099 só registrado. Etapa 3: 3 apontamentos novos (354→357): 2 espelhados (1h; ver mapa), 1 CT da VERO DF-E PENDENTE (2h, sem saldo CT). Triagem: só 34159985. **Último e-mail processado: 2026-12-30T17:50:22Z**
 - 30/12/2026 16:05 (BRT): 1 e-mail interno (ENC de comunicado geral J2R) ignorado por regra. Etapa 3: 3 apontamentos novos da Gabriela (357→360): 2 espelhados (CEREAL 1,5h e EY 3h, ambos deslocados), 1 Logicalis PENDENTE (0,5h, limite de esforço excedido em CF 34088472). Triagem: só 34159985. **Último e-mail processado: 2026-12-30T18:19:22Z**
 - 30/12/2026 17:05 (BRT): 3 e-mails. Criada na triagem 34322288 "ENVU - Ajustes nos erros da EFD-Contribuições - Competência 11/2026" (ENVU com 2 contratos; Teams triagem enviado, 202). Atualizada 34311088 (Vero NFS-e 15 dígitos: retorno da e45 propondo RPS no NUM_DOCFIS + campo 282, esforço NG 16h, aguarda definição J2R/Fiscal Vero). Etapa 3: 2 apontamentos novos (360→362), ambos em atividade interna 34322154 (pasta 6835232) → não espelhados. Triagem: 34159985 e 34322288. **Último e-mail processado: 2026-12-30T19:41:19Z**
+- 30/12/2026 18:05 (BRT): nenhum e-mail novo. Flávia moveu 34322288 (ENVU EFD-Contribuições) da triagem para ENVU "02 - Dezembro / 26" 6817312 com estimativa manual de 6h (preservada). Etapa 3: 3 apontamentos novos da Lucimara (o 29529757 de 03/12, antes PENDENTE, foi excluído por ela e relançado como 29534907 em 01/12): AVIVA 3h PENDENTE (01/12 lotado), FIAP implantação e interno não espelhados. Triagem: só 34159985. **Último e-mail processado: 2026-12-30T19:41:19Z**
