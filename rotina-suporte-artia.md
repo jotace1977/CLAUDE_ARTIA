@@ -348,6 +348,11 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34133967 / 29534907 (Lucimara, CF, 01/12 09:00 3h - AVIVA; substitui 29529757, excluído pela consultora) | - | **3h PENDENTES** (01/12 lotado no usuário da integração; destino CF-TAX ONE 34087181) |
 | 34320308 / 29534774 (Lucimara, 11/12 13:00 2h - FIAP implantação 6863136) | - | não espelhado (pasta fora do escopo) |
 | 34322154 / 29534661 (Lucimara, 04/12 09:00 3h - pasta interna 6835232) | - | não espelhado (atividade interna) |
+| 34322288 / 29535609 (Gabriela, CF, 29/12 17:00 1h - ENVU) | CF 34115120 / 29535674 (ENVU 6817312; deslocado para 16:00) | 1h |
+| 34322288 / 29535610 (Gabriela, CF, 30/12 13:00 2h - ENVU) | CF 34115120 / 29535675 (ENVU 6817312; deslocado para 16:00) | 2h |
+| 34322288 / 29535611 (Gabriela, CF, 30/12 15:00 1,5h - ENVU) | CF 34115120 / 29535676 (09:30 1h) | 1h + **0,5h PENDENTE** (30/12 lotado) |
+| 34211642 / 29535613 (Gabriela, CF, 30/12 16:30 2,5h - CEREAL) | - | **2,5h PENDENTES** (30/12 lotado no usuário da integração; destino CF-TAX ONE 34088683) |
+| 34155988 / 29535627 (Gabriela, CF, 29/12 09:30 0,5h - CEREAL) | CF-TAX ONE 34088683 / 29535677 (CEREAL 6811519; deslocado para 13:30) | 0,5h |
 
 ## Histórico de execuções
 
@@ -1305,3 +1310,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 30/12/2026 17:05 (BRT): 3 e-mails. Criada na triagem 34322288 "ENVU - Ajustes nos erros da EFD-Contribuições - Competência 11/2026" (ENVU com 2 contratos; Teams triagem enviado, 202). Atualizada 34311088 (Vero NFS-e 15 dígitos: retorno da e45 propondo RPS no NUM_DOCFIS + campo 282, esforço NG 16h, aguarda definição J2R/Fiscal Vero). Etapa 3: 2 apontamentos novos (360→362), ambos em atividade interna 34322154 (pasta 6835232) → não espelhados. Triagem: 34159985 e 34322288. **Último e-mail processado: 2026-12-30T19:41:19Z**
 - 30/12/2026 18:05 (BRT): nenhum e-mail novo. Flávia moveu 34322288 (ENVU EFD-Contribuições) da triagem para ENVU "02 - Dezembro / 26" 6817312 com estimativa manual de 6h (preservada). Etapa 3: 3 apontamentos novos da Lucimara (o 29529757 de 03/12, antes PENDENTE, foi excluído por ela e relançado como 29534907 em 01/12): AVIVA 3h PENDENTE (01/12 lotado), FIAP implantação e interno não espelhados. Triagem: só 34159985. **Último e-mail processado: 2026-12-30T19:41:19Z**
 - 30/12/2026 19:05 (BRT): nada novo (sem e-mails, sem apontamentos novos; triagem só 34159985). **Último e-mail processado: 2026-12-30T19:41:19Z**
+- 30/12/2026 20:05 (BRT): sem e-mails novos. Etapa 3: 5 apontamentos novos da Gabriela (363→368): ENVU 34322288 → CF 34115120 (3,5h espelhadas deslocadas; 0,5h PENDENTE), CEREAL → CF-TAX ONE 34088683 (0,5h espelhada em 29/12; 2,5h de 30/12 PENDENTES - dia lotado). Triagem: só 34159985. **Último e-mail processado: 2026-12-30T19:41:19Z**
