@@ -318,6 +318,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | Lucimara (CF) - ALURA: 29529545 (34133952, 07/12 11:00 0,5h), 29529553 (34159347, 09/12 13:00 0,5h) | - | **1h PENDENTE** (07/12 e 09/12 lotados; destino CF 34088638) |
 | Lucimara (CF) - Sonaca/Alestis 6829819: 29529640 (34219094, 08/12 11:00 1h), 29529625 (34217253, 17/12 10:00 0,5h) | - | não espelhado (pasta sem atividade de saldo) |
 | Marcelo Garcia (CT) - VERO DF-E 34313896: 29529646 (28/12 13:00 4h), 29529649 (29/12 13:00 3,5h) | - | **7,5h PENDENTES** (VERO DF-E sem saldo CT) |
+| 34319372 / 29529697 (Lucimara, CF, 29/12 15:00 1h - PALLADIUM) | CF 34145504 / 29529702 (PALLADIUM 6822836; deslocado para 14:00) | 1h |
+| Marcelo Garcia (CT) - 29529651 (VERO DF-E 34311088, 28/12 08:00 2h) | - | **2h PENDENTES** (VERO DF-E sem saldo CT) |
 
 ## Histórico de execuções
 
@@ -1251,3 +1253,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   - ALURA "ENC: Dúvida sobre carregamento de notas fiscais de compra - PM3": Lucimara reencaminhou à caixa suporte o histórico antigo (03/12), sem e-mail novo do cliente; atividade 34133968 já encerrada → apenas registrado.
   - Etapa 2: sem movimentações da triagem (5 chamados). Etapa 3: 4 apontamentos novos (total 314): Lucimara ALURA 1h espelhada (29529533), 3h PENDENTES (03/12 lotado); Marcelo CT VERO 2h PENDENTES. **Último e-mail processado: 2026-12-29T21:56:06Z**
 - 29/12/2026 20:05 (BRT): sem e-mails novos. Triagem manual da Flávia (estimativas manuais mantidas): 34319810 → VERO DF-E 6811472 (CF 3h, Marcelo); 34319811 → Logicalis dez 6811442 (CF 2h, Lucimara); 34320285 → AVIVA 6811197 (CT 3h, Lucimara). Triagem: 34159985 e 34294675. Etapa 3: 6 apontamentos novos (total 320) - nenhum espelhado: Lucimara ALURA 1h pendente (07/12 e 09/12 lotados), Sonaca/Alestis 1,5h sem saldo; Marcelo CT VERO 7,5h pendentes. **Último e-mail processado: 2026-12-29T21:56:06Z**
+- 29/12/2026 21:05 (BRT): 2 e-mails - Lucimara reencaminhou à caixa suporte históricos antigos ("ENC: VSTP - DUVIDA INSS" de 08/12 e "ENC: EFD CONTRIBUIÇÕES CTRQ 102026" de 10/12), sem e-mail novo do cliente; conteúdo já consta em 34156731 e 34173477 → apenas registrado. Triagem sem mudanças (34159985, 34294675). Etapa 3: 2 apontamentos novos (total 322): Lucimara PALLADIUM 1h espelhada (29529702); Marcelo CT VERO 2h pendentes. **Último e-mail processado: 2026-12-29T23:14:18Z**
