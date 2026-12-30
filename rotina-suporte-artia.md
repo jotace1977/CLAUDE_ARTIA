@@ -1272,3 +1272,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 30/12/2026 05:05 (BRT): nada novo (sem e-mails após 23:14:18Z; apontamentos 340; triagem inalterada). **Último e-mail processado: 2026-12-29T23:14:18Z**
 - 30/12/2026 06:05 (BRT): nada novo (sem e-mails após 23:14:18Z; apontamentos 340; triagem inalterada). **Último e-mail processado: 2026-12-29T23:14:18Z**
 - 30/12/2026 07:05 (BRT): nada novo (sem e-mails após 23:14:18Z; apontamentos 340; triagem inalterada). **Último e-mail processado: 2026-12-29T23:14:18Z**
+- 30/12/2026 08:05 (BRT): 2 e-mails automáticos Pierre Fabre (arquivos recebidos e status PRD de 30/12) ignorados por regra; apontamentos 340; triagem inalterada. **Último e-mail processado: 2026-12-30T10:30:11Z**
