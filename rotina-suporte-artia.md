@@ -327,6 +327,11 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | Lucimara (CF) - AVIVA: 29529757 (34133967, 03/12 09:00 1h), 29529765 (34157204, 09/12 13:30 1h) | - | **2h PENDENTES** (03/12 e 09/12 lotados; destino CF-TAX ONE 34087181) |
 | Lucimara (CF) - Loja Elétrica 29529762 (34178058, 14/12 09:00 0,5h); ALURA 29529740 (34133952, 07/12 10:30 0,5h) | - | **1h PENDENTE** (14/12 e 07/12 lotados) |
 | Lucimara (CF) - Sonaca 29529739 (17/12 0,5h); FIAP implantação 29529738 (15/12 0,5h) | - | não espelhado (sem atividade de saldo) |
+| 34320285 / 29530967 (Flávia, GS, 29/12 18:30 0,5h - AVIVA) | GS 34087182 / 29531337 (AVIVA 6811197; deslocado para 17:00) | 0,5h |
+| 34320840 / 29530933 (Flávia, GS, 30/12 08:30 0,5h - PALLADIUM; atividade manual na raiz do contrato 6807848) | GS 34145506 / 29531338 (PALLADIUM 6822836; deslocado para 09:00) | 0,5h |
+| 34320840 / 29530938 (Flávia, GS, 30/12 10:30 0,5h - PALLADIUM) | GS 34145506 / 29531339 (PALLADIUM 6822836) | 0,5h |
+| Saertex 6863206 (34320662 manual; 34294675 movida da triagem): Flávia 29530773, 29530807, 29530842 (1,5h); Welder 29530983 (0,5h) | - | não espelhado (pasta sem atividade de saldo; Welder fora das equipes) |
+| 34319810 / 29531532 (Flávia, GS, 30/12 11:00 0,5h - VERO DF-E) | GS-DFe 34088530 / 29531808 (VERO DF-E 6811472) | 0,5h |
 
 ## Histórico de execuções
 
@@ -1275,3 +1280,5 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 30/12/2026 08:05 (BRT): 2 e-mails automáticos Pierre Fabre (arquivos recebidos e status PRD de 30/12) ignorados por regra; apontamentos 340; triagem inalterada. **Último e-mail processado: 2026-12-30T10:30:11Z**
 - 30/12/2026 09:05 (BRT): nada novo (sem e-mails após 10:30:11Z; apontamentos 340; triagem inalterada). **Último e-mail processado: 2026-12-30T10:30:11Z**
 - 30/12/2026 10:05 (BRT): sem e-mails novos. Etapa 3: 1 apontamento novo da Flávia 29530773 (21/12 11:30-12:00, 0,5h) na atividade manual 34320662 "AJUDA URGENTE - desativar recepção de notas" (Saertex, pasta nova 6863206, estimativa manual 2h, Processo triagem? = Não) - NÃO espelhado (pasta sem atividade de saldo mapeada). Obs.: a 34294675 da triagem é a mesma conversa (possível duplicidade - cabe à Flávia decidir; rotina não altera). Apontamentos 341; triagem inalterada. **Último e-mail processado: 2026-12-30T10:30:11Z**
+- 30/12/2026 11:05 (BRT): 8 e-mails. Criada na triagem 34321099 "NFS-e - E1235 - Falha no esquema XML do DF-e - Filial Valparaíso de Goiás - RPS 220839" (VERO; card Teams de triagem 202). Descrições atualizadas: 34313896, 34319810, 34311088 (cobranças de retorno do cliente). Só registrados: ENC "Aviva | Certificado digital" (já na 34311089), ENC "VSTP - DUVIDA INSS" (já na 34156731), "EFD Contribuições 11-2026" (interno, sem e-mail de cliente). Flávia moveu a 34294675 (Saertex) da triagem para a pasta 6863206 (estimativa manual 2h) - preservado. Etapa 3: 3 espelhamentos (1,5h; ver mapa) e 4 apontamentos Saertex não espelhados. Apontamentos 347. **Último e-mail processado: 2026-12-30T13:55:13Z**
+- 30/12/2026 12:05 (BRT): 3 e-mails, todos em conversas abertas da VERO: 34319810 (resposta do Suporte - caso em análise técnica) e 34313896 (pedido do histórico do chamado Thomson e resposta do cliente: a lista só traz as notas com problema; pede acionar a Thomson para regularizar status via banco). Etapa 3: 29531532 espelhado em GS-DFe 34088530 (29531808, 30/12 11:00 0,5h). Apontamentos 348; triagem: 34159985 e 34321099. **Último e-mail processado: 2026-12-30T14:35:35Z**
