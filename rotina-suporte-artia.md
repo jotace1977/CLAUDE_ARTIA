@@ -337,6 +337,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34319588 / 29532369 (Flávia, GS, 30/12 13:00 0,5h - DECOLAR) | GS 34087110 / 29532392 (DECOLAR 6811165) | 0,5h |
 | Lucimara (CF) - ALURA: 29532352 (34133952, 07/12 11:30 0,5h), 29532370 (34159347, 09/12 15:30 0,5h) | - | **1h PENDENTE** (07/12 e 09/12 lotados; destino CF 34088638) |
 | Flávia 29532377 (Daily, atividade interna 34206296) | - | não espelhado (atividade interna) |
+| 34155988 / 29532399 (Flávia, GS, 30/12 13:30 0,5h - CEREAL) | GS 34088685 / 29532890 (CEREAL 6811519) | 0,5h |
+| 34320285 / 29532415 (Flávia, GS, 30/12 14:00 0,5h - AVIVA) | GS 34087182 / 29532891 (AVIVA 6811197) | 0,5h |
+| 34321099 / 29532628 (Marcelo Garcia, CT, 30/12 10:00 2h - VERO DF-E) | - | **2h PENDENTES** (VERO DF-E sem saldo CT) |
 
 ## Histórico de execuções
 
@@ -1289,3 +1292,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 30/12/2026 12:05 (BRT): 3 e-mails, todos em conversas abertas da VERO: 34319810 (resposta do Suporte - caso em análise técnica) e 34313896 (pedido do histórico do chamado Thomson e resposta do cliente: a lista só traz as notas com problema; pede acionar a Thomson para regularizar status via banco). Etapa 3: 29531532 espelhado em GS-DFe 34088530 (29531808, 30/12 11:00 0,5h). Apontamentos 348; triagem: 34159985 e 34321099. **Último e-mail processado: 2026-12-30T14:35:35Z**
 - 30/12/2026 13:05 (BRT): 1 e-mail - DECOLAR 34319588 "RTC Brasil | Destaque alíquotas de IBS e CBS" atualizada (cliente pergunta sobre responsabilidade do destaque quando o layout da prefeitura não tem campos, possível impacto no faturamento com a customização Oracle, e informa as novas alíquotas em imagem). Etapa 3: sem apontamentos novos (348). Triagem: 34159985 e 34321099. **Último e-mail processado: 2026-12-30T15:14:23Z**
 - 30/12/2026 14:05 (BRT): 4 e-mails em conversas abertas: DECOLAR 34319588 (resposta do Marcelo: prefeitura responsável pelo destaque quando o layout não tem campos; customização Oracle ainda não reflete na package; pede XML de teste emitido na prefeitura; ajuste dificilmente pronto antes de 01/01/2027) e VERO 34321099 (causa confirmada: CST e cClassTrib não preenchidos; cliente deve preencher e reenviar). Flávia moveu a 34321099 da triagem para VERO DF-E 6811472 (estimativa manual 2,5h) - preservado. Etapa 3: 6 apontamentos novos (348→354): 3 espelhados (2h; ver mapa), 2 ALURA PENDENTES (1h; dias lotados), 1 interno. Triagem: só 34159985. **Último e-mail processado: 2026-12-30T17:01:13Z**
+- 30/12/2026 15:05 (BRT): 3 e-mails: AVIVA 34320285 "ERRO INTEGRAÇÃO NFCE TRACKER" (Lucimara: encaminhado ao time técnico) e VERO 34313896 (Marcelo: novo chamado na Thomson #214588) atualizadas; agradecimento do cliente na 34321099 só registrado. Etapa 3: 3 apontamentos novos (354→357): 2 espelhados (1h; ver mapa), 1 CT da VERO DF-E PENDENTE (2h, sem saldo CT). Triagem: só 34159985. **Último e-mail processado: 2026-12-30T17:50:22Z**
