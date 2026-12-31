@@ -133,7 +133,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
   comentário e notificação "sem saldo". Depois de tratada, retirar da lista. Se voltar a ser movida, recalcular.
 
 #### Atividades da rotina na triagem (acompanhar até serem movidas)
-34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento)
+34159985 (Progresso), 34294675 (Saertex - AJUDA URGENTE; saertex.com sem mapeamento), 34323111 (AVIVA - ERRO INTEGRAÇÃO NFCE TRACKER (novo - 31/12); continuação do 34320285 encerrado)
 — e as que forem criadas na triagem daqui em diante. (Revisão única das que já tinham saído da triagem feita em 16/12 17:05.)
 - Fora da triagem sem estimativa e sem como calcular: 34138203 (SKY, na raiz do projeto 6807850, sem pasta do mês nem
   atividades de saldo) e 34155296 (CAF, na raiz do projeto DFe 6830102, sem atividades de saldo) e 34243642 (CAF - IE do local de Entrega NF 5336; movida em 23/12 para a raiz do projeto DFe 6830102, sem atividades de saldo) — aguardam a Flávia.
@@ -1324,3 +1324,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 31/12/2026 06:05 (BRT): nada novo (sem e-mails, sem apontamentos novos; triagem só 34159985). **Último e-mail processado: 2026-12-30T19:41:19Z**
 - 31/12/2026 07:05 (BRT): nada novo (sem e-mails, sem apontamentos novos; triagem só 34159985). **Último e-mail processado: 2026-12-30T19:41:19Z**
 - 31/12/2026 08:05 (BRT): 3 e-mails automáticos Pierre Fabre (arquivos recebidos, status PRD de 31/12 e resposta automática de ausência) ignorados por regra; sem apontamentos novos (368); triagem só 34159985. **Último e-mail processado: 2026-12-31T10:30:31Z**
+- 31/12/2026 09:05 (BRT): 1 e-mail. Cliente AVIVA cobrou retorno na conversa "ERRO INTEGRAÇÃO NFCE TRACKER", cujo chamado 34320285 foi encerrado em 30/12 → criada na triagem 34323111 "ERRO INTEGRAÇÃO NFCE TRACKER (novo - 31/12)" vinculada ao antigo (AVIVA com 2 contratos; Teams triagem enviado, 202). Sem apontamentos novos (368). Triagem: 34159985 e 34323111. **Último e-mail processado: 2026-12-31T11:33:16Z**
