@@ -353,6 +353,7 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34322288 / 29535611 (Gabriela, CF, 30/12 15:00 1,5h - ENVU) | CF 34115120 / 29535676 (09:30 1h) | 1h + **0,5h PENDENTE** (30/12 lotado) |
 | 34211642 / 29535613 (Gabriela, CF, 30/12 16:30 2,5h - CEREAL) | - | **2,5h PENDENTES** (30/12 lotado no usuário da integração; destino CF-TAX ONE 34088683) |
 | 34155988 / 29535627 (Gabriela, CF, 29/12 09:30 0,5h - CEREAL) | CF-TAX ONE 34088683 / 29535677 (CEREAL 6811519; deslocado para 13:30) | 0,5h |
+| Marcelo Garcia (CT) - VERO DF-E 34313896: 29537788 (30/12 08:00 2h), 29537790 (30/12 16:00 1h) | - | **3h PENDENTES** (VERO DF-E sem saldo CT) |
 
 ## Histórico de execuções
 
@@ -1326,3 +1327,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 31/12/2026 08:05 (BRT): 3 e-mails automáticos Pierre Fabre (arquivos recebidos, status PRD de 31/12 e resposta automática de ausência) ignorados por regra; sem apontamentos novos (368); triagem só 34159985. **Último e-mail processado: 2026-12-31T10:30:31Z**
 - 31/12/2026 09:05 (BRT): 1 e-mail. Cliente AVIVA cobrou retorno na conversa "ERRO INTEGRAÇÃO NFCE TRACKER", cujo chamado 34320285 foi encerrado em 30/12 → criada na triagem 34323111 "ERRO INTEGRAÇÃO NFCE TRACKER (novo - 31/12)" vinculada ao antigo (AVIVA com 2 contratos; Teams triagem enviado, 202). Sem apontamentos novos (368). Triagem: 34159985 e 34323111. **Último e-mail processado: 2026-12-31T11:33:16Z**
 - 31/12/2026 10:05 (BRT): nada novo (sem e-mails, sem apontamentos novos; triagem 34159985 e 34323111). **Último e-mail processado: 2026-12-31T11:33:16Z**
+- 31/12/2026 11:05 (BRT): sem e-mails novos. Etapa 3: 2 apontamentos novos do Marcelo Garcia (368→370) em VERO DF-E 34313896 (30/12, 3h) → PENDENTES (VERO DF-E sem saldo CT). Triagem: 34159985 e 34323111. **Último e-mail processado: 2026-12-31T11:33:16Z**
