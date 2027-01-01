@@ -363,6 +363,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34155988 / 29539317 (Deocleciano, ABAP, 22/12 09:00 3h - CEREAL) | ABAP 34088684 / 29539346 (15:00, 0,5h; parcial) | 0,5h (**2,5h PENDENTES**, 22/12 lotado) |
 | 34155988 / 29539318 (Deocleciano, ABAP, 28/12 09:00 3h) | ABAP 34088684 / 29539347 (09:30, 2,5h) + 29539348 (14:00, 0,5h) (dividido por conflito) | 3h |
 | Deocleciano (ABAP) - CEREAL 34155988: 29539313 (01/12 2h), 29539314 (03/12 3h), 29539315 (08/12 3h), 29539316 (09/12 3h) | - | **11h PENDENTES** (datas lotadas no usuário da integração; saldo ABAP CEREAL ainda 10,5h livres) |
+| Lucimara (CF) - AVIVA 34133970: 29539546 (01/12 10:00 2h) | - | **2h PENDENTES** (01/12 lotado; destino CF-TAX ONE 34087181) |
+| Lucimara (CF) - FIAP implantação 6863136 (34320308): 29539558 (11/12 1,5h), 29539560 (11/12 1h) | - | não espelhado (projeto de implantação) |
 
 ## Histórico de execuções
 
@@ -1362,3 +1364,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 01/01/2027 09:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 395; triagem 34159985 e 34323111). **Último e-mail processado: 2027-01-01T10:30:19Z**
 - 01/01/2027 10:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 395; triagem 34159985 e 34323111). **Último e-mail processado: 2027-01-01T10:30:19Z**
 - 01/01/2027 11:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 395; triagem 34159985 e 34323111). **Último e-mail processado: 2027-01-01T10:30:19Z**
+- 01/01/2027 12:05 (BRT): 1 e-mail: Lucimara reencaminhou à caixa (12:04, sem texto novo) o e-mail de 11/12 de PALLADIUM "REINF - INSS", já registrado na atividade aberta 34181665 → sem alteração. Etapa 3: 3 apontamentos novos da Lucimara (395→398): AVIVA 34133970 (01/12 2h) → PENDENTE (01/12 lotado); 2 em FIAP implantação → não espelhados. Triagem: 34159985 e 34323111. **Último e-mail processado: 2027-01-01T15:04:37Z**
