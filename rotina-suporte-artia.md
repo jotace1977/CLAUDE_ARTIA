@@ -354,6 +354,12 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34211642 / 29535613 (Gabriela, CF, 30/12 16:30 2,5h - CEREAL) | - | **2,5h PENDENTES** (30/12 lotado no usuário da integração; destino CF-TAX ONE 34088683) |
 | 34155988 / 29535627 (Gabriela, CF, 29/12 09:30 0,5h - CEREAL) | CF-TAX ONE 34088683 / 29535677 (CEREAL 6811519; deslocado para 13:30) | 0,5h |
 | Marcelo Garcia (CT) - VERO DF-E 34313896: 29537788 (30/12 08:00 2h), 29537790 (30/12 16:00 1h) | - | **3h PENDENTES** (VERO DF-E sem saldo CT) |
+| 34155298 / 29539279 (Deocleciano, ABAP, 04/12 08:00 0,5h - Logicalis) | ABAP 34088473 / 29539306 (deslocado para 11:00) | 0,5h |
+| 34155298 / 29539291 (Deocleciano, ABAP, 17/12 08:00 0,5h) | ABAP 34088473 / 29539307 (deslocado para 13:30) | 0,5h |
+| 34155298 / 29539292 (Deocleciano, ABAP, 18/12 08:00 0,5h) | ABAP 34088473 / 29539308 (deslocado para 09:00) | 0,5h |
+| 34155298 / 29539293 (Deocleciano, ABAP, 21/12 08:00 1,5h) | ABAP 34088473 / 29539309 (09:30, 1h; parcial) | 1h (**0,5h PENDENTE**) |
+| Deocleciano (ABAP) - Logicalis 34155298: 29539276, 29539277, 29539278 (01-03/12), 29539280, 29539281, 29539282 (07-09/12), 29539283 (11/12), 29539288, 29539289, 29539290 (14-16/12) - 0,5h cada (datas lotadas); 29539294 (22/12 1h), 29539295 (23/12 1h) | - | **7h PENDENTES** (ABAP 34088473 atingiu a estimativa de 4h; total pendente Logicalis ABAP 7,5h) |
+| Deocleciano (ABAP) - Loja Elétrica 34133949: 29539259 (04/12 15:00 4h), 29539261 (09/12 14:30 1h) | - | **5h PENDENTES** (Loja Elétrica sem saldo ABAP) |
 
 ## Histórico de execuções
 
@@ -1339,3 +1345,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 31/12/2026 20:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 371; triagem 34159985 e 34323111). **Último e-mail processado: 2026-12-31T11:33:16Z**
 - 31/12/2026 21:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 371; triagem 34159985 e 34323111). **Último e-mail processado: 2026-12-31T11:33:16Z**
 - 31/12/2026 22:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 371; triagem 34159985 e 34323111). **Último e-mail processado: 2026-12-31T11:33:16Z**
+- 31/12/2026 23:05 (BRT): sem e-mails novos. Etapa 3: 18 apontamentos novos (371→389) do Deocleciano (ABAP): Logicalis 34155298 (16, 10h) → 2,5h espelhadas em ABAP 34088473 (29539306-29539309; saldo ABAP esgotado, 4h/4h) e 7,5h PENDENTES; Loja Elétrica 34133949 (2, 5h) → PENDENTES (sem saldo ABAP). Triagem: 34159985 e 34323111. **Último e-mail processado: 2026-12-31T11:33:16Z**
