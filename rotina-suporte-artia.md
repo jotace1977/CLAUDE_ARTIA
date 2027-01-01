@@ -360,6 +360,9 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | 34155298 / 29539293 (Deocleciano, ABAP, 21/12 08:00 1,5h) | ABAP 34088473 / 29539309 (09:30, 1h; parcial) | 1h (**0,5h PENDENTE**) |
 | Deocleciano (ABAP) - Logicalis 34155298: 29539276, 29539277, 29539278 (01-03/12), 29539280, 29539281, 29539282 (07-09/12), 29539283 (11/12), 29539288, 29539289, 29539290 (14-16/12) - 0,5h cada (datas lotadas); 29539294 (22/12 1h), 29539295 (23/12 1h) | - | **7h PENDENTES** (ABAP 34088473 atingiu a estimativa de 4h; total pendente Logicalis ABAP 7,5h) |
 | Deocleciano (ABAP) - Loja Elétrica 34133949: 29539259 (04/12 15:00 4h), 29539261 (09/12 14:30 1h) | - | **5h PENDENTES** (Loja Elétrica sem saldo ABAP) |
+| 34155988 / 29539317 (Deocleciano, ABAP, 22/12 09:00 3h - CEREAL) | ABAP 34088684 / 29539346 (15:00, 0,5h; parcial) | 0,5h (**2,5h PENDENTES**, 22/12 lotado) |
+| 34155988 / 29539318 (Deocleciano, ABAP, 28/12 09:00 3h) | ABAP 34088684 / 29539347 (09:30, 2,5h) + 29539348 (14:00, 0,5h) (dividido por conflito) | 3h |
+| Deocleciano (ABAP) - CEREAL 34155988: 29539313 (01/12 2h), 29539314 (03/12 3h), 29539315 (08/12 3h), 29539316 (09/12 3h) | - | **11h PENDENTES** (datas lotadas no usuário da integração; saldo ABAP CEREAL ainda 10,5h livres) |
 
 ## Histórico de execuções
 
@@ -1347,3 +1350,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 31/12/2026 22:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 371; triagem 34159985 e 34323111). **Último e-mail processado: 2026-12-31T11:33:16Z**
 - 31/12/2026 23:05 (BRT): sem e-mails novos. Etapa 3: 18 apontamentos novos (371→389) do Deocleciano (ABAP): Logicalis 34155298 (16, 10h) → 2,5h espelhadas em ABAP 34088473 (29539306-29539309; saldo ABAP esgotado, 4h/4h) e 7,5h PENDENTES; Loja Elétrica 34133949 (2, 5h) → PENDENTES (sem saldo ABAP). Triagem: 34159985 e 34323111. **Último e-mail processado: 2026-12-31T11:33:16Z**
 - 31/12/2026 23:30 (BRT): Resumo diário 31/12: Teams HTTP 202; e-mail pendente (aguardando aprovação do usuário, como os de 24, 25, 28, 29 e 30/12).
+- 01/01/2027 00:05 (BRT): sem e-mails novos. Etapa 3: 6 apontamentos novos (389→395) do Deocleciano (ABAP) em CEREAL 34155988 (17h) → 3,5h espelhadas em ABAP 34088684 (29539346-29539348); 13,5h PENDENTES (01, 03, 08, 09 e 22/12 lotados). Triagem: 34159985 e 34323111. **Último e-mail processado: 2026-12-31T11:33:16Z**
