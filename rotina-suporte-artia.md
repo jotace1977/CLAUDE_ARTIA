@@ -365,6 +365,8 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 | Deocleciano (ABAP) - CEREAL 34155988: 29539313 (01/12 2h), 29539314 (03/12 3h), 29539315 (08/12 3h), 29539316 (09/12 3h) | - | **11h PENDENTES** (datas lotadas no usuário da integração; saldo ABAP CEREAL ainda 10,5h livres) |
 | Lucimara (CF) - AVIVA 34133970: 29539546 (01/12 10:00 2h) | - | **2h PENDENTES** (01/12 lotado; destino CF-TAX ONE 34087181) |
 | Lucimara (CF) - FIAP implantação 6863136 (34320308): 29539558 (11/12 1,5h), 29539560 (11/12 1h) | - | não espelhado (projeto de implantação) |
+| Lucimara (CF) - AVIVA 34320285: 29539584 (30/12 13:00 2h) | - | **2h PENDENTES** (30/12 lotado no usuário da integração; destino CF-TAX ONE 34087181) |
+| Lucimara (CF) - CAF DFe 6830102 (34155296): 29539575 (03/12 11:00 0,5h) | - | **0,5h PENDENTE** (CAF DFe sem saldo) |
 
 ## Histórico de execuções
 
@@ -1365,3 +1367,4 @@ rotina ou criadas manualmente — exceto as atividades de saldo.
 - 01/01/2027 10:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 395; triagem 34159985 e 34323111). **Último e-mail processado: 2027-01-01T10:30:19Z**
 - 01/01/2027 11:05 (BRT): nada novo (sem e-mails, sem apontamentos novos - 395; triagem 34159985 e 34323111). **Último e-mail processado: 2027-01-01T10:30:19Z**
 - 01/01/2027 12:05 (BRT): 1 e-mail: Lucimara reencaminhou à caixa (12:04, sem texto novo) o e-mail de 11/12 de PALLADIUM "REINF - INSS", já registrado na atividade aberta 34181665 → sem alteração. Etapa 3: 3 apontamentos novos da Lucimara (395→398): AVIVA 34133970 (01/12 2h) → PENDENTE (01/12 lotado); 2 em FIAP implantação → não espelhados. Triagem: 34159985 e 34323111. **Último e-mail processado: 2027-01-01T15:04:37Z**
+- 01/01/2027 13:05 (BRT): 3 e-mails - Lucimara reencaminhou à caixa, sem texto novo, conversas já registradas: "REINF - INSS" (PALLADIUM 34181665), "ERRO INTEGRAÇÃO NFCE TRACKER" (AVIVA 34320285, que foi reaberta como Pendente em 01/01 12:50; a continuação 34323111 segue na triagem) e "VALOR ERRADO NO SPED FISCAL - SAIDA" (CEREAL 34211641) → sem alteração. Etapa 3: 2 apontamentos novos da Lucimara (398→400), ambos PENDENTES: AVIVA 34320285 (30/12 2h; 30/12 lotado) e CAF DFe (03/12 0,5h; sem saldo). Triagem: 34159985 e 34323111. **Último e-mail processado: 2027-01-01T15:46:49Z**
